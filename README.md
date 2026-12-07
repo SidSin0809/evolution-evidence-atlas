@@ -14,3 +14,5 @@ python full_graph.py serve graph
 ```
 
 See the [methodology](docs/methods.md), [data dictionary](docs/data-dictionary.md), [citation](CITATION.cff), [licensing terms](DATA_LICENSE.md), and [release notes](RELEASE_NOTES.md).
+
+Cite v0.3.1 using its [Zenodo DOI](https://doi.org/10.5281/zenodo.24957598).

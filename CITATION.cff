@@ -3,6 +3,7 @@ message: "Please cite Siddharth Singh and the version of the Evolution Evidence 
 title: "Evolution Evidence Atlas"
 type: software
 version: "0.3.1"
+doi: "10.5281/zenodo.24957598"
 repository-code: "https://github.com/SidSin0809/evolution-evidence-atlas"
 license: MIT
 authors:

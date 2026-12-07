@@ -35,8 +35,8 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 331,
-      "sha256": "ef231306bb522f1935ed2ecbf9f048fe4c1f1b6613d6e6ebcfcb20049ceefee6"
+      "bytes": 362,
+      "sha256": "601546484762fba2dda56d524a7a6caab5d755e74cb13d09e4b32f3a161b88ab"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -60,8 +60,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 993,
-      "sha256": "8e3ed97a54f49b8e6e75ab013b756fe236438f9d9977ca6e202e9e8583592e6c"
+      "bytes": 1071,
+      "sha256": "489ceb4c8d771406714f85e284d66c2508f7825ae3c705bfba18f540b21caee4"
     },
     {
       "path": "RELEASE_NOTES.md",
