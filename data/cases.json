@@ -1,0 +1,136 @@
+[
+  {
+    "id": "case:shared-data",
+    "label": "Independent evidence",
+    "question": "Do Suzuki and Good contribute independent observations?",
+    "finding": "They use a shared data lineage. Good adds a separate analysis and controls, while the overlapping observations still trace to Suzuki’s study.",
+    "metrics": [
+      {
+        "value": "2",
+        "label": "publications"
+      },
+      {
+        "value": "1",
+        "label": "shared data lineage"
+      }
+    ],
+    "claim": "claim:shared-observations",
+    "layers": [
+      [
+        "claim:shared-observations"
+      ],
+      [
+        "evidence:suzuki-cohort",
+        "evidence:good-reuse"
+      ],
+      [
+        "source:suzuki-2022",
+        "source:good-2026"
+      ],
+      [
+        "dataset:suzuki-dryad"
+      ]
+    ]
+  },
+  {
+    "id": "case:nested-samples",
+    "label": "Sampling units",
+    "question": "How many people or pregnancies contributed the measured tissue?",
+    "finding": "The analyses report 844 esophageal pieces from nine donors and 86 bulk placental samples from 37 term placentas. Reflect the relevant nesting before comparing counts.",
+    "metrics": [
+      {
+        "value": "844 / 9",
+        "label": "esophageal pieces / donors"
+      },
+      {
+        "value": "86 / 37",
+        "label": "bulk samples / term placentas"
+      }
+    ],
+    "claim": "claim:unit-of-inference",
+    "layers": [
+      [
+        "claim:unit-of-inference"
+      ],
+      [
+        "evidence:martincorena-units",
+        "evidence:coorens-units"
+      ],
+      [
+        "source:martincorena-2018",
+        "source:coorens-2021"
+      ]
+    ]
+  },
+  {
+    "id": "case:pedigree",
+    "label": "A corrected pedigree",
+    "question": "Which generation and parent does the withdrawal experiment identify?",
+    "finding": "The pedigree identifies F5 dams. The reported shift persists in F6 and returns to the baseline range in F7 and F8. The atlas preserves the earlier attribution and shows the basis for the correction.",
+    "metrics": [
+      {
+        "value": "F5",
+        "label": "withdrawal pedigree"
+      },
+      {
+        "value": "F6",
+        "label": "shifted phenotype"
+      },
+      {
+        "value": "F7–F8",
+        "label": "return to baseline range"
+      }
+    ],
+    "claim": "claim:withdrawal-pedigree",
+    "layers": [
+      [
+        "claim:withdrawal-pedigree",
+        "claim:lasting-inheritance"
+      ],
+      [
+        "decision:cropley-source-check",
+        "decision:moore-prior-account"
+      ],
+      [
+        "evidence:cropley-pedigree",
+        "evidence:moore-description"
+      ],
+      [
+        "source:cropley-2012",
+        "source:moore-2015"
+      ]
+    ]
+  },
+  {
+    "id": "case:fitness-scales",
+    "label": "Comparable measures",
+    "question": "Can the panels in Lynch’s figure be read as one distribution?",
+    "finding": "The panels use log fitness, a selection coefficient and relative growth rate. Their agreement in visual shape supports a qualitative comparison with the axes preserved.",
+    "metrics": [
+      {
+        "value": "Log fitness",
+        "label": "response scale"
+      },
+      {
+        "value": "Selection coefficient",
+        "label": "response scale"
+      },
+      {
+        "value": "Relative growth rate",
+        "label": "response scale"
+      }
+    ],
+    "claim": "claim:separate-scales",
+    "layers": [
+      [
+        "claim:separate-scales"
+      ],
+      [
+        "evidence:lynch-scales"
+      ],
+      [
+        "source:lynch-2024"
+      ]
+    ]
+  }
+]

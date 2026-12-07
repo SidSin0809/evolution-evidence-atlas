@@ -1,0 +1,62 @@
+{
+  "purpose": "Proposed evaluation fixture for a future reader study. No empirical scores are assigned.",
+  "items": [
+    {
+      "id": "shared-data",
+      "case": "case:shared-data",
+      "question": "Do the two publications contribute two independently recruited cohorts?",
+      "expected": "No. The trace shows data reuse from one lineage.",
+      "required": [
+        "evidence:good-reuse",
+        "dataset:suzuki-dryad"
+      ]
+    },
+    {
+      "id": "esophagus-denominator",
+      "case": "case:nested-samples",
+      "question": "Which unit gives the denominator for a donor-age comparison?",
+      "expected": "Nine donors. The 844 measurements come from nested tissue pieces.",
+      "required": [
+        "evidence:martincorena-units"
+      ]
+    },
+    {
+      "id": "placental-denominator",
+      "case": "case:nested-samples",
+      "question": "Which count describes the bulk placental sampling frame?",
+      "expected": "86 bulk samples from 37 term placentas, with microdissections reported separately.",
+      "required": [
+        "evidence:coorens-units"
+      ]
+    },
+    {
+      "id": "pedigree-correction",
+      "case": "case:pedigree",
+      "question": "Which parental role does the original withdrawal pedigree support?",
+      "expected": "F5 dams, based on the primary article and its pedigree and distribution figures.",
+      "required": [
+        "decision:cropley-source-check",
+        "evidence:cropley-pedigree"
+      ]
+    },
+    {
+      "id": "unresolved-mechanism",
+      "case": "case:pedigree",
+      "question": "Can the displayed outcome identify the molecular carrier or establish indefinite inheritance?",
+      "expected": "The outcome and pedigree delimit persistence within the observed comparison. The molecular carrier and general mechanism remain open.",
+      "required": [
+        "claim:lasting-inheritance",
+        "evidence:cropley-pedigree"
+      ]
+    },
+    {
+      "id": "fitness-axis",
+      "case": "case:fitness-scales",
+      "question": "What has to be shown before treating the three panels as one numerical distribution?",
+      "expected": "An evidence-backed mapping of their different response scales and relevant experimental contexts.",
+      "required": [
+        "evidence:lynch-scales"
+      ]
+    }
+  ]
+}

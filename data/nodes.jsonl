@@ -1,0 +1,27 @@
+{"id":"atlas:evolution","type":"atlas","label":"Evolution Evidence Atlas"}
+{"id":"case:shared-data","type":"case","label":"Independent evidence","description":"Study lineage and cohort reuse"}
+{"id":"case:nested-samples","type":"case","label":"Sampling units","description":"Tissue measurements and independent donors"}
+{"id":"case:pedigree","type":"case","label":"A corrected pedigree","description":"A textbook account checked against the original study"}
+{"id":"case:fitness-scales","type":"case","label":"Comparable measures","description":"Fitness distributions on different axes"}
+{"id":"claim:shared-observations","type":"claim","label":"Two publications share observations","description":"Suzuki and Good differ in their analyses of overlapping observations. A second publication does not by itself add an independently recruited cohort.","status":"supported_within_scope"}
+{"id":"claim:unit-of-inference","type":"claim","label":"Pieces are nested within donors","description":"Sample counts describe measured tissue pieces. A donor-level or pregnancy-level inference needs the corresponding sampling denominator.","status":"supported_within_scope"}
+{"id":"claim:withdrawal-pedigree","type":"claim","label":"The pedigree identifies F5 dams","description":"The original experiment distinguishes the parental animals in F5 from the phenotypes measured in the later generations.","status":"supported_within_scope"}
+{"id":"claim:lasting-inheritance","type":"claim","label":"The long-term inheritance mechanism remains open","description":"The observed reversal limits a claim of indefinite phenotypic persistence in this experiment. The available comparison does not establish a general molecular mechanism.","status":"open"}
+{"id":"decision:moore-prior-account","type":"decision","label":"Earlier attribution","description":"The published book passage attributed the comparison to male animals.","status":"superseded_within_case"}
+{"id":"decision:cropley-source-check","type":"decision","label":"Correction grounded in the primary pedigree","description":"The original pedigree identifies maternal carriers for this comparison. The earlier account remains in the trace as the statement that prompted review.","status":"supported_within_scope"}
+{"id":"claim:separate-scales","type":"claim","label":"Similar distributions use different scales","description":"The panels compare distinct quantities. A defensible synthesis keeps each outcome on its native scale until a conversion is documented.","status":"qualified"}
+{"id":"source:suzuki-2022","type":"source","label":"Suzuki et al. · Science, 2022"}
+{"id":"source:good-2026","type":"source","label":"Good · mBio, 2026"}
+{"id":"dataset:suzuki-dryad","type":"dataset","label":"Suzuki phylogenies · Dryad"}
+{"id":"source:martincorena-2018","type":"source","label":"Martincorena et al. · Science, 2018"}
+{"id":"source:coorens-2021","type":"source","label":"Coorens et al. · Nature, 2021"}
+{"id":"source:cropley-2012","type":"source","label":"Cropley et al. · Proceedings B, 2012"}
+{"id":"source:moore-2015","type":"source","label":"Moore · The Developing Genome, 2015"}
+{"id":"source:lynch-2024","type":"source","label":"Lynch · Evolutionary Cell Biology, 2024"}
+{"id":"evidence:suzuki-cohort","type":"evidence","label":"Paired observations across populations"}
+{"id":"evidence:good-reuse","type":"evidence","label":"New analysis of the same source cohort"}
+{"id":"evidence:martincorena-units","type":"evidence","label":"844 esophageal pieces from nine donors"}
+{"id":"evidence:coorens-units","type":"evidence","label":"86 bulk placental samples from 37 term placentas"}
+{"id":"evidence:moore-description","type":"evidence","label":"The role assigned in the earlier account"}
+{"id":"evidence:cropley-pedigree","type":"evidence","label":"Withdrawal followed across generations"}
+{"id":"evidence:lynch-scales","type":"evidence","label":"Three measures in separate panels"}

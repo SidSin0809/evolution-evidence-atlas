@@ -1,0 +1,17 @@
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.sqlite
+*.sqlite3
+*.db
+*.pdf
+*.epub
+.env
+Source/
+Analysis/
+Working/
+Logs/
+Recovery/
+Memory/
+Networks/
+local_data/

@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "label",
+    "source_id",
+    "release_id",
+    "role",
+    "locator",
+    "observation",
+    "measured_unit",
+    "inference_unit",
+    "limits",
+    "independence_group"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^evidence:[a-z0-9_.-]+$"
+    },
+    "label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_id": {
+      "type": "string",
+      "pattern": "^source:[a-z0-9_.-]+$"
+    },
+    "release_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_]+$"
+    },
+    "role": {
+      "enum": [
+        "observational_result",
+        "experimental_result",
+        "reanalysis",
+        "documentary_account",
+        "original_figure_review"
+      ]
+    },
+    "locator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reference",
+        "physical_pages",
+        "printed_pages"
+      ],
+      "properties": {
+        "reference": {
+          "type": "string",
+          "minLength": 1
+        },
+        "physical_pages": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "printed_pages": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        }
+      }
+    },
+    "observation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "measured_unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "inference_unit": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limits": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "independence_group": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

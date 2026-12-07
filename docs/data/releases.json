@@ -1,0 +1,2257 @@
+{
+  "current": "corpus_completion_20261128_v67",
+  "releases": [
+    {
+      "id": "corpus_completion_20261128_v67",
+      "label": "corpus completion 20261128 v67",
+      "family": "corpus",
+      "date": "2026-11-28T20:40:33.276623+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261128_v66",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 473790,
+        "graph_edges": 4987249,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9938,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 201
+      }
+    },
+    {
+      "id": "corpus_completion_20261128_v66",
+      "label": "corpus completion 20261128 v66",
+      "family": "corpus",
+      "date": "2026-11-28T19:58:56.156096+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261128_v65",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 472568,
+        "graph_edges": 4955914,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9930,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 209
+      }
+    },
+    {
+      "id": "corpus_completion_20261128_v65",
+      "label": "corpus completion 20261128 v65",
+      "family": "corpus",
+      "date": "2026-11-28T19:12:13.394038+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261128_v64",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 471265,
+        "graph_edges": 4924494,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9912,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 241
+      }
+    },
+    {
+      "id": "corpus_completion_20261128_v64",
+      "label": "corpus completion 20261128 v64",
+      "family": "corpus",
+      "date": "2026-11-28T18:28:17.381870+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261123_v63",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 470047,
+        "graph_edges": 4893486,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9898,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 270
+      }
+    },
+    {
+      "id": "corpus_completion_20261123_v63",
+      "label": "corpus completion 20261123 v63",
+      "family": "corpus",
+      "date": "2026-11-23T10:49:54.996603+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261123_v62",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 468529,
+        "graph_edges": 4861212,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9872,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 276
+      }
+    },
+    {
+      "id": "corpus_completion_20261123_v62",
+      "label": "corpus completion 20261123 v62",
+      "family": "corpus",
+      "date": "2026-11-23T09:05:00.283245+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v61",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 461768,
+        "graph_edges": 4787707,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9722,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 341
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v61",
+      "label": "corpus completion 20261122 v61",
+      "family": "corpus",
+      "date": "2026-11-23T08:11:55.885886+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v60",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 460707,
+        "graph_edges": 4731068,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 352
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v60",
+      "label": "corpus completion 20261122 v60",
+      "family": "corpus",
+      "date": "2026-11-23T07:12:10.063119+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v59",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 460165,
+        "graph_edges": 4691792,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 352
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v59",
+      "label": "corpus completion 20261122 v59",
+      "family": "corpus",
+      "date": "2026-11-23T06:38:16.981080+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v58",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 459593,
+        "graph_edges": 4652504,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 352
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v58",
+      "label": "corpus completion 20261122 v58",
+      "family": "corpus",
+      "date": "2026-11-23T06:14:06.401165+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v57",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 459051,
+        "graph_edges": 4634237,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 352
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v57",
+      "label": "corpus completion 20261122 v57",
+      "family": "corpus",
+      "date": "2026-11-23T05:48:38.969509+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v56",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 458399,
+        "graph_edges": 4506208,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 352
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v56",
+      "label": "corpus completion 20261122 v56",
+      "family": "corpus",
+      "date": "2026-11-23T05:09:58.852447+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v55",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 457869,
+        "graph_edges": 4488482,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 352
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v55",
+      "label": "corpus completion 20261122 v55",
+      "family": "corpus",
+      "date": "2026-11-23T04:45:52.164042+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v54",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 457387,
+        "graph_edges": 4470397,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 353
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v54",
+      "label": "corpus completion 20261122 v54",
+      "family": "corpus",
+      "date": "2026-11-23T04:25:03.060736+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v53",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 456822,
+        "graph_edges": 4452720,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 353
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v53",
+      "label": "corpus completion 20261122 v53",
+      "family": "corpus",
+      "date": "2026-11-23T03:39:13.319760+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v52",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 456202,
+        "graph_edges": 4434979,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9677,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 353
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v52",
+      "label": "corpus completion 20261122 v52",
+      "family": "corpus",
+      "date": "2026-11-23T03:16:01.529719+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v51",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 455549,
+        "graph_edges": 4417235,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9676,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 357
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v51",
+      "label": "corpus completion 20261122 v51",
+      "family": "corpus",
+      "date": "2026-11-23T02:48:58.859015+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v50",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 454407,
+        "graph_edges": 4398458,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9669,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 362
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v50",
+      "label": "corpus completion 20261122 v50",
+      "family": "corpus",
+      "date": "2026-11-23T02:24:26.219133+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v49",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 452863,
+        "graph_edges": 4378919,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9661,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 364
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v49",
+      "label": "corpus completion 20261122 v49",
+      "family": "corpus",
+      "date": "2026-11-23T02:04:30.371706+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v48",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 451838,
+        "graph_edges": 4360521,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9655,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 366
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v48",
+      "label": "corpus completion 20261122 v48",
+      "family": "corpus",
+      "date": "2026-11-23T01:37:29.761294+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v47",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 450865,
+        "graph_edges": 4342264,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9653,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 369
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v47",
+      "label": "corpus completion 20261122 v47",
+      "family": "corpus",
+      "date": "2026-11-23T01:10:54.787808+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v46",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 449981,
+        "graph_edges": 4324220,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9652,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 373
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v46",
+      "label": "corpus completion 20261122 v46",
+      "family": "corpus",
+      "date": "2026-11-23T00:44:56.177849+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v45",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 448388,
+        "graph_edges": 4302329,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9652,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 373
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v45",
+      "label": "corpus completion 20261122 v45",
+      "family": "corpus",
+      "date": "2026-11-23T00:15:45.645200+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v44",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 446794,
+        "graph_edges": 4280641,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9652,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 373
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v44",
+      "label": "corpus completion 20261122 v44",
+      "family": "corpus",
+      "date": "2026-11-22T23:39:28.833755+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261122_v43",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 445892,
+        "graph_edges": 4273596,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9651,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 373
+      }
+    },
+    {
+      "id": "corpus_completion_20261122_v43",
+      "label": "corpus completion 20261122 v43",
+      "family": "corpus",
+      "date": "2026-11-22T23:02:41.895315+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v42",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 444201,
+        "graph_edges": 4264094,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9645,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 851
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v42",
+      "label": "corpus completion 20261121 v42",
+      "family": "corpus",
+      "date": "2026-11-22T22:28:42.227624+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v41",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 443246,
+        "graph_edges": 4256687,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9645,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 1020
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v41",
+      "label": "corpus completion 20261121 v41",
+      "family": "corpus",
+      "date": "2026-11-22T21:47:51.603721+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v40",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 440463,
+        "graph_edges": 4244817,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9606,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 1737
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v40",
+      "label": "corpus completion 20261121 v40",
+      "family": "corpus",
+      "date": "2026-11-22T21:05:40.393805+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v39",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 437782,
+        "graph_edges": 4232203,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9519,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 2351
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v39",
+      "label": "corpus completion 20261121 v39",
+      "family": "corpus",
+      "date": "2026-11-22T20:29:32.756850+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v38",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 435011,
+        "graph_edges": 4219815,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9458,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 2968
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v38",
+      "label": "corpus completion 20261121 v38",
+      "family": "corpus",
+      "date": "2026-11-22T19:42:07.823713+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v37",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 432797,
+        "graph_edges": 4208405,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9396,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 3604
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v37",
+      "label": "corpus completion 20261121 v37",
+      "family": "corpus",
+      "date": "2026-11-22T18:55:48.529549+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v36",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 430747,
+        "graph_edges": 4198056,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 4112
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v36",
+      "label": "corpus completion 20261121 v36",
+      "family": "corpus",
+      "date": "2026-11-22T18:23:11.542150+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v35",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 428134,
+        "graph_edges": 4185834,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 4300
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v35",
+      "label": "corpus completion 20261121 v35",
+      "family": "corpus",
+      "date": "2026-11-22T17:40:11.413088+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v34",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 426676,
+        "graph_edges": 4175098,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 4537
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v34",
+      "label": "corpus completion 20261121 v34",
+      "family": "corpus",
+      "date": "2026-11-22T16:52:33.586765+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v33",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 262214,
+        "graph_edges": 3585011,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 4537
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v33",
+      "label": "corpus completion 20261121 v33",
+      "family": "corpus",
+      "date": "2026-11-22T15:41:30.568911+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v32",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 252642,
+        "graph_edges": 3350782,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 4910
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v32",
+      "label": "corpus completion 20261121 v32",
+      "family": "corpus",
+      "date": "2026-11-22T14:19:32.798169+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v31",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 243486,
+        "graph_edges": 3123581,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 5236
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v31",
+      "label": "corpus completion 20261121 v31",
+      "family": "corpus",
+      "date": "2026-11-22T12:31:36.128590+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v30",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 234493,
+        "graph_edges": 2902223,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 5577
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v30",
+      "label": "corpus completion 20261121 v30",
+      "family": "corpus",
+      "date": "2026-11-22T11:07:02.044819+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v29",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 225594,
+        "graph_edges": 2686416,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 5918
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v29",
+      "label": "corpus completion 20261121 v29",
+      "family": "corpus",
+      "date": "2026-11-22T07:45:28.110431+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v28",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 216909,
+        "graph_edges": 2477470,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9186,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 6261
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v28",
+      "label": "corpus completion 20261121 v28",
+      "family": "corpus",
+      "date": "2026-11-22T06:38:03.341250+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v27",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 206781,
+        "graph_edges": 2267924,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9145,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 6972
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v27",
+      "label": "corpus completion 20261121 v27",
+      "family": "corpus",
+      "date": "2026-11-22T05:59:42.736606+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v26",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 198871,
+        "graph_edges": 2075183,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9132,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 7172
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v26",
+      "label": "corpus completion 20261121 v26",
+      "family": "corpus",
+      "date": "2026-11-22T05:23:56.533562+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v25",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 190979,
+        "graph_edges": 1886604,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9122,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 7401
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v25",
+      "label": "corpus completion 20261121 v25",
+      "family": "corpus",
+      "date": "2026-11-22T04:45:25.126265+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v24",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 182981,
+        "graph_edges": 1702803,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9111,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 7621
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v24",
+      "label": "corpus completion 20261121 v24",
+      "family": "corpus",
+      "date": "2026-11-22T04:10:43.976930+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v23",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 174956,
+        "graph_edges": 1523929,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9075,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 7872
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v23",
+      "label": "corpus completion 20261121 v23",
+      "family": "corpus",
+      "date": "2026-11-22T03:33:25.930192+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v22",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 167250,
+        "graph_edges": 1353795,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9041,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 8071
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v22",
+      "label": "corpus completion 20261121 v22",
+      "family": "corpus",
+      "date": "2026-11-22T02:59:51.424765+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v21",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 159914,
+        "graph_edges": 1087070,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 9013,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 8292
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v21",
+      "label": "corpus completion 20261121 v21",
+      "family": "corpus",
+      "date": "2026-11-22T02:25:43.141970+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v20",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 152727,
+        "graph_edges": 982495,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8986,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 8495
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v20",
+      "label": "corpus completion 20261121 v20",
+      "family": "corpus",
+      "date": "2026-11-22T01:58:02.457742+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v19",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 145894,
+        "graph_edges": 880242,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8966,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 8660
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v19",
+      "label": "corpus completion 20261121 v19",
+      "family": "corpus",
+      "date": "2026-11-22T01:30:23.854983+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v18",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 139352,
+        "graph_edges": 780431,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8946,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 8810
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v18",
+      "label": "corpus completion 20261121 v18",
+      "family": "corpus",
+      "date": "2026-11-22T01:03:15.459483+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v17",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 132942,
+        "graph_edges": 681548,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8939,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 9070
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v17",
+      "label": "corpus completion 20261121 v17",
+      "family": "corpus",
+      "date": "2026-11-21T23:46:29.537336+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v16",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 126357,
+        "graph_edges": 583505,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8939,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 9376
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v16",
+      "label": "corpus completion 20261121 v16",
+      "family": "corpus",
+      "date": "2026-11-21T23:01:35.739377+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v15",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 116738,
+        "graph_edges": 475985,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8833,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 9655
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v15",
+      "label": "corpus completion 20261121 v15",
+      "family": "corpus",
+      "date": "2026-11-21T21:50:47.599558+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v14",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 107649,
+        "graph_edges": 370227,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8701,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 10739
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v14",
+      "label": "corpus completion 20261121 v14",
+      "family": "corpus",
+      "date": "2026-11-21T21:03:43.786222+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v13",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 87462,
+        "graph_edges": 207742,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8621,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 11553
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v13",
+      "label": "corpus completion 20261121 v13",
+      "family": "corpus",
+      "date": "2026-11-21T20:05:18.411105+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v12",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 65574,
+        "graph_edges": 132002,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8448,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 12500
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v12",
+      "label": "corpus completion 20261121 v12",
+      "family": "corpus",
+      "date": "2026-11-21T19:16:16.495156+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v11",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 64013,
+        "graph_edges": 127116,
+        "source_files": 331,
+        "collections": 8,
+        "native_credited": 8361,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 13449
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v11",
+      "label": "corpus completion 20261121 v11",
+      "family": "corpus",
+      "date": "2026-11-21T18:24:13.753020+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v10",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 58446,
+        "graph_edges": 118465,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8296,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 10504
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v10",
+      "label": "corpus completion 20261121 v10",
+      "family": "corpus",
+      "date": "2026-11-21T18:18:03.364918+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v9",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 58294,
+        "graph_edges": 118020,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8296,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 10585
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v9",
+      "label": "corpus completion 20261121 v9",
+      "family": "corpus",
+      "date": "2026-11-21T18:13:37.345627+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v6",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 58077,
+        "graph_edges": 117433,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8296,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 10694
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v6",
+      "label": "corpus completion 20261121 v6",
+      "family": "corpus",
+      "date": "2026-11-21T17:57:37.230264+00:00",
+      "sealed": true,
+      "parent": "corpus_completion_20261121_v5",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 56962,
+        "graph_edges": 114360,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8192,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 11372
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v5",
+      "label": "corpus completion 20261121 v5",
+      "family": "corpus",
+      "date": "2026-11-21T17:46:48.684764+00:00",
+      "sealed": true,
+      "parent": "corpus_integration_20261119_v1",
+      "parent_basis": "commit declaration",
+      "counts": {
+        "graph_nodes": 56433,
+        "graph_edges": 112889,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8155,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 11660
+      }
+    },
+    {
+      "id": "corpus_integration_20261119_v1",
+      "label": "corpus integration 20261119 v1",
+      "family": "corpus",
+      "date": "2026-11-20T04:52:07.131895+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 44990,
+        "graph_edges": 87597,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8127,
+        "native_expected": 11244
+      }
+    },
+    {
+      "id": "pilot_20261119_v10",
+      "label": "pilot 20261119 v10",
+      "family": "pilot",
+      "date": "2026-11-20T03:03:54.325517+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 1396,
+        "graph_edges": 1809,
+        "source_files": 314,
+        "evidence_links": 829
+      }
+    },
+    {
+      "id": "pilot_20261119_v9",
+      "label": "pilot 20261119 v9",
+      "family": "pilot",
+      "date": "2026-11-20T02:26:40.915401+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 1156,
+        "graph_edges": 1439,
+        "source_files": 314,
+        "evidence_links": 577
+      }
+    },
+    {
+      "id": "pilot_20261119_v8",
+      "label": "pilot 20261119 v8",
+      "family": "pilot",
+      "date": "2026-11-20T02:12:09.919317+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 1109,
+        "graph_edges": 1363,
+        "source_files": 314,
+        "evidence_links": 520
+      }
+    },
+    {
+      "id": "pilot_20261119_v7",
+      "label": "pilot 20261119 v7",
+      "family": "pilot",
+      "date": "2026-11-20T01:32:03.503553+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 984,
+        "graph_edges": 1171,
+        "source_files": 314,
+        "evidence_links": 393
+      }
+    },
+    {
+      "id": "pilot_20261119_v6",
+      "label": "pilot 20261119 v6",
+      "family": "pilot",
+      "date": "2026-11-20T00:00:15.911318+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 866,
+        "graph_edges": 995,
+        "source_files": 314,
+        "evidence_links": 270
+      }
+    },
+    {
+      "id": "pilot_20261119_v5",
+      "label": "pilot 20261119 v5",
+      "family": "pilot",
+      "date": "2026-11-19T23:56:40.969313+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 866,
+        "graph_edges": 995,
+        "source_files": 314,
+        "evidence_links": 270
+      }
+    },
+    {
+      "id": "pilot_20261119_v4",
+      "label": "pilot 20261119 v4",
+      "family": "pilot",
+      "date": "2026-11-19T23:53:22.550087+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 866,
+        "graph_edges": 995,
+        "source_files": 314,
+        "evidence_links": 270
+      }
+    },
+    {
+      "id": "pilot_20261119_v3",
+      "label": "pilot 20261119 v3",
+      "family": "pilot",
+      "date": "2026-11-19T23:48:13.862175+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 844,
+        "graph_edges": 964,
+        "source_files": 314,
+        "evidence_links": 252
+      }
+    },
+    {
+      "id": "pilot_20261119_v2",
+      "label": "pilot 20261119 v2",
+      "family": "pilot",
+      "date": "2026-11-19T23:35:56.969956+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {
+        "graph_nodes": 781,
+        "graph_edges": 855,
+        "source_files": 314,
+        "evidence_links": 145
+      }
+    },
+    {
+      "id": "developing_genome_v125_postcutoff_v1",
+      "label": "developing genome v125 postcutoff v1",
+      "family": "scoped",
+      "date": "2026-11-15T04:08:48.870275+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v125",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v125",
+      "label": "scoped continuation v125",
+      "family": "scoped",
+      "date": "2026-11-15T02:19:57.915932+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v124",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v124",
+      "label": "scoped continuation v124",
+      "family": "scoped",
+      "date": "2026-11-15T01:06:33.558864+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v123",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v123",
+      "label": "scoped continuation v123",
+      "family": "scoped",
+      "date": "2026-11-14T23:49:50.362502+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v122",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v122",
+      "label": "scoped continuation v122",
+      "family": "scoped",
+      "date": "2026-11-14T23:05:56.371689+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v121",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v121",
+      "label": "scoped continuation v121",
+      "family": "scoped",
+      "date": "2026-11-14T22:18:20.108867+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v120",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v120",
+      "label": "scoped continuation v120",
+      "family": "scoped",
+      "date": "2026-11-14T21:08:46.168854+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v119",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v119",
+      "label": "scoped continuation v119",
+      "family": "scoped",
+      "date": "2026-11-14T20:37:36.867039+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v118",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v118",
+      "label": "scoped continuation v118",
+      "family": "scoped",
+      "date": "2026-11-14T20:12:16.703638+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v117",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v117",
+      "label": "scoped continuation v117",
+      "family": "scoped",
+      "date": "2026-11-14T19:48:15.978632+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v116",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v116",
+      "label": "scoped continuation v116",
+      "family": "scoped",
+      "date": "2026-11-14T19:31:41.952248+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v115",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v115",
+      "label": "scoped continuation v115",
+      "family": "scoped",
+      "date": "2026-11-14T19:14:12.555352+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v114",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v114",
+      "label": "scoped continuation v114",
+      "family": "scoped",
+      "date": "2026-11-14T19:00:55.686135+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v113",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v113",
+      "label": "scoped continuation v113",
+      "family": "scoped",
+      "date": "2026-11-14T18:44:26.524335+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v112",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v112",
+      "label": "scoped continuation v112",
+      "family": "scoped",
+      "date": "2026-11-14T18:22:02.767682+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v111",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v111",
+      "label": "scoped continuation v111",
+      "family": "scoped",
+      "date": "2026-11-14T18:11:58.314421+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v110",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v110",
+      "label": "scoped continuation v110",
+      "family": "scoped",
+      "date": "2026-11-14T17:49:49.776029+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v109",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v109",
+      "label": "scoped continuation v109",
+      "family": "scoped",
+      "date": "2026-11-14T17:38:56.339000+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v108",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v108",
+      "label": "scoped continuation v108",
+      "family": "scoped",
+      "date": "2026-11-14T17:18:57.693252+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v107",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v107",
+      "label": "scoped continuation v107",
+      "family": "scoped",
+      "date": "2026-11-14T16:57:36.042071+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v106",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v106",
+      "label": "scoped continuation v106",
+      "family": "scoped",
+      "date": "2026-11-14T16:44:38.682678+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v105",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v105",
+      "label": "scoped continuation v105",
+      "family": "scoped",
+      "date": "2026-11-14T16:33:30.067283+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v104",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v104",
+      "label": "scoped continuation v104",
+      "family": "scoped",
+      "date": "2026-11-14T16:22:38.672869+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v103",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v103",
+      "label": "scoped continuation v103",
+      "family": "scoped",
+      "date": "2026-11-14T16:06:57.702021+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v102",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v102",
+      "label": "scoped continuation v102",
+      "family": "scoped",
+      "date": "2026-11-14T15:41:01.196739+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v101",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v101",
+      "label": "scoped continuation v101",
+      "family": "scoped",
+      "date": "2026-11-14T15:22:34.998058+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v100",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v100",
+      "label": "scoped continuation v100",
+      "family": "scoped",
+      "date": "2026-11-14T15:04:51.063822+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v99",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v99",
+      "label": "scoped continuation v99",
+      "family": "scoped",
+      "date": "2026-11-14T14:52:18.442428+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v98",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v98",
+      "label": "scoped continuation v98",
+      "family": "scoped",
+      "date": "2026-11-14T14:38:48.000043+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v97",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v97",
+      "label": "scoped continuation v97",
+      "family": "scoped",
+      "date": "2026-11-14T14:09:47.739675+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v96",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v96",
+      "label": "scoped continuation v96",
+      "family": "scoped",
+      "date": "2026-11-14T14:01:26.865553+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v95",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v95",
+      "label": "scoped continuation v95",
+      "family": "scoped",
+      "date": "2026-11-14T13:35:12.169611+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v94",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v94",
+      "label": "scoped continuation v94",
+      "family": "scoped",
+      "date": "2026-11-14T13:19:23.361758+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v93",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v93",
+      "label": "scoped continuation v93",
+      "family": "scoped",
+      "date": "2026-11-14T12:58:47.456557+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v92",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v92",
+      "label": "scoped continuation v92",
+      "family": "scoped",
+      "date": "2026-11-14T12:47:42.450454+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v91",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v91",
+      "label": "scoped continuation v91",
+      "family": "scoped",
+      "date": "2026-11-14T12:38:19.598555+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v90",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v90",
+      "label": "scoped continuation v90",
+      "family": "scoped",
+      "date": "2026-11-14T12:25:06.418744+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v89",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v89",
+      "label": "scoped continuation v89",
+      "family": "scoped",
+      "date": "2026-11-14T12:05:56.233026+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v88",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v88",
+      "label": "scoped continuation v88",
+      "family": "scoped",
+      "date": "2026-11-14T11:53:48.316961+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v87",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v87",
+      "label": "scoped continuation v87",
+      "family": "scoped",
+      "date": "2026-11-14T11:30:38.531495+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v86",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v86",
+      "label": "scoped continuation v86",
+      "family": "scoped",
+      "date": "2026-11-14T11:11:33.345670+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v85",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v85",
+      "label": "scoped continuation v85",
+      "family": "scoped",
+      "date": "2026-11-14T10:53:30.973980+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v84",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v84",
+      "label": "scoped continuation v84",
+      "family": "scoped",
+      "date": "2026-11-14T10:44:14.623996+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v83",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v83",
+      "label": "scoped continuation v83",
+      "family": "scoped",
+      "date": "2026-11-14T10:34:19.476711+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v82",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v82",
+      "label": "scoped continuation v82",
+      "family": "scoped",
+      "date": "2026-11-14T10:20:13.671500+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v81",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v81",
+      "label": "scoped continuation v81",
+      "family": "scoped",
+      "date": "2026-11-14T10:05:27.015879+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v80",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v80",
+      "label": "scoped continuation v80",
+      "family": "scoped",
+      "date": "2026-11-14T09:29:45.688318+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v79",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v79",
+      "label": "scoped continuation v79",
+      "family": "scoped",
+      "date": "2026-11-14T09:07:44.868422+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v78",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v78",
+      "label": "scoped continuation v78",
+      "family": "scoped",
+      "date": "2026-11-14T08:45:06.576785+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v77",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v77",
+      "label": "scoped continuation v77",
+      "family": "scoped",
+      "date": "2026-11-14T08:10:21.616907+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v76",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v76",
+      "label": "scoped continuation v76",
+      "family": "scoped",
+      "date": "2026-11-14T07:46:03.454717+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v75",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v75",
+      "label": "scoped continuation v75",
+      "family": "scoped",
+      "date": "2026-11-14T07:20:28.618381+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v74",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v74",
+      "label": "scoped continuation v74",
+      "family": "scoped",
+      "date": "2026-11-14T06:45:39.540631+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v73",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v73",
+      "label": "scoped continuation v73",
+      "family": "scoped",
+      "date": "2026-11-14T06:24:18.090341+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v72",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v72",
+      "label": "scoped continuation v72",
+      "family": "scoped",
+      "date": "2026-11-14T06:03:47.132253+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v71",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v71",
+      "label": "scoped continuation v71",
+      "family": "scoped",
+      "date": "2026-11-14T05:49:10.198542+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v70",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v70",
+      "label": "scoped continuation v70",
+      "family": "scoped",
+      "date": "2026-11-14T05:33:57.043712+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v69",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v69",
+      "label": "scoped continuation v69",
+      "family": "scoped",
+      "date": "2026-11-14T05:23:30.539604+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v68",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v68",
+      "label": "scoped continuation v68",
+      "family": "scoped",
+      "date": "2026-11-14T05:16:26.613644+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v67",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v67",
+      "label": "scoped continuation v67",
+      "family": "scoped",
+      "date": "2026-11-14T04:46:35.159332+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v66",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v66",
+      "label": "scoped continuation v66",
+      "family": "scoped",
+      "date": "2026-11-14T04:30:07.271339+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v65",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v65",
+      "label": "scoped continuation v65",
+      "family": "scoped",
+      "date": "2026-11-14T04:24:34.410477+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v64",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v64",
+      "label": "scoped continuation v64",
+      "family": "scoped",
+      "date": "2026-11-14T04:07:17.673586+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v63",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v63",
+      "label": "scoped continuation v63",
+      "family": "scoped",
+      "date": "2026-11-14T03:59:50.249891+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v62",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v62",
+      "label": "scoped continuation v62",
+      "family": "scoped",
+      "date": "2026-11-14T03:44:11.483209+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v61",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v61",
+      "label": "scoped continuation v61",
+      "family": "scoped",
+      "date": "2026-11-14T03:34:07.248060+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v60",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v60",
+      "label": "scoped continuation v60",
+      "family": "scoped",
+      "date": "2026-11-14T03:26:57.665505+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v59",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v59",
+      "label": "scoped continuation v59",
+      "family": "scoped",
+      "date": "2026-11-14T03:12:59.807225+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v58",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v58",
+      "label": "scoped continuation v58",
+      "family": "scoped",
+      "date": "2026-11-14T03:05:36.793794+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v57",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v57",
+      "label": "scoped continuation v57",
+      "family": "scoped",
+      "date": "2026-11-14T02:48:24.519232+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v56",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v56",
+      "label": "scoped continuation v56",
+      "family": "scoped",
+      "date": "2026-11-14T02:38:13.548102+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v55",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v55",
+      "label": "scoped continuation v55",
+      "family": "scoped",
+      "date": "2026-11-14T02:06:29.999186+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v54",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v54",
+      "label": "scoped continuation v54",
+      "family": "scoped",
+      "date": "2026-11-14T00:48:48.650528+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v53",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v53",
+      "label": "scoped continuation v53",
+      "family": "scoped",
+      "date": "2026-11-14T00:43:53.958268+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v52",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v52",
+      "label": "scoped continuation v52",
+      "family": "scoped",
+      "date": "2026-11-14T00:36:00.130726+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v51",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v51",
+      "label": "scoped continuation v51",
+      "family": "scoped",
+      "date": "2026-11-14T00:22:05.310845+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v50",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v50",
+      "label": "scoped continuation v50",
+      "family": "scoped",
+      "date": "2026-11-14T00:12:18.410319+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v49",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v49",
+      "label": "scoped continuation v49",
+      "family": "scoped",
+      "date": "2026-11-14T00:01:41.788961+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v48",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v48",
+      "label": "scoped continuation v48",
+      "family": "scoped",
+      "date": "2026-11-13T23:54:12.292839+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v47",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v47",
+      "label": "scoped continuation v47",
+      "family": "scoped",
+      "date": "2026-11-13T23:33:19.393048+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v46",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v46",
+      "label": "scoped continuation v46",
+      "family": "scoped",
+      "date": "2026-11-13T23:30:13.473007+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v45",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v45",
+      "label": "scoped continuation v45",
+      "family": "scoped",
+      "date": "2026-11-13T23:03:42.842551+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v44",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v44",
+      "label": "scoped continuation v44",
+      "family": "scoped",
+      "date": "2026-11-13T22:49:05.693494+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v43",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v43",
+      "label": "scoped continuation v43",
+      "family": "scoped",
+      "date": "2026-11-13T22:26:15.607797+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v42",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v42",
+      "label": "scoped continuation v42",
+      "family": "scoped",
+      "date": "2026-11-13T21:51:59.640749+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v41",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v41",
+      "label": "scoped continuation v41",
+      "family": "scoped",
+      "date": "2026-11-13T21:37:25.133729+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v40",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v40",
+      "label": "scoped continuation v40",
+      "family": "scoped",
+      "date": "2026-11-13T21:31:20.053134+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v39",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v39",
+      "label": "scoped continuation v39",
+      "family": "scoped",
+      "date": "2026-11-13T21:13:55.575486+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v38",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v38",
+      "label": "scoped continuation v38",
+      "family": "scoped",
+      "date": "2026-11-13T21:01:05.812720+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v37",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v37",
+      "label": "scoped continuation v37",
+      "family": "scoped",
+      "date": "2026-11-13T20:52:57.580519+00:00",
+      "sealed": true,
+      "parent": "scoped_continuation_v36",
+      "parent_basis": "parent marker SHA-256",
+      "counts": {}
+    },
+    {
+      "id": "scoped_continuation_v36",
+      "label": "scoped continuation v36",
+      "family": "scoped",
+      "date": "2026-11-13T20:32:49.161385+00:00",
+      "sealed": true,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {}
+    },
+    {
+      "id": "corpus_completion_20261121_v8",
+      "label": "corpus completion 20261121 v8",
+      "family": "snapshot",
+      "date": null,
+      "sealed": false,
+      "parent": "corpus_completion_20261121_v6",
+      "parent_basis": "snapshot audit",
+      "counts": {
+        "graph_nodes": 57613,
+        "graph_edges": 116164,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8237,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 10983
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v7",
+      "label": "corpus completion 20261121 v7",
+      "family": "snapshot",
+      "date": null,
+      "sealed": false,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {}
+    },
+    {
+      "id": "corpus_completion_20261121_v4",
+      "label": "corpus completion 20261121 v4",
+      "family": "snapshot",
+      "date": null,
+      "sealed": false,
+      "parent": null,
+      "parent_basis": null,
+      "counts": {}
+    },
+    {
+      "id": "corpus_completion_20261121_v3",
+      "label": "corpus completion 20261121 v3",
+      "family": "snapshot",
+      "date": null,
+      "sealed": false,
+      "parent": "corpus_integration_20261119_v1",
+      "parent_basis": "snapshot audit",
+      "counts": {
+        "graph_nodes": 45519,
+        "graph_edges": 89071,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8148,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 11783
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v2",
+      "label": "corpus completion 20261121 v2",
+      "family": "snapshot",
+      "date": null,
+      "sealed": false,
+      "parent": "corpus_integration_20261119_v1",
+      "parent_basis": "snapshot audit",
+      "counts": {
+        "graph_nodes": 45341,
+        "graph_edges": 88588,
+        "source_files": 314,
+        "collections": 7,
+        "native_credited": 8148,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 11877
+      }
+    },
+    {
+      "id": "corpus_completion_20261121_v1",
+      "label": "corpus completion 20261121 v1",
+      "family": "snapshot",
+      "date": null,
+      "sealed": false,
+      "parent": "corpus_integration_20261119_v1",
+      "parent_basis": "snapshot audit",
+      "counts": {
+        "graph_nodes": 45170,
+        "graph_edges": 88091,
+        "source_files": 314,
+        "collections": 8,
+        "native_credited": 8142,
+        "native_expected": 11244,
+        "expanded_pdf_pages_remaining": 11979
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{"id":"atlas:evolution","type":"atlas","label":"Evolution Evidence Atlas"}
+{"id":"case:shared-data","type":"case","label":"Independent evidence","description":"Study lineage and cohort reuse"}
+{"id":"case:nested-samples","type":"case","label":"Sampling units","description":"Tissue measurements and independent donors"}
+{"id":"case:pedigree","type":"case","label":"A corrected pedigree","description":"A textbook account checked against the original study"}
+{"id":"case:fitness-scales","type":"case","label":"Comparable measures","description":"Fitness distributions on different axes"}
+{"id":"claim:shared-observations","type":"claim","label":"Two publications share observations","description":"Suzuki and Good differ in their analyses of overlapping observations. A second publication does not by itself add an independently recruited cohort.","status":"supported_within_scope"}
+{"id":"claim:unit-of-inference","type":"claim","label":"Pieces are nested within donors","description":"Sample counts describe measured tissue pieces. A donor-level or pregnancy-level inference needs the corresponding sampling denominator.","status":"supported_within_scope"}
+{"id":"claim:withdrawal-pedigree","type":"claim","label":"The pedigree identifies F5 dams","description":"The original experiment distinguishes the parental animals in F5 from the phenotypes measured in the later generations.","status":"supported_within_scope"}
+{"id":"claim:lasting-inheritance","type":"claim","label":"The long-term inheritance mechanism remains open","description":"The observed reversal limits a claim of indefinite phenotypic persistence in this experiment. The available comparison does not establish a general molecular mechanism.","status":"open"}
+{"id":"decision:moore-prior-account","type":"decision","label":"Earlier attribution","description":"The published book passage attributed the comparison to male animals.","status":"superseded_within_case"}
+{"id":"decision:cropley-source-check","type":"decision","label":"Correction grounded in the primary pedigree","description":"The original pedigree identifies maternal carriers for this comparison. The earlier account remains in the trace as the statement that prompted review.","status":"supported_within_scope"}
+{"id":"claim:separate-scales","type":"claim","label":"Similar distributions use different scales","description":"The panels compare distinct quantities. A defensible synthesis keeps each outcome on its native scale until a conversion is documented.","status":"qualified"}
+{"id":"source:suzuki-2022","type":"source","label":"Suzuki et al. · Science, 2022"}
+{"id":"source:good-2026","type":"source","label":"Good · mBio, 2026"}
+{"id":"dataset:suzuki-dryad","type":"dataset","label":"Suzuki phylogenies · Dryad"}
+{"id":"source:martincorena-2018","type":"source","label":"Martincorena et al. · Science, 2018"}
+{"id":"source:coorens-2021","type":"source","label":"Coorens et al. · Nature, 2021"}
+{"id":"source:cropley-2012","type":"source","label":"Cropley et al. · Proceedings B, 2012"}
+{"id":"source:moore-2015","type":"source","label":"Moore · The Developing Genome, 2015"}
+{"id":"source:lynch-2024","type":"source","label":"Lynch · Evolutionary Cell Biology, 2024"}
+{"id":"evidence:suzuki-cohort","type":"evidence","label":"Paired observations across populations"}
+{"id":"evidence:good-reuse","type":"evidence","label":"New analysis of the same source cohort"}
+{"id":"evidence:martincorena-units","type":"evidence","label":"844 esophageal pieces from nine donors"}
+{"id":"evidence:coorens-units","type":"evidence","label":"86 bulk placental samples from 37 term placentas"}
+{"id":"evidence:moore-description","type":"evidence","label":"The role assigned in the earlier account"}
+{"id":"evidence:cropley-pedigree","type":"evidence","label":"Withdrawal followed across generations"}
+{"id":"evidence:lynch-scales","type":"evidence","label":"Three measures in separate panels"}
+{"id":"release:corpus_completion_20261128_v67","type":"release","label":"corpus completion 20261128 v67"}
+{"id":"release:corpus_completion_20261128_v66","type":"release","label":"corpus completion 20261128 v66"}
+{"id":"release:corpus_completion_20261128_v65","type":"release","label":"corpus completion 20261128 v65"}
+{"id":"release:corpus_completion_20261128_v64","type":"release","label":"corpus completion 20261128 v64"}
+{"id":"release:corpus_completion_20261123_v63","type":"release","label":"corpus completion 20261123 v63"}
+{"id":"release:corpus_completion_20261123_v62","type":"release","label":"corpus completion 20261123 v62"}
+{"id":"release:corpus_completion_20261122_v61","type":"release","label":"corpus completion 20261122 v61"}
+{"id":"release:corpus_completion_20261122_v60","type":"release","label":"corpus completion 20261122 v60"}
+{"id":"release:corpus_completion_20261122_v59","type":"release","label":"corpus completion 20261122 v59"}
+{"id":"release:corpus_completion_20261122_v58","type":"release","label":"corpus completion 20261122 v58"}
+{"id":"release:corpus_completion_20261122_v57","type":"release","label":"corpus completion 20261122 v57"}
+{"id":"release:corpus_completion_20261122_v56","type":"release","label":"corpus completion 20261122 v56"}
+{"id":"release:corpus_completion_20261122_v55","type":"release","label":"corpus completion 20261122 v55"}
+{"id":"release:corpus_completion_20261122_v54","type":"release","label":"corpus completion 20261122 v54"}
+{"id":"release:corpus_completion_20261122_v53","type":"release","label":"corpus completion 20261122 v53"}
+{"id":"release:corpus_completion_20261122_v52","type":"release","label":"corpus completion 20261122 v52"}
+{"id":"release:corpus_completion_20261122_v51","type":"release","label":"corpus completion 20261122 v51"}
+{"id":"release:corpus_completion_20261122_v50","type":"release","label":"corpus completion 20261122 v50"}
+{"id":"release:corpus_completion_20261122_v49","type":"release","label":"corpus completion 20261122 v49"}
+{"id":"release:corpus_completion_20261122_v48","type":"release","label":"corpus completion 20261122 v48"}
+{"id":"release:corpus_completion_20261122_v47","type":"release","label":"corpus completion 20261122 v47"}
+{"id":"release:corpus_completion_20261122_v46","type":"release","label":"corpus completion 20261122 v46"}
+{"id":"release:corpus_completion_20261122_v45","type":"release","label":"corpus completion 20261122 v45"}
+{"id":"release:corpus_completion_20261122_v44","type":"release","label":"corpus completion 20261122 v44"}
+{"id":"release:corpus_completion_20261122_v43","type":"release","label":"corpus completion 20261122 v43"}
+{"id":"release:corpus_completion_20261121_v42","type":"release","label":"corpus completion 20261121 v42"}
+{"id":"release:corpus_completion_20261121_v41","type":"release","label":"corpus completion 20261121 v41"}
+{"id":"release:corpus_completion_20261121_v40","type":"release","label":"corpus completion 20261121 v40"}
+{"id":"release:corpus_completion_20261121_v39","type":"release","label":"corpus completion 20261121 v39"}
+{"id":"release:corpus_completion_20261121_v38","type":"release","label":"corpus completion 20261121 v38"}
+{"id":"release:corpus_completion_20261121_v37","type":"release","label":"corpus completion 20261121 v37"}
+{"id":"release:corpus_completion_20261121_v36","type":"release","label":"corpus completion 20261121 v36"}
+{"id":"release:corpus_completion_20261121_v35","type":"release","label":"corpus completion 20261121 v35"}
+{"id":"release:corpus_completion_20261121_v34","type":"release","label":"corpus completion 20261121 v34"}
+{"id":"release:corpus_completion_20261121_v33","type":"release","label":"corpus completion 20261121 v33"}
+{"id":"release:corpus_completion_20261121_v32","type":"release","label":"corpus completion 20261121 v32"}
+{"id":"release:corpus_completion_20261121_v31","type":"release","label":"corpus completion 20261121 v31"}
+{"id":"release:corpus_completion_20261121_v30","type":"release","label":"corpus completion 20261121 v30"}
+{"id":"release:corpus_completion_20261121_v29","type":"release","label":"corpus completion 20261121 v29"}
+{"id":"release:corpus_completion_20261121_v28","type":"release","label":"corpus completion 20261121 v28"}
+{"id":"release:corpus_completion_20261121_v27","type":"release","label":"corpus completion 20261121 v27"}
+{"id":"release:corpus_completion_20261121_v26","type":"release","label":"corpus completion 20261121 v26"}
+{"id":"release:corpus_completion_20261121_v25","type":"release","label":"corpus completion 20261121 v25"}
+{"id":"release:corpus_completion_20261121_v24","type":"release","label":"corpus completion 20261121 v24"}
+{"id":"release:corpus_completion_20261121_v23","type":"release","label":"corpus completion 20261121 v23"}
+{"id":"release:corpus_completion_20261121_v22","type":"release","label":"corpus completion 20261121 v22"}
+{"id":"release:corpus_completion_20261121_v21","type":"release","label":"corpus completion 20261121 v21"}
+{"id":"release:corpus_completion_20261121_v20","type":"release","label":"corpus completion 20261121 v20"}
+{"id":"release:corpus_completion_20261121_v19","type":"release","label":"corpus completion 20261121 v19"}
+{"id":"release:corpus_completion_20261121_v18","type":"release","label":"corpus completion 20261121 v18"}
+{"id":"release:corpus_completion_20261121_v17","type":"release","label":"corpus completion 20261121 v17"}
+{"id":"release:corpus_completion_20261121_v16","type":"release","label":"corpus completion 20261121 v16"}
+{"id":"release:corpus_completion_20261121_v15","type":"release","label":"corpus completion 20261121 v15"}
+{"id":"release:corpus_completion_20261121_v14","type":"release","label":"corpus completion 20261121 v14"}
+{"id":"release:corpus_completion_20261121_v13","type":"release","label":"corpus completion 20261121 v13"}
+{"id":"release:corpus_completion_20261121_v12","type":"release","label":"corpus completion 20261121 v12"}
+{"id":"release:corpus_completion_20261121_v11","type":"release","label":"corpus completion 20261121 v11"}
+{"id":"release:corpus_completion_20261121_v10","type":"release","label":"corpus completion 20261121 v10"}
+{"id":"release:corpus_completion_20261121_v9","type":"release","label":"corpus completion 20261121 v9"}
+{"id":"release:corpus_completion_20261121_v6","type":"release","label":"corpus completion 20261121 v6"}
+{"id":"release:corpus_completion_20261121_v5","type":"release","label":"corpus completion 20261121 v5"}
+{"id":"release:corpus_integration_20261119_v1","type":"release","label":"corpus integration 20261119 v1"}
+{"id":"release:pilot_20261119_v10","type":"release","label":"pilot 20261119 v10"}
+{"id":"release:pilot_20261119_v9","type":"release","label":"pilot 20261119 v9"}
+{"id":"release:pilot_20261119_v8","type":"release","label":"pilot 20261119 v8"}
+{"id":"release:pilot_20261119_v7","type":"release","label":"pilot 20261119 v7"}
+{"id":"release:pilot_20261119_v6","type":"release","label":"pilot 20261119 v6"}
+{"id":"release:pilot_20261119_v5","type":"release","label":"pilot 20261119 v5"}
+{"id":"release:pilot_20261119_v4","type":"release","label":"pilot 20261119 v4"}
+{"id":"release:pilot_20261119_v3","type":"release","label":"pilot 20261119 v3"}
+{"id":"release:pilot_20261119_v2","type":"release","label":"pilot 20261119 v2"}
+{"id":"release:developing_genome_v125_postcutoff_v1","type":"release","label":"developing genome v125 postcutoff v1"}
+{"id":"release:scoped_continuation_v125","type":"release","label":"scoped continuation v125"}
+{"id":"release:scoped_continuation_v124","type":"release","label":"scoped continuation v124"}
+{"id":"release:scoped_continuation_v123","type":"release","label":"scoped continuation v123"}
+{"id":"release:scoped_continuation_v122","type":"release","label":"scoped continuation v122"}
+{"id":"release:scoped_continuation_v121","type":"release","label":"scoped continuation v121"}
+{"id":"release:scoped_continuation_v120","type":"release","label":"scoped continuation v120"}
+{"id":"release:scoped_continuation_v119","type":"release","label":"scoped continuation v119"}
+{"id":"release:scoped_continuation_v118","type":"release","label":"scoped continuation v118"}
+{"id":"release:scoped_continuation_v117","type":"release","label":"scoped continuation v117"}
+{"id":"release:scoped_continuation_v116","type":"release","label":"scoped continuation v116"}
+{"id":"release:scoped_continuation_v115","type":"release","label":"scoped continuation v115"}
+{"id":"release:scoped_continuation_v114","type":"release","label":"scoped continuation v114"}
+{"id":"release:scoped_continuation_v113","type":"release","label":"scoped continuation v113"}
+{"id":"release:scoped_continuation_v112","type":"release","label":"scoped continuation v112"}
+{"id":"release:scoped_continuation_v111","type":"release","label":"scoped continuation v111"}
+{"id":"release:scoped_continuation_v110","type":"release","label":"scoped continuation v110"}
+{"id":"release:scoped_continuation_v109","type":"release","label":"scoped continuation v109"}
+{"id":"release:scoped_continuation_v108","type":"release","label":"scoped continuation v108"}
+{"id":"release:scoped_continuation_v107","type":"release","label":"scoped continuation v107"}
+{"id":"release:scoped_continuation_v106","type":"release","label":"scoped continuation v106"}
+{"id":"release:scoped_continuation_v105","type":"release","label":"scoped continuation v105"}
+{"id":"release:scoped_continuation_v104","type":"release","label":"scoped continuation v104"}
+{"id":"release:scoped_continuation_v103","type":"release","label":"scoped continuation v103"}
+{"id":"release:scoped_continuation_v102","type":"release","label":"scoped continuation v102"}
+{"id":"release:scoped_continuation_v101","type":"release","label":"scoped continuation v101"}
+{"id":"release:scoped_continuation_v100","type":"release","label":"scoped continuation v100"}
+{"id":"release:scoped_continuation_v99","type":"release","label":"scoped continuation v99"}
+{"id":"release:scoped_continuation_v98","type":"release","label":"scoped continuation v98"}
+{"id":"release:scoped_continuation_v97","type":"release","label":"scoped continuation v97"}
+{"id":"release:scoped_continuation_v96","type":"release","label":"scoped continuation v96"}
+{"id":"release:scoped_continuation_v95","type":"release","label":"scoped continuation v95"}
+{"id":"release:scoped_continuation_v94","type":"release","label":"scoped continuation v94"}
+{"id":"release:scoped_continuation_v93","type":"release","label":"scoped continuation v93"}
+{"id":"release:scoped_continuation_v92","type":"release","label":"scoped continuation v92"}
+{"id":"release:scoped_continuation_v91","type":"release","label":"scoped continuation v91"}
+{"id":"release:scoped_continuation_v90","type":"release","label":"scoped continuation v90"}
+{"id":"release:scoped_continuation_v89","type":"release","label":"scoped continuation v89"}
+{"id":"release:scoped_continuation_v88","type":"release","label":"scoped continuation v88"}
+{"id":"release:scoped_continuation_v87","type":"release","label":"scoped continuation v87"}
+{"id":"release:scoped_continuation_v86","type":"release","label":"scoped continuation v86"}
+{"id":"release:scoped_continuation_v85","type":"release","label":"scoped continuation v85"}
+{"id":"release:scoped_continuation_v84","type":"release","label":"scoped continuation v84"}
+{"id":"release:scoped_continuation_v83","type":"release","label":"scoped continuation v83"}
+{"id":"release:scoped_continuation_v82","type":"release","label":"scoped continuation v82"}
+{"id":"release:scoped_continuation_v81","type":"release","label":"scoped continuation v81"}
+{"id":"release:scoped_continuation_v80","type":"release","label":"scoped continuation v80"}
+{"id":"release:scoped_continuation_v79","type":"release","label":"scoped continuation v79"}
+{"id":"release:scoped_continuation_v78","type":"release","label":"scoped continuation v78"}
+{"id":"release:scoped_continuation_v77","type":"release","label":"scoped continuation v77"}
+{"id":"release:scoped_continuation_v76","type":"release","label":"scoped continuation v76"}
+{"id":"release:scoped_continuation_v75","type":"release","label":"scoped continuation v75"}
+{"id":"release:scoped_continuation_v74","type":"release","label":"scoped continuation v74"}
+{"id":"release:scoped_continuation_v73","type":"release","label":"scoped continuation v73"}
+{"id":"release:scoped_continuation_v72","type":"release","label":"scoped continuation v72"}
+{"id":"release:scoped_continuation_v71","type":"release","label":"scoped continuation v71"}
+{"id":"release:scoped_continuation_v70","type":"release","label":"scoped continuation v70"}
+{"id":"release:scoped_continuation_v69","type":"release","label":"scoped continuation v69"}
+{"id":"release:scoped_continuation_v68","type":"release","label":"scoped continuation v68"}
+{"id":"release:scoped_continuation_v67","type":"release","label":"scoped continuation v67"}
+{"id":"release:scoped_continuation_v66","type":"release","label":"scoped continuation v66"}
+{"id":"release:scoped_continuation_v65","type":"release","label":"scoped continuation v65"}
+{"id":"release:scoped_continuation_v64","type":"release","label":"scoped continuation v64"}
+{"id":"release:scoped_continuation_v63","type":"release","label":"scoped continuation v63"}
+{"id":"release:scoped_continuation_v62","type":"release","label":"scoped continuation v62"}
+{"id":"release:scoped_continuation_v61","type":"release","label":"scoped continuation v61"}
+{"id":"release:scoped_continuation_v60","type":"release","label":"scoped continuation v60"}
+{"id":"release:scoped_continuation_v59","type":"release","label":"scoped continuation v59"}
+{"id":"release:scoped_continuation_v58","type":"release","label":"scoped continuation v58"}
+{"id":"release:scoped_continuation_v57","type":"release","label":"scoped continuation v57"}
+{"id":"release:scoped_continuation_v56","type":"release","label":"scoped continuation v56"}
+{"id":"release:scoped_continuation_v55","type":"release","label":"scoped continuation v55"}
+{"id":"release:scoped_continuation_v54","type":"release","label":"scoped continuation v54"}
+{"id":"release:scoped_continuation_v53","type":"release","label":"scoped continuation v53"}
+{"id":"release:scoped_continuation_v52","type":"release","label":"scoped continuation v52"}
+{"id":"release:scoped_continuation_v51","type":"release","label":"scoped continuation v51"}
+{"id":"release:scoped_continuation_v50","type":"release","label":"scoped continuation v50"}
+{"id":"release:scoped_continuation_v49","type":"release","label":"scoped continuation v49"}
+{"id":"release:scoped_continuation_v48","type":"release","label":"scoped continuation v48"}
+{"id":"release:scoped_continuation_v47","type":"release","label":"scoped continuation v47"}
+{"id":"release:scoped_continuation_v46","type":"release","label":"scoped continuation v46"}
+{"id":"release:scoped_continuation_v45","type":"release","label":"scoped continuation v45"}
+{"id":"release:scoped_continuation_v44","type":"release","label":"scoped continuation v44"}
+{"id":"release:scoped_continuation_v43","type":"release","label":"scoped continuation v43"}
+{"id":"release:scoped_continuation_v42","type":"release","label":"scoped continuation v42"}
+{"id":"release:scoped_continuation_v41","type":"release","label":"scoped continuation v41"}
+{"id":"release:scoped_continuation_v40","type":"release","label":"scoped continuation v40"}
+{"id":"release:scoped_continuation_v39","type":"release","label":"scoped continuation v39"}
+{"id":"release:scoped_continuation_v38","type":"release","label":"scoped continuation v38"}
+{"id":"release:scoped_continuation_v37","type":"release","label":"scoped continuation v37"}
+{"id":"release:scoped_continuation_v36","type":"release","label":"scoped continuation v36"}
+{"id":"release:corpus_completion_20261121_v8","type":"release","label":"corpus completion 20261121 v8"}
+{"id":"release:corpus_completion_20261121_v7","type":"release","label":"corpus completion 20261121 v7"}
+{"id":"release:corpus_completion_20261121_v4","type":"release","label":"corpus completion 20261121 v4"}
+{"id":"release:corpus_completion_20261121_v3","type":"release","label":"corpus completion 20261121 v3"}
+{"id":"release:corpus_completion_20261121_v2","type":"release","label":"corpus completion 20261121 v2"}
+{"id":"release:corpus_completion_20261121_v1","type":"release","label":"corpus completion 20261121 v1"}

@@ -1,0 +1,17 @@
+name: Validate atlas
+on:
+  pull_request:
+  push:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6.1.0
+        with:
+          persist-credentials: false
+      - run: python3 atlas.py validate
+      - run: python3 -m py_compile history.py full_graph.py graph_browser.py
+      - run: node --check docs/assets/atlas.js
+      - run: node --check docs/assets/workbench.js

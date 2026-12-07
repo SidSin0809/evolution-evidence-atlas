@@ -1,0 +1,360 @@
+{"id":"edge:atlas-evolution--has_case--case-shared-data","from":"atlas:evolution","to":"case:shared-data","relation":"has_case","kind":"navigation"}
+{"id":"edge:case-shared-data--examines--claim-shared-observations","from":"case:shared-data","to":"claim:shared-observations","relation":"examines","kind":"navigation"}
+{"id":"edge:atlas-evolution--has_case--case-nested-samples","from":"atlas:evolution","to":"case:nested-samples","relation":"has_case","kind":"navigation"}
+{"id":"edge:case-nested-samples--examines--claim-unit-of-inference","from":"case:nested-samples","to":"claim:unit-of-inference","relation":"examines","kind":"navigation"}
+{"id":"edge:atlas-evolution--has_case--case-pedigree","from":"atlas:evolution","to":"case:pedigree","relation":"has_case","kind":"navigation"}
+{"id":"edge:case-pedigree--examines--claim-withdrawal-pedigree","from":"case:pedigree","to":"claim:withdrawal-pedigree","relation":"examines","kind":"navigation"}
+{"id":"edge:case-pedigree--examines--claim-lasting-inheritance","from":"case:pedigree","to":"claim:lasting-inheritance","relation":"examines","kind":"navigation"}
+{"id":"edge:atlas-evolution--has_case--case-fitness-scales","from":"atlas:evolution","to":"case:fitness-scales","relation":"has_case","kind":"navigation"}
+{"id":"edge:case-fitness-scales--examines--claim-separate-scales","from":"case:fitness-scales","to":"claim:separate-scales","relation":"examines","kind":"navigation"}
+{"id":"edge:evidence-suzuki-cohort--locates_in--source-suzuki-2022","from":"evidence:suzuki-cohort","to":"source:suzuki-2022","relation":"locates_in","kind":"provenance","explanation":"Results and figs. 1–2"}
+{"id":"edge:evidence-suzuki-cohort--documented_in--release-corpus_completion_20261128_v67","from":"evidence:suzuki-cohort","to":"release:corpus_completion_20261128_v67","relation":"documented_in","kind":"provenance"}
+{"id":"edge:evidence-good-reuse--locates_in--source-good-2026","from":"evidence:good-reuse","to":"source:good-2026","relation":"locates_in","kind":"provenance","explanation":"Data availability and fig. 2"}
+{"id":"edge:evidence-good-reuse--documented_in--release-corpus_completion_20261128_v67","from":"evidence:good-reuse","to":"release:corpus_completion_20261128_v67","relation":"documented_in","kind":"provenance"}
+{"id":"edge:evidence-martincorena-units--locates_in--source-martincorena-2018","from":"evidence:martincorena-units","to":"source:martincorena-2018","relation":"locates_in","kind":"provenance","explanation":"Main results and fig. 3"}
+{"id":"edge:evidence-martincorena-units--documented_in--release-corpus_completion_20261128_v67","from":"evidence:martincorena-units","to":"release:corpus_completion_20261128_v67","relation":"documented_in","kind":"provenance"}
+{"id":"edge:evidence-coorens-units--locates_in--source-coorens-2021","from":"evidence:coorens-units","to":"source:coorens-2021","relation":"locates_in","kind":"provenance","explanation":"Results opening and fig. 1a"}
+{"id":"edge:evidence-coorens-units--documented_in--release-corpus_completion_20261128_v67","from":"evidence:coorens-units","to":"release:corpus_completion_20261128_v67","relation":"documented_in","kind":"provenance"}
+{"id":"edge:evidence-moore-description--locates_in--source-moore-2015","from":"evidence:moore-description","to":"source:moore-2015","relation":"locates_in","kind":"provenance","explanation":"Printed p. 175, opening paragraph"}
+{"id":"edge:evidence-moore-description--documented_in--release-corpus_completion_20261128_v66","from":"evidence:moore-description","to":"release:corpus_completion_20261128_v66","relation":"documented_in","kind":"provenance"}
+{"id":"edge:evidence-cropley-pedigree--locates_in--source-cropley-2012","from":"evidence:cropley-pedigree","to":"source:cropley-2012","relation":"locates_in","kind":"provenance","explanation":"Results section 3b and figs. 1b, 2c"}
+{"id":"edge:evidence-cropley-pedigree--documented_in--release-corpus_completion_20261128_v66","from":"evidence:cropley-pedigree","to":"release:corpus_completion_20261128_v66","relation":"documented_in","kind":"provenance"}
+{"id":"edge:evidence-lynch-scales--locates_in--source-lynch-2024","from":"evidence:lynch-scales","to":"source:lynch-2024","relation":"locates_in","kind":"provenance","explanation":"Fig. 12.10, printed p. 288"}
+{"id":"edge:evidence-lynch-scales--documented_in--release-corpus_completion_20261128_v66","from":"evidence:lynch-scales","to":"release:corpus_completion_20261128_v66","relation":"documented_in","kind":"provenance"}
+{"id":"edge:claim-shared-observations--supported_by--evidence-suzuki-cohort","from":"claim:shared-observations","to":"evidence:suzuki-cohort","relation":"supported_by","kind":"scientific","explanation":"Shows the underlying host and microbiome observations."}
+{"id":"edge:claim-shared-observations--supported_by--evidence-good-reuse","from":"claim:shared-observations","to":"evidence:good-reuse","relation":"supported_by","kind":"scientific","explanation":"The study reports which data it reused."}
+{"id":"edge:source-suzuki-2022--deposits--dataset-suzuki-dryad","from":"source:suzuki-2022","to":"dataset:suzuki-dryad","relation":"deposits","kind":"lineage"}
+{"id":"edge:source-good-2026--reuses_dataset--dataset-suzuki-dryad","from":"source:good-2026","to":"dataset:suzuki-dryad","relation":"reuses_dataset","kind":"lineage","explanation":"The data availability statement lists the reused archive and supplementary metadata."}
+{"id":"edge:claim-unit-of-inference--supported_by--evidence-martincorena-units","from":"claim:unit-of-inference","to":"evidence:martincorena-units","relation":"supported_by","kind":"scientific"}
+{"id":"edge:claim-unit-of-inference--supported_by--evidence-coorens-units","from":"claim:unit-of-inference","to":"evidence:coorens-units","relation":"supported_by","kind":"scientific"}
+{"id":"edge:evidence-martincorena-units--compares_sampling_units--evidence-coorens-units","from":"evidence:martincorena-units","to":"evidence:coorens-units","relation":"compares_sampling_units","kind":"comparison","explanation":"Both use repeated tissue samples within larger biological units."}
+{"id":"edge:claim-withdrawal-pedigree--supported_by--evidence-cropley-pedigree","from":"claim:withdrawal-pedigree","to":"evidence:cropley-pedigree","relation":"supported_by","kind":"scientific"}
+{"id":"edge:claim-withdrawal-pedigree--has_decision--decision-cropley-source-check","from":"claim:withdrawal-pedigree","to":"decision:cropley-source-check","relation":"has_decision","kind":"decision"}
+{"id":"edge:claim-lasting-inheritance--qualified_by--evidence-cropley-pedigree","from":"claim:lasting-inheritance","to":"evidence:cropley-pedigree","relation":"qualified_by","kind":"scientific","explanation":"The evidence is specific to the observed mouse generations."}
+{"id":"edge:decision-cropley-source-check--supersedes_for_comparison--decision-moore-prior-account","from":"decision:cropley-source-check","to":"decision:moore-prior-account","relation":"supersedes_for_comparison","kind":"decision"}
+{"id":"edge:decision-cropley-source-check--based_on--evidence-cropley-pedigree","from":"decision:cropley-source-check","to":"evidence:cropley-pedigree","relation":"based_on","kind":"scientific"}
+{"id":"edge:decision-moore-prior-account--documented_by--evidence-moore-description","from":"decision:moore-prior-account","to":"evidence:moore-description","relation":"documented_by","kind":"provenance"}
+{"id":"edge:claim-separate-scales--supported_by--evidence-lynch-scales","from":"claim:separate-scales","to":"evidence:lynch-scales","relation":"supported_by","kind":"scientific"}
+{"id":"edge:index-release-corpus_completion_20261128_v67","from":"atlas:evolution","to":"release:corpus_completion_20261128_v67","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261128_v67","from":"release:corpus_completion_20261128_v67","to":"release:corpus_completion_20261128_v66","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261128_v66","from":"atlas:evolution","to":"release:corpus_completion_20261128_v66","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261128_v66","from":"release:corpus_completion_20261128_v66","to":"release:corpus_completion_20261128_v65","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261128_v65","from":"atlas:evolution","to":"release:corpus_completion_20261128_v65","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261128_v65","from":"release:corpus_completion_20261128_v65","to":"release:corpus_completion_20261128_v64","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261128_v64","from":"atlas:evolution","to":"release:corpus_completion_20261128_v64","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261128_v64","from":"release:corpus_completion_20261128_v64","to":"release:corpus_completion_20261123_v63","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261123_v63","from":"atlas:evolution","to":"release:corpus_completion_20261123_v63","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261123_v63","from":"release:corpus_completion_20261123_v63","to":"release:corpus_completion_20261123_v62","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261123_v62","from":"atlas:evolution","to":"release:corpus_completion_20261123_v62","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261123_v62","from":"release:corpus_completion_20261123_v62","to":"release:corpus_completion_20261122_v61","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v61","from":"atlas:evolution","to":"release:corpus_completion_20261122_v61","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v61","from":"release:corpus_completion_20261122_v61","to":"release:corpus_completion_20261122_v60","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v60","from":"atlas:evolution","to":"release:corpus_completion_20261122_v60","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v60","from":"release:corpus_completion_20261122_v60","to":"release:corpus_completion_20261122_v59","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v59","from":"atlas:evolution","to":"release:corpus_completion_20261122_v59","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v59","from":"release:corpus_completion_20261122_v59","to":"release:corpus_completion_20261122_v58","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v58","from":"atlas:evolution","to":"release:corpus_completion_20261122_v58","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v58","from":"release:corpus_completion_20261122_v58","to":"release:corpus_completion_20261122_v57","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v57","from":"atlas:evolution","to":"release:corpus_completion_20261122_v57","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v57","from":"release:corpus_completion_20261122_v57","to":"release:corpus_completion_20261122_v56","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v56","from":"atlas:evolution","to":"release:corpus_completion_20261122_v56","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v56","from":"release:corpus_completion_20261122_v56","to":"release:corpus_completion_20261122_v55","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v55","from":"atlas:evolution","to":"release:corpus_completion_20261122_v55","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v55","from":"release:corpus_completion_20261122_v55","to":"release:corpus_completion_20261122_v54","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v54","from":"atlas:evolution","to":"release:corpus_completion_20261122_v54","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v54","from":"release:corpus_completion_20261122_v54","to":"release:corpus_completion_20261122_v53","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v53","from":"atlas:evolution","to":"release:corpus_completion_20261122_v53","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v53","from":"release:corpus_completion_20261122_v53","to":"release:corpus_completion_20261122_v52","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v52","from":"atlas:evolution","to":"release:corpus_completion_20261122_v52","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v52","from":"release:corpus_completion_20261122_v52","to":"release:corpus_completion_20261122_v51","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v51","from":"atlas:evolution","to":"release:corpus_completion_20261122_v51","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v51","from":"release:corpus_completion_20261122_v51","to":"release:corpus_completion_20261122_v50","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v50","from":"atlas:evolution","to":"release:corpus_completion_20261122_v50","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v50","from":"release:corpus_completion_20261122_v50","to":"release:corpus_completion_20261122_v49","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v49","from":"atlas:evolution","to":"release:corpus_completion_20261122_v49","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v49","from":"release:corpus_completion_20261122_v49","to":"release:corpus_completion_20261122_v48","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v48","from":"atlas:evolution","to":"release:corpus_completion_20261122_v48","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v48","from":"release:corpus_completion_20261122_v48","to":"release:corpus_completion_20261122_v47","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v47","from":"atlas:evolution","to":"release:corpus_completion_20261122_v47","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v47","from":"release:corpus_completion_20261122_v47","to":"release:corpus_completion_20261122_v46","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v46","from":"atlas:evolution","to":"release:corpus_completion_20261122_v46","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v46","from":"release:corpus_completion_20261122_v46","to":"release:corpus_completion_20261122_v45","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v45","from":"atlas:evolution","to":"release:corpus_completion_20261122_v45","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v45","from":"release:corpus_completion_20261122_v45","to":"release:corpus_completion_20261122_v44","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v44","from":"atlas:evolution","to":"release:corpus_completion_20261122_v44","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v44","from":"release:corpus_completion_20261122_v44","to":"release:corpus_completion_20261122_v43","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261122_v43","from":"atlas:evolution","to":"release:corpus_completion_20261122_v43","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261122_v43","from":"release:corpus_completion_20261122_v43","to":"release:corpus_completion_20261121_v42","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v42","from":"atlas:evolution","to":"release:corpus_completion_20261121_v42","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v42","from":"release:corpus_completion_20261121_v42","to":"release:corpus_completion_20261121_v41","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v41","from":"atlas:evolution","to":"release:corpus_completion_20261121_v41","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v41","from":"release:corpus_completion_20261121_v41","to":"release:corpus_completion_20261121_v40","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v40","from":"atlas:evolution","to":"release:corpus_completion_20261121_v40","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v40","from":"release:corpus_completion_20261121_v40","to":"release:corpus_completion_20261121_v39","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v39","from":"atlas:evolution","to":"release:corpus_completion_20261121_v39","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v39","from":"release:corpus_completion_20261121_v39","to":"release:corpus_completion_20261121_v38","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v38","from":"atlas:evolution","to":"release:corpus_completion_20261121_v38","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v38","from":"release:corpus_completion_20261121_v38","to":"release:corpus_completion_20261121_v37","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v37","from":"atlas:evolution","to":"release:corpus_completion_20261121_v37","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v37","from":"release:corpus_completion_20261121_v37","to":"release:corpus_completion_20261121_v36","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v36","from":"atlas:evolution","to":"release:corpus_completion_20261121_v36","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v36","from":"release:corpus_completion_20261121_v36","to":"release:corpus_completion_20261121_v35","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v35","from":"atlas:evolution","to":"release:corpus_completion_20261121_v35","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v35","from":"release:corpus_completion_20261121_v35","to":"release:corpus_completion_20261121_v34","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v34","from":"atlas:evolution","to":"release:corpus_completion_20261121_v34","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v34","from":"release:corpus_completion_20261121_v34","to":"release:corpus_completion_20261121_v33","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v33","from":"atlas:evolution","to":"release:corpus_completion_20261121_v33","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v33","from":"release:corpus_completion_20261121_v33","to":"release:corpus_completion_20261121_v32","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v32","from":"atlas:evolution","to":"release:corpus_completion_20261121_v32","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v32","from":"release:corpus_completion_20261121_v32","to":"release:corpus_completion_20261121_v31","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v31","from":"atlas:evolution","to":"release:corpus_completion_20261121_v31","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v31","from":"release:corpus_completion_20261121_v31","to":"release:corpus_completion_20261121_v30","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v30","from":"atlas:evolution","to":"release:corpus_completion_20261121_v30","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v30","from":"release:corpus_completion_20261121_v30","to":"release:corpus_completion_20261121_v29","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v29","from":"atlas:evolution","to":"release:corpus_completion_20261121_v29","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v29","from":"release:corpus_completion_20261121_v29","to":"release:corpus_completion_20261121_v28","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v28","from":"atlas:evolution","to":"release:corpus_completion_20261121_v28","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v28","from":"release:corpus_completion_20261121_v28","to":"release:corpus_completion_20261121_v27","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v27","from":"atlas:evolution","to":"release:corpus_completion_20261121_v27","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v27","from":"release:corpus_completion_20261121_v27","to":"release:corpus_completion_20261121_v26","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v26","from":"atlas:evolution","to":"release:corpus_completion_20261121_v26","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v26","from":"release:corpus_completion_20261121_v26","to":"release:corpus_completion_20261121_v25","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v25","from":"atlas:evolution","to":"release:corpus_completion_20261121_v25","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v25","from":"release:corpus_completion_20261121_v25","to":"release:corpus_completion_20261121_v24","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v24","from":"atlas:evolution","to":"release:corpus_completion_20261121_v24","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v24","from":"release:corpus_completion_20261121_v24","to":"release:corpus_completion_20261121_v23","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v23","from":"atlas:evolution","to":"release:corpus_completion_20261121_v23","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v23","from":"release:corpus_completion_20261121_v23","to":"release:corpus_completion_20261121_v22","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v22","from":"atlas:evolution","to":"release:corpus_completion_20261121_v22","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v22","from":"release:corpus_completion_20261121_v22","to":"release:corpus_completion_20261121_v21","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v21","from":"atlas:evolution","to":"release:corpus_completion_20261121_v21","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v21","from":"release:corpus_completion_20261121_v21","to":"release:corpus_completion_20261121_v20","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v20","from":"atlas:evolution","to":"release:corpus_completion_20261121_v20","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v20","from":"release:corpus_completion_20261121_v20","to":"release:corpus_completion_20261121_v19","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v19","from":"atlas:evolution","to":"release:corpus_completion_20261121_v19","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v19","from":"release:corpus_completion_20261121_v19","to":"release:corpus_completion_20261121_v18","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v18","from":"atlas:evolution","to":"release:corpus_completion_20261121_v18","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v18","from":"release:corpus_completion_20261121_v18","to":"release:corpus_completion_20261121_v17","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v17","from":"atlas:evolution","to":"release:corpus_completion_20261121_v17","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v17","from":"release:corpus_completion_20261121_v17","to":"release:corpus_completion_20261121_v16","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v16","from":"atlas:evolution","to":"release:corpus_completion_20261121_v16","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v16","from":"release:corpus_completion_20261121_v16","to":"release:corpus_completion_20261121_v15","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v15","from":"atlas:evolution","to":"release:corpus_completion_20261121_v15","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v15","from":"release:corpus_completion_20261121_v15","to":"release:corpus_completion_20261121_v14","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v14","from":"atlas:evolution","to":"release:corpus_completion_20261121_v14","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v14","from":"release:corpus_completion_20261121_v14","to":"release:corpus_completion_20261121_v13","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v13","from":"atlas:evolution","to":"release:corpus_completion_20261121_v13","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v13","from":"release:corpus_completion_20261121_v13","to":"release:corpus_completion_20261121_v12","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v12","from":"atlas:evolution","to":"release:corpus_completion_20261121_v12","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v12","from":"release:corpus_completion_20261121_v12","to":"release:corpus_completion_20261121_v11","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v11","from":"atlas:evolution","to":"release:corpus_completion_20261121_v11","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v11","from":"release:corpus_completion_20261121_v11","to":"release:corpus_completion_20261121_v10","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v10","from":"atlas:evolution","to":"release:corpus_completion_20261121_v10","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v10","from":"release:corpus_completion_20261121_v10","to":"release:corpus_completion_20261121_v9","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v9","from":"atlas:evolution","to":"release:corpus_completion_20261121_v9","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v9","from":"release:corpus_completion_20261121_v9","to":"release:corpus_completion_20261121_v6","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v6","from":"atlas:evolution","to":"release:corpus_completion_20261121_v6","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v6","from":"release:corpus_completion_20261121_v6","to":"release:corpus_completion_20261121_v5","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_completion_20261121_v5","from":"atlas:evolution","to":"release:corpus_completion_20261121_v5","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v5","from":"release:corpus_completion_20261121_v5","to":"release:corpus_integration_20261119_v1","relation":"continues","kind":"lineage","explanation":"commit declaration"}
+{"id":"edge:index-release-corpus_integration_20261119_v1","from":"atlas:evolution","to":"release:corpus_integration_20261119_v1","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v10","from":"atlas:evolution","to":"release:pilot_20261119_v10","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v9","from":"atlas:evolution","to":"release:pilot_20261119_v9","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v8","from":"atlas:evolution","to":"release:pilot_20261119_v8","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v7","from":"atlas:evolution","to":"release:pilot_20261119_v7","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v6","from":"atlas:evolution","to":"release:pilot_20261119_v6","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v5","from":"atlas:evolution","to":"release:pilot_20261119_v5","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v4","from":"atlas:evolution","to":"release:pilot_20261119_v4","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v3","from":"atlas:evolution","to":"release:pilot_20261119_v3","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-pilot_20261119_v2","from":"atlas:evolution","to":"release:pilot_20261119_v2","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-developing_genome_v125_postcutoff_v1","from":"atlas:evolution","to":"release:developing_genome_v125_postcutoff_v1","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-developing_genome_v125_postcutoff_v1","from":"release:developing_genome_v125_postcutoff_v1","to":"release:scoped_continuation_v125","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v125","from":"atlas:evolution","to":"release:scoped_continuation_v125","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v125","from":"release:scoped_continuation_v125","to":"release:scoped_continuation_v124","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v124","from":"atlas:evolution","to":"release:scoped_continuation_v124","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v124","from":"release:scoped_continuation_v124","to":"release:scoped_continuation_v123","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v123","from":"atlas:evolution","to":"release:scoped_continuation_v123","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v123","from":"release:scoped_continuation_v123","to":"release:scoped_continuation_v122","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v122","from":"atlas:evolution","to":"release:scoped_continuation_v122","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v122","from":"release:scoped_continuation_v122","to":"release:scoped_continuation_v121","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v121","from":"atlas:evolution","to":"release:scoped_continuation_v121","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v121","from":"release:scoped_continuation_v121","to":"release:scoped_continuation_v120","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v120","from":"atlas:evolution","to":"release:scoped_continuation_v120","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v120","from":"release:scoped_continuation_v120","to":"release:scoped_continuation_v119","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v119","from":"atlas:evolution","to":"release:scoped_continuation_v119","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v119","from":"release:scoped_continuation_v119","to":"release:scoped_continuation_v118","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v118","from":"atlas:evolution","to":"release:scoped_continuation_v118","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v118","from":"release:scoped_continuation_v118","to":"release:scoped_continuation_v117","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v117","from":"atlas:evolution","to":"release:scoped_continuation_v117","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v117","from":"release:scoped_continuation_v117","to":"release:scoped_continuation_v116","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v116","from":"atlas:evolution","to":"release:scoped_continuation_v116","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v116","from":"release:scoped_continuation_v116","to":"release:scoped_continuation_v115","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v115","from":"atlas:evolution","to":"release:scoped_continuation_v115","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v115","from":"release:scoped_continuation_v115","to":"release:scoped_continuation_v114","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v114","from":"atlas:evolution","to":"release:scoped_continuation_v114","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v114","from":"release:scoped_continuation_v114","to":"release:scoped_continuation_v113","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v113","from":"atlas:evolution","to":"release:scoped_continuation_v113","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v113","from":"release:scoped_continuation_v113","to":"release:scoped_continuation_v112","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v112","from":"atlas:evolution","to":"release:scoped_continuation_v112","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v112","from":"release:scoped_continuation_v112","to":"release:scoped_continuation_v111","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v111","from":"atlas:evolution","to":"release:scoped_continuation_v111","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v111","from":"release:scoped_continuation_v111","to":"release:scoped_continuation_v110","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v110","from":"atlas:evolution","to":"release:scoped_continuation_v110","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v110","from":"release:scoped_continuation_v110","to":"release:scoped_continuation_v109","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v109","from":"atlas:evolution","to":"release:scoped_continuation_v109","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v109","from":"release:scoped_continuation_v109","to":"release:scoped_continuation_v108","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v108","from":"atlas:evolution","to":"release:scoped_continuation_v108","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v108","from":"release:scoped_continuation_v108","to":"release:scoped_continuation_v107","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v107","from":"atlas:evolution","to":"release:scoped_continuation_v107","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v107","from":"release:scoped_continuation_v107","to":"release:scoped_continuation_v106","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v106","from":"atlas:evolution","to":"release:scoped_continuation_v106","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v106","from":"release:scoped_continuation_v106","to":"release:scoped_continuation_v105","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v105","from":"atlas:evolution","to":"release:scoped_continuation_v105","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v105","from":"release:scoped_continuation_v105","to":"release:scoped_continuation_v104","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v104","from":"atlas:evolution","to":"release:scoped_continuation_v104","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v104","from":"release:scoped_continuation_v104","to":"release:scoped_continuation_v103","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v103","from":"atlas:evolution","to":"release:scoped_continuation_v103","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v103","from":"release:scoped_continuation_v103","to":"release:scoped_continuation_v102","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v102","from":"atlas:evolution","to":"release:scoped_continuation_v102","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v102","from":"release:scoped_continuation_v102","to":"release:scoped_continuation_v101","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v101","from":"atlas:evolution","to":"release:scoped_continuation_v101","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v101","from":"release:scoped_continuation_v101","to":"release:scoped_continuation_v100","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v100","from":"atlas:evolution","to":"release:scoped_continuation_v100","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v100","from":"release:scoped_continuation_v100","to":"release:scoped_continuation_v99","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v99","from":"atlas:evolution","to":"release:scoped_continuation_v99","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v99","from":"release:scoped_continuation_v99","to":"release:scoped_continuation_v98","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v98","from":"atlas:evolution","to":"release:scoped_continuation_v98","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v98","from":"release:scoped_continuation_v98","to":"release:scoped_continuation_v97","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v97","from":"atlas:evolution","to":"release:scoped_continuation_v97","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v97","from":"release:scoped_continuation_v97","to":"release:scoped_continuation_v96","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v96","from":"atlas:evolution","to":"release:scoped_continuation_v96","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v96","from":"release:scoped_continuation_v96","to":"release:scoped_continuation_v95","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v95","from":"atlas:evolution","to":"release:scoped_continuation_v95","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v95","from":"release:scoped_continuation_v95","to":"release:scoped_continuation_v94","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v94","from":"atlas:evolution","to":"release:scoped_continuation_v94","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v94","from":"release:scoped_continuation_v94","to":"release:scoped_continuation_v93","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v93","from":"atlas:evolution","to":"release:scoped_continuation_v93","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v93","from":"release:scoped_continuation_v93","to":"release:scoped_continuation_v92","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v92","from":"atlas:evolution","to":"release:scoped_continuation_v92","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v92","from":"release:scoped_continuation_v92","to":"release:scoped_continuation_v91","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v91","from":"atlas:evolution","to":"release:scoped_continuation_v91","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v91","from":"release:scoped_continuation_v91","to":"release:scoped_continuation_v90","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v90","from":"atlas:evolution","to":"release:scoped_continuation_v90","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v90","from":"release:scoped_continuation_v90","to":"release:scoped_continuation_v89","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v89","from":"atlas:evolution","to":"release:scoped_continuation_v89","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v89","from":"release:scoped_continuation_v89","to":"release:scoped_continuation_v88","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v88","from":"atlas:evolution","to":"release:scoped_continuation_v88","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v88","from":"release:scoped_continuation_v88","to":"release:scoped_continuation_v87","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v87","from":"atlas:evolution","to":"release:scoped_continuation_v87","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v87","from":"release:scoped_continuation_v87","to":"release:scoped_continuation_v86","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v86","from":"atlas:evolution","to":"release:scoped_continuation_v86","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v86","from":"release:scoped_continuation_v86","to":"release:scoped_continuation_v85","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v85","from":"atlas:evolution","to":"release:scoped_continuation_v85","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v85","from":"release:scoped_continuation_v85","to":"release:scoped_continuation_v84","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v84","from":"atlas:evolution","to":"release:scoped_continuation_v84","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v84","from":"release:scoped_continuation_v84","to":"release:scoped_continuation_v83","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v83","from":"atlas:evolution","to":"release:scoped_continuation_v83","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v83","from":"release:scoped_continuation_v83","to":"release:scoped_continuation_v82","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v82","from":"atlas:evolution","to":"release:scoped_continuation_v82","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v82","from":"release:scoped_continuation_v82","to":"release:scoped_continuation_v81","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v81","from":"atlas:evolution","to":"release:scoped_continuation_v81","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v81","from":"release:scoped_continuation_v81","to":"release:scoped_continuation_v80","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v80","from":"atlas:evolution","to":"release:scoped_continuation_v80","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v80","from":"release:scoped_continuation_v80","to":"release:scoped_continuation_v79","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v79","from":"atlas:evolution","to":"release:scoped_continuation_v79","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v79","from":"release:scoped_continuation_v79","to":"release:scoped_continuation_v78","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v78","from":"atlas:evolution","to":"release:scoped_continuation_v78","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v78","from":"release:scoped_continuation_v78","to":"release:scoped_continuation_v77","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v77","from":"atlas:evolution","to":"release:scoped_continuation_v77","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v77","from":"release:scoped_continuation_v77","to":"release:scoped_continuation_v76","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v76","from":"atlas:evolution","to":"release:scoped_continuation_v76","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v76","from":"release:scoped_continuation_v76","to":"release:scoped_continuation_v75","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v75","from":"atlas:evolution","to":"release:scoped_continuation_v75","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v75","from":"release:scoped_continuation_v75","to":"release:scoped_continuation_v74","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v74","from":"atlas:evolution","to":"release:scoped_continuation_v74","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v74","from":"release:scoped_continuation_v74","to":"release:scoped_continuation_v73","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v73","from":"atlas:evolution","to":"release:scoped_continuation_v73","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v73","from":"release:scoped_continuation_v73","to":"release:scoped_continuation_v72","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v72","from":"atlas:evolution","to":"release:scoped_continuation_v72","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v72","from":"release:scoped_continuation_v72","to":"release:scoped_continuation_v71","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v71","from":"atlas:evolution","to":"release:scoped_continuation_v71","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v71","from":"release:scoped_continuation_v71","to":"release:scoped_continuation_v70","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v70","from":"atlas:evolution","to":"release:scoped_continuation_v70","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v70","from":"release:scoped_continuation_v70","to":"release:scoped_continuation_v69","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v69","from":"atlas:evolution","to":"release:scoped_continuation_v69","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v69","from":"release:scoped_continuation_v69","to":"release:scoped_continuation_v68","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v68","from":"atlas:evolution","to":"release:scoped_continuation_v68","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v68","from":"release:scoped_continuation_v68","to":"release:scoped_continuation_v67","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v67","from":"atlas:evolution","to":"release:scoped_continuation_v67","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v67","from":"release:scoped_continuation_v67","to":"release:scoped_continuation_v66","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v66","from":"atlas:evolution","to":"release:scoped_continuation_v66","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v66","from":"release:scoped_continuation_v66","to":"release:scoped_continuation_v65","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v65","from":"atlas:evolution","to":"release:scoped_continuation_v65","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v65","from":"release:scoped_continuation_v65","to":"release:scoped_continuation_v64","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v64","from":"atlas:evolution","to":"release:scoped_continuation_v64","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v64","from":"release:scoped_continuation_v64","to":"release:scoped_continuation_v63","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v63","from":"atlas:evolution","to":"release:scoped_continuation_v63","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v63","from":"release:scoped_continuation_v63","to":"release:scoped_continuation_v62","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v62","from":"atlas:evolution","to":"release:scoped_continuation_v62","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v62","from":"release:scoped_continuation_v62","to":"release:scoped_continuation_v61","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v61","from":"atlas:evolution","to":"release:scoped_continuation_v61","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v61","from":"release:scoped_continuation_v61","to":"release:scoped_continuation_v60","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v60","from":"atlas:evolution","to":"release:scoped_continuation_v60","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v60","from":"release:scoped_continuation_v60","to":"release:scoped_continuation_v59","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v59","from":"atlas:evolution","to":"release:scoped_continuation_v59","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v59","from":"release:scoped_continuation_v59","to":"release:scoped_continuation_v58","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v58","from":"atlas:evolution","to":"release:scoped_continuation_v58","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v58","from":"release:scoped_continuation_v58","to":"release:scoped_continuation_v57","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v57","from":"atlas:evolution","to":"release:scoped_continuation_v57","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v57","from":"release:scoped_continuation_v57","to":"release:scoped_continuation_v56","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v56","from":"atlas:evolution","to":"release:scoped_continuation_v56","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v56","from":"release:scoped_continuation_v56","to":"release:scoped_continuation_v55","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v55","from":"atlas:evolution","to":"release:scoped_continuation_v55","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v55","from":"release:scoped_continuation_v55","to":"release:scoped_continuation_v54","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v54","from":"atlas:evolution","to":"release:scoped_continuation_v54","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v54","from":"release:scoped_continuation_v54","to":"release:scoped_continuation_v53","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v53","from":"atlas:evolution","to":"release:scoped_continuation_v53","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v53","from":"release:scoped_continuation_v53","to":"release:scoped_continuation_v52","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v52","from":"atlas:evolution","to":"release:scoped_continuation_v52","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v52","from":"release:scoped_continuation_v52","to":"release:scoped_continuation_v51","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v51","from":"atlas:evolution","to":"release:scoped_continuation_v51","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v51","from":"release:scoped_continuation_v51","to":"release:scoped_continuation_v50","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v50","from":"atlas:evolution","to":"release:scoped_continuation_v50","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v50","from":"release:scoped_continuation_v50","to":"release:scoped_continuation_v49","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v49","from":"atlas:evolution","to":"release:scoped_continuation_v49","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v49","from":"release:scoped_continuation_v49","to":"release:scoped_continuation_v48","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v48","from":"atlas:evolution","to":"release:scoped_continuation_v48","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v48","from":"release:scoped_continuation_v48","to":"release:scoped_continuation_v47","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v47","from":"atlas:evolution","to":"release:scoped_continuation_v47","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v47","from":"release:scoped_continuation_v47","to":"release:scoped_continuation_v46","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v46","from":"atlas:evolution","to":"release:scoped_continuation_v46","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v46","from":"release:scoped_continuation_v46","to":"release:scoped_continuation_v45","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v45","from":"atlas:evolution","to":"release:scoped_continuation_v45","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v45","from":"release:scoped_continuation_v45","to":"release:scoped_continuation_v44","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v44","from":"atlas:evolution","to":"release:scoped_continuation_v44","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v44","from":"release:scoped_continuation_v44","to":"release:scoped_continuation_v43","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v43","from":"atlas:evolution","to":"release:scoped_continuation_v43","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v43","from":"release:scoped_continuation_v43","to":"release:scoped_continuation_v42","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v42","from":"atlas:evolution","to":"release:scoped_continuation_v42","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v42","from":"release:scoped_continuation_v42","to":"release:scoped_continuation_v41","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v41","from":"atlas:evolution","to":"release:scoped_continuation_v41","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v41","from":"release:scoped_continuation_v41","to":"release:scoped_continuation_v40","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v40","from":"atlas:evolution","to":"release:scoped_continuation_v40","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v40","from":"release:scoped_continuation_v40","to":"release:scoped_continuation_v39","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v39","from":"atlas:evolution","to":"release:scoped_continuation_v39","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v39","from":"release:scoped_continuation_v39","to":"release:scoped_continuation_v38","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v38","from":"atlas:evolution","to":"release:scoped_continuation_v38","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v38","from":"release:scoped_continuation_v38","to":"release:scoped_continuation_v37","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v37","from":"atlas:evolution","to":"release:scoped_continuation_v37","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-scoped_continuation_v37","from":"release:scoped_continuation_v37","to":"release:scoped_continuation_v36","relation":"continues","kind":"lineage","explanation":"parent marker SHA-256"}
+{"id":"edge:index-release-scoped_continuation_v36","from":"atlas:evolution","to":"release:scoped_continuation_v36","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-corpus_completion_20261121_v8","from":"atlas:evolution","to":"release:corpus_completion_20261121_v8","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v8","from":"release:corpus_completion_20261121_v8","to":"release:corpus_completion_20261121_v6","relation":"continues","kind":"lineage","explanation":"snapshot audit"}
+{"id":"edge:index-release-corpus_completion_20261121_v7","from":"atlas:evolution","to":"release:corpus_completion_20261121_v7","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-corpus_completion_20261121_v4","from":"atlas:evolution","to":"release:corpus_completion_20261121_v4","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:index-release-corpus_completion_20261121_v3","from":"atlas:evolution","to":"release:corpus_completion_20261121_v3","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v3","from":"release:corpus_completion_20261121_v3","to":"release:corpus_integration_20261119_v1","relation":"continues","kind":"lineage","explanation":"snapshot audit"}
+{"id":"edge:index-release-corpus_completion_20261121_v2","from":"atlas:evolution","to":"release:corpus_completion_20261121_v2","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v2","from":"release:corpus_completion_20261121_v2","to":"release:corpus_integration_20261119_v1","relation":"continues","kind":"lineage","explanation":"snapshot audit"}
+{"id":"edge:index-release-corpus_completion_20261121_v1","from":"atlas:evolution","to":"release:corpus_completion_20261121_v1","relation":"indexes_release","kind":"navigation"}
+{"id":"edge:parent-corpus_completion_20261121_v1","from":"release:corpus_completion_20261121_v1","to":"release:corpus_integration_20261119_v1","relation":"continues","kind":"lineage","explanation":"snapshot audit"}

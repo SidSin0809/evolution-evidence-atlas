@@ -1,0 +1,15 @@
+{
+  "candidate": "0.3.0",
+  "upstream_release": "corpus_completion_20261128_v67",
+  "internal": {
+    "source_identities": 331,
+    "collections": 8,
+    "complete_dossiers": 273,
+    "open_dossiers": 50,
+    "open_pdf_pages": 201,
+    "open_native_text_units": 224,
+    "open_historical_gaps": 12,
+    "open_legacy_sections": 1083
+  },
+  "display_note": "The release assets carry the full current graph and the original historical SQLite snapshots. Scientific coverage and unresolved evidence are recorded independently."
+}

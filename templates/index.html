@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Evolution Evidence Atlas</title>
+  <meta name="description" content="Trace evolutionary and developmental claims to sources, study designs, observations and decisions.">
+  <link rel="stylesheet" href="assets/atlas.css">
+  <script src="assets/atlas.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to the atlas</a>
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="brand" aria-hidden="true"><span class="mark"><i></i><i></i><i></i></span></div>
+      <h1>Evolution Evidence Atlas</h1>
+      <p>Follow claims to the observations, study designs and decisions that define their scope.</p>
+      <div id="summary" class="summary"></div>
+    </div>
+  </header>
+  <nav class="main-nav" aria-label="Atlas sections">
+    <div class="container nav-inner">
+      <button type="button" data-panel="cases" aria-pressed="true">Evidence explorer</button>
+      <button type="button" data-panel="releases" aria-pressed="false">Release history</button>
+      <a href="methods.md">Methods</a>
+      <a href="#full-graph">Full graph</a>
+      <a href="#historical-graphs">Historical graphs</a>
+      <a href="workbench.html">Full graph explorer</a>
+    </div>
+  </nav>
+  <main class="container" id="main">
+    <section id="cases" class="panel">
+      <nav id="case-list" class="case-list" aria-label="Evidence cases"></nav>
+      <div id="case-header" class="case-header"></div>
+      <div class="explorer">
+        <section class="sheet graph-sheet" aria-labelledby="graph-title">
+          <div class="sheet-heading"><h2 id="graph-title">Case evidence graph</h2><span id="graph-count"></span></div>
+          <div id="graph" class="graph">
+            <canvas id="wires" aria-hidden="true"></canvas>
+            <div id="layers" class="layers"></div>
+          </div>
+          <details class="relations">
+            <summary>Read the directed relationships</summary>
+            <ul id="relation-list"></ul>
+          </details>
+        </section>
+        <aside class="sheet inspector" id="inspector" aria-label="Selected record" aria-live="polite"></aside>
+      </div>
+    </section>
+    <section id="releases" class="panel" hidden>
+      <div class="case-header"><div><h2>Release history</h2><p>Follow recorded parent relationships and inspect each version’s scope.</p></div></div>
+      <div class="explorer release-explorer">
+        <section class="sheet release-table" aria-label="Release catalog">
+          <div class="filters">
+            <label>Search <input type="search" id="release-search" placeholder="Version or date"></label>
+            <label>Family <select id="release-family">
+              <option value="">All versions</option><option value="corpus">Corpus</option>
+              <option value="scoped">Scoped continuation</option><option value="pilot">Pilot</option>
+              <option value="snapshot">Unsealed snapshot</option>
+            </select></label>
+          </div>
+          <p id="release-count" class="result-count"></p>
+          <table><thead><tr><th scope="col">Version</th><th scope="col">Family</th><th scope="col">Recorded date</th></tr></thead><tbody id="release-list"></tbody></table>
+        </section>
+        <aside class="sheet inspector" id="release-details" aria-label="Selected release" aria-live="polite"></aside>
+      </div>
+    </section>
+    <footer id="downloads" class="downloads">
+      <section id="full-graph" aria-labelledby="full-graph-title">
+        <h2 id="full-graph-title">Download the full graph</h2>
+        <p id="full-graph-counts">The release assets contain the full current graph and its evidence tables.</p>
+        <ul>
+          <li data-full-asset="atlas-full-core.zip">Core graph <code>atlas-full-core.zip</code></li>
+          <li data-full-asset="atlas-full-evidence.zip">Evidence and links <code>atlas-full-evidence.zip</code></li>
+          <li data-full-asset="atlas-full-manifest.json">Checksums <code>atlas-full-manifest.json</code></li>
+        </ul>
+        <p id="full-graph-note">Use the assets in the repository’s Releases section or the prepared release folder.</p>
+        <ul>
+          <li><a href="full-graph.md">Download and query guide</a></li>
+          <li><a href="research-workflows.md">Research workflows</a></li>
+          <li><a href="data/full_graph.json" download>Release asset index</a></li>
+        </ul>
+      </section>
+      <section id="historical-graphs" aria-labelledby="history-title">
+        <h2 id="history-title">Download historical graphs</h2>
+        <p id="history-summary"></p>
+        <p><a href="history.md">Restore and verify a snapshot</a> · <a href="data/history.json" download>Snapshot and asset index</a></p>
+        <details>
+          <summary>Historical assets</summary>
+          <ul id="history-assets"></ul>
+        </details>
+        <details id="snapshot-catalog">
+          <summary>Restorable SQLite snapshots</summary>
+          <div class="release-table">
+            <label>Find a snapshot <input id="snapshot-search" type="search" placeholder="Version or family"></label>
+            <table><thead><tr><th scope="col">Snapshot</th><th scope="col">Nodes</th><th scope="col">Edges</th></tr></thead><tbody id="snapshot-rows"></tbody></table>
+          </div>
+        </details>
+      </section>
+      <h2>Download the case and version tables</h2>
+      <ul>
+        <li><a href="data/nodes.jsonl" download>Nodes</a></li>
+        <li><a href="data/edges.jsonl" download>Edges</a></li>
+        <li><a href="data/evidence.jsonl" download>Evidence</a></li>
+        <li><a href="data/links.jsonl" download>Source links</a></li>
+        <li><a href="data/sources.jsonl" download>Bibliography</a></li>
+        <li><a href="data/releases.json" download>Versions</a></li>
+        <li><a href="data-dictionary.md">Data dictionary</a></li>
+      </ul>
+      <p id="coverage-note"></p>
+    </footer>
+  </main>
+  <script id="atlas-data" type="application/json">ATLAS_PAYLOAD</script>
+</body>
+</html>

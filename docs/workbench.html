@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full graph explorer | Evolution Evidence Atlas</title>
+<meta name="description" content="Explore the full evidence graph, assertion routes and release lineage.">
+<link rel="stylesheet" href="assets/workbench.css">
+<script src="assets/workbench.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="banner">
+  <div class="wrap">
+    <nav aria-label="Atlas"><a href="index.html">Evolution Evidence Atlas</a><a href="full-graph.md">Current graph setup</a><a href="history.md">Historical archives</a><a href="research-workflows.md">Research workflows</a></nav>
+    <h1>Full graph explorer</h1>
+    <ul id="metrics" aria-label="Release coverage"></ul>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <section id="offline" class="card">
+    <h2>Open the full graph locally</h2>
+    <p>Download the release assets, then unpack both SQLite databases and start the explorer.</p>
+    <pre>python full_graph.py unpack downloads graph
+python full_graph.py serve graph</pre>
+    <p><a href="full-graph.md">Download instructions</a> · <a href="index.html">Browser atlas</a></p>
+    <p id="local-launch" hidden><a href="http://127.0.0.1:8765/">Open the running explorer</a></p>
+  </section>
+  <p id="error" role="status" hidden></p>
+  <div id="workspace" hidden>
+    <nav class="tabs" aria-label="Explorer views">
+      <button data-tab="graph" aria-pressed="true">Graph and evidence</button>
+      <button data-tab="coverage" aria-pressed="false">Assertion coverage</button>
+      <button data-tab="registers" aria-pressed="false">Evidence registers</button>
+      <button data-tab="release" aria-pressed="false">Release provenance</button>
+    </nav>
+    <section id="graph" class="split">
+      <aside class="card">
+        <h2>Find a node</h2>
+        <form id="resolve" class="stack">
+          <label for="ref">Node ID, source ID, case ID or DOI</label>
+          <input type="search" id="ref" placeholder="evidence:good-reuse" maxlength="160" required>
+          <button>Look up</button>
+          <div id="matches"></div>
+        </form>
+        <label for="case">Case evidence</label><select id="case"></select>
+        <hr>
+        <h3>Browse nodes</h3>
+        <form id="browse" class="stack">
+          <label for="node-type">Node type</label><select id="node-type"></select>
+          <label for="collection">Collection</label><select id="collection"></select>
+          <label for="source">Source ID</label><input id="source" maxlength="160">
+          <button>Browse</button>
+        </form>
+        <div id="nodes"></div>
+      </aside>
+      <article class="card">
+        <div id="node"></div>
+        <details id="compare" hidden>
+          <summary>Compare recorded paths</summary>
+          <form id="compare-form" class="bar"><label for="other">Second assertion ID</label><input id="other" required maxlength="160"><button>Compare</button></form>
+          <p>Shared path nodes reveal overlap. Study independence requires its own evidence.</p>
+          <div id="comparison"></div>
+        </details>
+        <section id="neighbors" hidden>
+          <h3>Directed neighbors</h3>
+          <div class="bar">
+            <label for="direction">Direction</label>
+            <select id="direction"><option value="out">Outgoing</option><option value="in">Incoming</option></select>
+            <label for="edge-kind">Edge kind</label><select id="edge-kind"></select>
+          </div>
+          <div id="edges"></div>
+        </section>
+      </article>
+    </section>
+    <section id="coverage" class="card" hidden>
+      <h2>Assertion coverage</h2>
+      <p>Review states describe the recorded route and its scope.</p>
+      <label for="state">Route state</label><select id="state"></select>
+      <div id="routes"></div>
+    </section>
+    <section id="registers" class="card" hidden>
+      <h2>Evidence registers</h2>
+      <form id="registry-form" class="bar">
+        <label for="registry">Register</label><select id="registry"></select>
+        <label for="registry-ref">Exact record or source ID</label><input id="registry-ref" maxlength="160">
+        <button>Apply</button>
+      </form>
+      <p id="registry-note"></p>
+      <div id="registry-results"></div>
+    </section>
+    <section id="release" class="card" hidden>
+      <h2>Release provenance</h2>
+      <label for="version">Recorded release</label><select id="version"></select>
+      <div id="release-details"></div>
+      <div id="artifacts"></div>
+      <div id="overlay"></div>
+    </section>
+  </div>
+</main>
+</body>
+</html>
