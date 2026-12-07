@@ -225,8 +225,8 @@
     },
     {
       "path": "docs/index.html",
-      "bytes": 271218,
-      "sha256": "2f76d759f48117b2db0c15e540cc33ed15d50cc63c07c31181d238dccb2b1212"
+      "bytes": 271298,
+      "sha256": "1216536d36842c02aa1a523b350b47321c8a41bfb67ff470fc8e467e58e9c9b1"
     },
     {
       "path": "docs/methods.md",
@@ -270,8 +270,8 @@
     },
     {
       "path": "templates/index.html",
-      "bytes": 6132,
-      "sha256": "f0bb16f2014538430c9889ab0eb1b4fcffd91a6d62885a33e53b06faf7f4f90b"
+      "bytes": 6212,
+      "sha256": "63a6f9d808a5a671dfd08e41d4dcfe5d57fb49432a05af22229302d3559c52a2"
     }
   ]
 }
