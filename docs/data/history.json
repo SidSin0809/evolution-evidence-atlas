@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "tag": "v0.3.0",
+  "tag": "v0.3.1",
   "current": "corpus_completion_20261128_v67",
   "page_size": 4096,
   "pages_per_frame": 256,
@@ -8,40 +8,40 @@
   "parts": [
     {
       "name": "atlas-history-part-0001.bin",
-      "bytes": 1878779144,
-      "sha256": "0e8d1c44eba8e79161f06b06b15b2075316622968431038ac9e439571b0684c9"
+      "bytes": 1878994223,
+      "sha256": "0e834a6dae97456c7c176e49a92abdafa0ba0f31dd8b6e05da4fa336ec96f9a8"
     },
     {
       "name": "atlas-history-part-0002.bin",
-      "bytes": 32198096,
-      "sha256": "cec177324d8151ea7dd5ac1b2dd0ec55f2e823ade3f2d9af56eccd0215f8d812"
+      "bytes": 1879038436,
+      "sha256": "d982d7b2693820c91a9cb3be29c67bddcfa003cf99aa6311e43cc98009b620b8"
     },
     {
       "name": "atlas-history-part-0003.bin",
-      "bytes": 1313415510,
-      "sha256": "572b6ce062ce06e04c31f4f133776049ce3be37596fba00dbd9bbe6b269fd920"
+      "bytes": 1879017836,
+      "sha256": "eee0ae8b6ecc77843ad69455105518e0b258096b52b34bdef48bf3dfe3086543"
     },
     {
       "name": "atlas-history-part-0004.bin",
-      "bytes": 1879028847,
-      "sha256": "c38e337b85d3a0ddc4477a0ebe0787fb8f86e18c51415276f8b5ef35ac90be47"
+      "bytes": 196932485,
+      "sha256": "6e24e19c36176012d27cb8ae81685cb132309f63589d523319da24f6b3ae4a2a"
     },
     {
       "name": "atlas-history-part-0005.bin",
-      "bytes": 729899378,
-      "sha256": "c6555c79abc556a997207f68592f98c700f50023eb4c57a22a15102b660d8cf1"
+      "bytes": 677083,
+      "sha256": "d601fba899191596e4a5751005f26c2dc8d98b87c8cfcc3875d844eaaa7fa9b3"
     }
   ],
   "assets": [
     {
       "name": "atlas-history-index.zip",
-      "bytes": 79870654,
-      "sha256": "34a9a18b256ba2e8e5c66c16807e2a6a31b41ab1203a832edaccd046085082b2"
+      "bytes": 79881777,
+      "sha256": "750703b03e998bf3bff207b9fa4c682f6b9521108cdef34bade340d298b791c4"
     },
     {
       "name": "atlas-history-evidence.zip",
-      "bytes": 286146140,
-      "sha256": "6ac3fff73b9d4d544e350976be10a071419071903f59dacd20cbf484f48734ca"
+      "bytes": 287713199,
+      "sha256": "60244da2030b876359c72214ebcf2b03e87bfe9817fec27ff68b8b597013a8dd"
     }
   ],
   "evidence": {
@@ -57,7 +57,6 @@
       "family": "corpus",
       "label": "corpus completion 20261128 v67",
       "bytes": 6281400320,
-      "sha256": "7da01cc7e705b5b350e260474c43c13a45302f054732ebf45a0f5cac53d2ae30",
       "pages": 1533545,
       "tables": [
         "additional_task_events",
@@ -138,14 +137,15 @@
         "workspace_record_sections"
       ],
       "nodes": 473790,
-      "edges": 4987249
+      "edges": 4987249,
+      "original_sha256": "7da01cc7e705b5b350e260474c43c13a45302f054732ebf45a0f5cac53d2ae30",
+      "sha256": "ad9f7d79f31b1989f4f8a94524745f221ad439864446a0cd2a81233268266330"
     },
     {
       "id": "corpus_completion_20261128_v66",
       "family": "corpus",
       "label": "corpus completion 20261128 v66",
       "bytes": 6219874304,
-      "sha256": "6a6bf3557c370765fcbb96852b88d7772ec0004d7e3b450df86398905c0b85b9",
       "pages": 1518524,
       "tables": [
         "additional_task_events",
@@ -226,14 +226,15 @@
         "workspace_record_sections"
       ],
       "nodes": 472568,
-      "edges": 4955914
+      "edges": 4955914,
+      "original_sha256": "6a6bf3557c370765fcbb96852b88d7772ec0004d7e3b450df86398905c0b85b9",
+      "sha256": "2b4abf0ac3e1a06c7976358cd3ffddf4c908bfb9f2b499ba6c3ffd82384c0334"
     },
     {
       "id": "corpus_completion_20261128_v65",
       "family": "corpus",
       "label": "corpus completion 20261128 v65",
       "bytes": 6157926400,
-      "sha256": "730741060d1aa58e339e7b4a63b403176f641c9086bba4de09945e66c5b70074",
       "pages": 1503400,
       "tables": [
         "additional_task_events",
@@ -314,14 +315,15 @@
         "workspace_record_sections"
       ],
       "nodes": 471265,
-      "edges": 4924494
+      "edges": 4924494,
+      "original_sha256": "730741060d1aa58e339e7b4a63b403176f641c9086bba4de09945e66c5b70074",
+      "sha256": "fcbee28ed08eec9b476d3cefe766279ef80b48e313c40e7a1fc30bade4768572"
     },
     {
       "id": "corpus_completion_20261128_v64",
       "family": "corpus",
       "label": "corpus completion 20261128 v64",
       "bytes": 6097129472,
-      "sha256": "cbdf93f4e4b20aa79f6d5110ed0b6c85269f6814fea9d3c2970e662c5d47c19a",
       "pages": 1488557,
       "tables": [
         "additional_task_events",
@@ -402,14 +404,15 @@
         "workspace_record_sections"
       ],
       "nodes": 470047,
-      "edges": 4893486
+      "edges": 4893486,
+      "original_sha256": "cbdf93f4e4b20aa79f6d5110ed0b6c85269f6814fea9d3c2970e662c5d47c19a",
+      "sha256": "2f136d75f1f70fe97077b38a917abb031648f8c44bfd3f2b28c2920805c49036"
     },
     {
       "id": "corpus_completion_20261123_v63",
       "family": "corpus",
       "label": "corpus completion 20261123 v63",
       "bytes": 6034325504,
-      "sha256": "9062b1a7994447e0d62e084ef541dbc32f06f6af3cafe6e8a16cbd4dfc530b8e",
       "pages": 1473224,
       "tables": [
         "additional_task_events",
@@ -490,14 +493,15 @@
         "workspace_record_sections"
       ],
       "nodes": 468529,
-      "edges": 4861212
+      "edges": 4861212,
+      "original_sha256": "9062b1a7994447e0d62e084ef541dbc32f06f6af3cafe6e8a16cbd4dfc530b8e",
+      "sha256": "bd17b83a3c0ea9963fc0fd7cd806a77ea4e737cb5f9ae0a2fc34a583f2b0988b"
     },
     {
       "id": "corpus_completion_20261123_v62",
       "family": "corpus",
       "label": "corpus completion 20261123 v62",
       "bytes": 5926993920,
-      "sha256": "617e387d9b4bb91be70280d7d7c4218ab60f7bd525157698342dffbd8b6cfa9a",
       "pages": 1447020,
       "tables": [
         "additional_task_events",
@@ -578,14 +582,15 @@
         "workspace_record_sections"
       ],
       "nodes": 461768,
-      "edges": 4787707
+      "edges": 4787707,
+      "original_sha256": "617e387d9b4bb91be70280d7d7c4218ab60f7bd525157698342dffbd8b6cfa9a",
+      "sha256": "bd2b961849e63b882a37fd60e034ec90a3445cbbbefda9426694da8c4e266dab"
     },
     {
       "id": "corpus_completion_20261122_v61",
       "family": "corpus",
       "label": "corpus completion 20261122 v61",
       "bytes": 5849325568,
-      "sha256": "1264cc10a0b8c1d353d091845cb742096b04e351d70eb43883b35afa4fe0e1b9",
       "pages": 1428058,
       "tables": [
         "additional_task_events",
@@ -666,14 +671,15 @@
         "workspace_record_sections"
       ],
       "nodes": 460707,
-      "edges": 4731068
+      "edges": 4731068,
+      "original_sha256": "1264cc10a0b8c1d353d091845cb742096b04e351d70eb43883b35afa4fe0e1b9",
+      "sha256": "1c2b397cd25b0abcf70e64ad92935e60eae0c1483ee7065d297c2c1107598e93"
     },
     {
       "id": "corpus_completion_20261122_v60",
       "family": "corpus",
       "label": "corpus completion 20261122 v60",
       "bytes": 5786365952,
-      "sha256": "c9c2610398691473055d0aa5053990aa66f6dac157e59490815fb798fc924285",
       "pages": 1412687,
       "tables": [
         "additional_task_events",
@@ -754,14 +760,15 @@
         "workspace_record_sections"
       ],
       "nodes": 460165,
-      "edges": 4691792
+      "edges": 4691792,
+      "original_sha256": "c9c2610398691473055d0aa5053990aa66f6dac157e59490815fb798fc924285",
+      "sha256": "a391277b42e8650492a4a395cd41d140f58042efaf8025b40ffc63189940a976"
     },
     {
       "id": "corpus_completion_20261122_v59",
       "family": "corpus",
       "label": "corpus completion 20261122 v59",
       "bytes": 5723856896,
-      "sha256": "8f8c49b072ea24e3e613896dc3c1e707e48f88852c83e453479cab9f70443b0f",
       "pages": 1397426,
       "tables": [
         "additional_task_events",
@@ -842,14 +849,15 @@
         "workspace_record_sections"
       ],
       "nodes": 459593,
-      "edges": 4652504
+      "edges": 4652504,
+      "original_sha256": "8f8c49b072ea24e3e613896dc3c1e707e48f88852c83e453479cab9f70443b0f",
+      "sha256": "f793fc3b0064ae33ab9c0e3c9866795b2c77b57e04bc45f7245bd7d950b95592"
     },
     {
       "id": "corpus_completion_20261122_v58",
       "family": "corpus",
       "label": "corpus completion 20261122 v58",
       "bytes": 5678837760,
-      "sha256": "f3b0f6cd669bf2a6bde03057da54ac4ab6d7aef5398bb30281d9e68d33fc0f0e",
       "pages": 1386435,
       "tables": [
         "additional_task_events",
@@ -930,14 +938,15 @@
         "workspace_record_sections"
       ],
       "nodes": 459051,
-      "edges": 4634237
+      "edges": 4634237,
+      "original_sha256": "f3b0f6cd669bf2a6bde03057da54ac4ab6d7aef5398bb30281d9e68d33fc0f0e",
+      "sha256": "60d5905b035f41a0a7fad615d52ddd931425d892de5eb68f84564391cfbff648"
     },
     {
       "id": "corpus_completion_20261122_v57",
       "family": "corpus",
       "label": "corpus completion 20261122 v57",
       "bytes": 5515960320,
-      "sha256": "90f8d5112712e79b7330c262bf6a2f5ff913556b6bf367e771f67e71d57c782a",
       "pages": 1346670,
       "tables": [
         "additional_task_events",
@@ -1018,14 +1027,15 @@
         "workspace_record_sections"
       ],
       "nodes": 458399,
-      "edges": 4506208
+      "edges": 4506208,
+      "original_sha256": "90f8d5112712e79b7330c262bf6a2f5ff913556b6bf367e771f67e71d57c782a",
+      "sha256": "dddeea6842feac6bcc9de0d3df1b6a00bea0daa92e417473a204473a81819e1f"
     },
     {
       "id": "corpus_completion_20261122_v56",
       "family": "corpus",
       "label": "corpus completion 20261122 v56",
       "bytes": 5471096832,
-      "sha256": "a64c819fac71a5f3bbb8fd649500bed2be11f68714ad522d7f0cb14e3b62bb5f",
       "pages": 1335717,
       "tables": [
         "additional_task_events",
@@ -1106,14 +1116,15 @@
         "workspace_record_sections"
       ],
       "nodes": 457869,
-      "edges": 4488482
+      "edges": 4488482,
+      "original_sha256": "a64c819fac71a5f3bbb8fd649500bed2be11f68714ad522d7f0cb14e3b62bb5f",
+      "sha256": "bc331fc5742bfeb5cb6fc25eb14f9878925da32a24e16a672a2d380619df2bb5"
     },
     {
       "id": "corpus_completion_20261122_v55",
       "family": "corpus",
       "label": "corpus completion 20261122 v55",
       "bytes": 5426089984,
-      "sha256": "d17e01da78818fe5e8ebdef573b73e2e3d2349057882d805a2c19b08007bc7fa",
       "pages": 1324729,
       "tables": [
         "additional_task_events",
@@ -1194,14 +1205,15 @@
         "workspace_record_sections"
       ],
       "nodes": 457387,
-      "edges": 4470397
+      "edges": 4470397,
+      "original_sha256": "d17e01da78818fe5e8ebdef573b73e2e3d2349057882d805a2c19b08007bc7fa",
+      "sha256": "307fe9da4705a3514b53edb297a726ff2e0e61f11fb215b8cad5ef41e23b3c80"
     },
     {
       "id": "corpus_completion_20261122_v54",
       "family": "corpus",
       "label": "corpus completion 20261122 v54",
       "bytes": 5381545984,
-      "sha256": "225acfb15b3daf9fe4c11574221b3d584552b8fa7d12b0d738c339097f4c219f",
       "pages": 1313854,
       "tables": [
         "additional_task_events",
@@ -1282,14 +1294,15 @@
         "workspace_record_sections"
       ],
       "nodes": 456822,
-      "edges": 4452720
+      "edges": 4452720,
+      "original_sha256": "225acfb15b3daf9fe4c11574221b3d584552b8fa7d12b0d738c339097f4c219f",
+      "sha256": "3326fc42c7d7312deeb5afba96e06f2a9859c86c2d4f1b9f6ac0e4bab6ed4c62"
     },
     {
       "id": "corpus_completion_20261122_v53",
       "family": "corpus",
       "label": "corpus completion 20261122 v53",
       "bytes": 5336637440,
-      "sha256": "f4613ab59a0478dbc1b6beda24042ccaf2be0d03a39808a0598648f6d9f9b943",
       "pages": 1302890,
       "tables": [
         "additional_task_events",
@@ -1370,14 +1383,15 @@
         "workspace_record_sections"
       ],
       "nodes": 456202,
-      "edges": 4434979
+      "edges": 4434979,
+      "original_sha256": "f4613ab59a0478dbc1b6beda24042ccaf2be0d03a39808a0598648f6d9f9b943",
+      "sha256": "3169fc4c6d0a96ca9e736299cf608e9f5b6ecc9a5d6dc94b22138bee86386146"
     },
     {
       "id": "corpus_completion_20261122_v52",
       "family": "corpus",
       "label": "corpus completion 20261122 v52",
       "bytes": 5291544576,
-      "sha256": "6fcb869c7892968156f9b8327f2fdba27c740792b4071391c3333a531e8bf702",
       "pages": 1291881,
       "tables": [
         "additional_task_events",
@@ -1458,14 +1472,15 @@
         "workspace_record_sections"
       ],
       "nodes": 455549,
-      "edges": 4417235
+      "edges": 4417235,
+      "original_sha256": "6fcb869c7892968156f9b8327f2fdba27c740792b4071391c3333a531e8bf702",
+      "sha256": "0866a726cf2ee49af03cddbc26494d0fe81f16f971bfd199522e3e74efddcfc1"
     },
     {
       "id": "corpus_completion_20261122_v51",
       "family": "corpus",
       "label": "corpus completion 20261122 v51",
       "bytes": 5245538304,
-      "sha256": "2cd65591478a0cbd5d2e91894da4f76e5a14768d0418d435fd38db9bb324ecbf",
       "pages": 1280649,
       "tables": [
         "additional_task_events",
@@ -1546,14 +1561,15 @@
         "workspace_record_sections"
       ],
       "nodes": 454407,
-      "edges": 4398458
+      "edges": 4398458,
+      "original_sha256": "2cd65591478a0cbd5d2e91894da4f76e5a14768d0418d435fd38db9bb324ecbf",
+      "sha256": "7519d112eb4fd168fdab52274f4b4aaa267e8694de05964272145eadb42a2900"
     },
     {
       "id": "corpus_completion_20261122_v50",
       "family": "corpus",
       "label": "corpus completion 20261122 v50",
       "bytes": 5197828096,
-      "sha256": "512cf5e83b4050da4c5c61f18be9285ba6147b67115e5c821aecbcf6a93eae61",
       "pages": 1269001,
       "tables": [
         "additional_task_events",
@@ -1634,14 +1650,15 @@
         "workspace_record_sections"
       ],
       "nodes": 452863,
-      "edges": 4378919
+      "edges": 4378919,
+      "original_sha256": "512cf5e83b4050da4c5c61f18be9285ba6147b67115e5c821aecbcf6a93eae61",
+      "sha256": "0a915d185e63cf2d8501a604b0616d9dd27c6a4dfbb57d0734cdb3e3cd839eac"
     },
     {
       "id": "corpus_completion_20261122_v49",
       "family": "corpus",
       "label": "corpus completion 20261122 v49",
       "bytes": 5152301056,
-      "sha256": "366c7ad2477d2f80eaced9a2fdbc7f58451affc6f78bdef4add5c6fe89698b47",
       "pages": 1257886,
       "tables": [
         "additional_task_events",
@@ -1722,14 +1739,15 @@
         "workspace_record_sections"
       ],
       "nodes": 451838,
-      "edges": 4360521
+      "edges": 4360521,
+      "original_sha256": "366c7ad2477d2f80eaced9a2fdbc7f58451affc6f78bdef4add5c6fe89698b47",
+      "sha256": "699d21509bc7aea4c33f7fbe23649454d1c5fce86bd7966581e30ec5329fbd34"
     },
     {
       "id": "corpus_completion_20261122_v48",
       "family": "corpus",
       "label": "corpus completion 20261122 v48",
       "bytes": 5107232768,
-      "sha256": "8de6d89502af56e24a7c94e193c0b7508091bd68dd6647f6bbc1b56a6cfb6f64",
       "pages": 1246883,
       "tables": [
         "additional_task_events",
@@ -1810,14 +1828,15 @@
         "workspace_record_sections"
       ],
       "nodes": 450865,
-      "edges": 4342264
+      "edges": 4342264,
+      "original_sha256": "8de6d89502af56e24a7c94e193c0b7508091bd68dd6647f6bbc1b56a6cfb6f64",
+      "sha256": "ce40111ff535af57324d6f4e2e9a8e2773ff67473cc03124221e386af0806b8f"
     },
     {
       "id": "corpus_completion_20261122_v47",
       "family": "corpus",
       "label": "corpus completion 20261122 v47",
       "bytes": 5062242304,
-      "sha256": "a0e212cff227af7b614a083162c3dda0ce2d1699f9cc34cc86cd831aa4d783b6",
       "pages": 1235899,
       "tables": [
         "additional_task_events",
@@ -1898,14 +1917,15 @@
         "workspace_record_sections"
       ],
       "nodes": 449981,
-      "edges": 4324220
+      "edges": 4324220,
+      "original_sha256": "a0e212cff227af7b614a083162c3dda0ce2d1699f9cc34cc86cd831aa4d783b6",
+      "sha256": "5090889ba6cb241425b5642f6b09ba828a1dab4ae92addfb17e852e4986629ad"
     },
     {
       "id": "corpus_completion_20261122_v46",
       "family": "corpus",
       "label": "corpus completion 20261122 v46",
       "bytes": 5012156416,
-      "sha256": "91eb4e437a9c759050942e46ac1a4531f7d1321bf39e0d514f96a7c8cafe071c",
       "pages": 1223671,
       "tables": [
         "additional_task_events",
@@ -1984,14 +2004,15 @@
         "workspace_record_sections"
       ],
       "nodes": 448388,
-      "edges": 4302329
+      "edges": 4302329,
+      "original_sha256": "91eb4e437a9c759050942e46ac1a4531f7d1321bf39e0d514f96a7c8cafe071c",
+      "sha256": "9f27bbacb42a748b9832b6eed8e7d7f1c09f850c4d196f473fc5013c93f4b25b"
     },
     {
       "id": "corpus_completion_20261122_v45",
       "family": "corpus",
       "label": "corpus completion 20261122 v45",
       "bytes": 4962717696,
-      "sha256": "db607b7e52601e738c5aed7abe236b1d057832d64d45524500b9e9030e161861",
       "pages": 1211601,
       "tables": [
         "additional_task_events",
@@ -2068,14 +2089,15 @@
         "workspace_record_sections"
       ],
       "nodes": 446794,
-      "edges": 4280641
+      "edges": 4280641,
+      "original_sha256": "db607b7e52601e738c5aed7abe236b1d057832d64d45524500b9e9030e161861",
+      "sha256": "901f318f5a87e1ce8515234ec988c1286efbb179ff8f4a72abfea5412980c4d6"
     },
     {
       "id": "corpus_completion_20261122_v44",
       "family": "corpus",
       "label": "corpus completion 20261122 v44",
       "bytes": 4924649472,
-      "sha256": "ac4c321d66dbcbf0c5e271077a857126891e68f8e288d3210e7691ff8af07c63",
       "pages": 1202307,
       "tables": [
         "additional_task_events",
@@ -2150,14 +2172,15 @@
         "workspace_record_sections"
       ],
       "nodes": 445892,
-      "edges": 4273596
+      "edges": 4273596,
+      "original_sha256": "ac4c321d66dbcbf0c5e271077a857126891e68f8e288d3210e7691ff8af07c63",
+      "sha256": "3390903779bdd447f76f5a1344ea83958d6dc1ab709618721fc4890b66ba15f1"
     },
     {
       "id": "corpus_completion_20261122_v43",
       "family": "corpus",
       "label": "corpus completion 20261122 v43",
       "bytes": 4881629184,
-      "sha256": "f0dfc30496388a026e2065116933c66c2f822b10eb56888ef2b6d5814327cacb",
       "pages": 1191804,
       "tables": [
         "additional_task_events",
@@ -2230,14 +2253,15 @@
         "workspace_record_sections"
       ],
       "nodes": 444201,
-      "edges": 4264094
+      "edges": 4264094,
+      "original_sha256": "f0dfc30496388a026e2065116933c66c2f822b10eb56888ef2b6d5814327cacb",
+      "sha256": "144179fde4456c83c3ff450b26d543202eee67c58eb574c90ee5cfca8e2fd37e"
     },
     {
       "id": "corpus_completion_20261121_v42",
       "family": "corpus",
       "label": "corpus completion 20261121 v42",
       "bytes": 4842278912,
-      "sha256": "efc1d03d80f47aef0c77b0b78e68c76a4e82d77175802c5883f4e47ef7c7ace3",
       "pages": 1182197,
       "tables": [
         "additional_task_events",
@@ -2308,14 +2332,15 @@
         "workspace_record_sections"
       ],
       "nodes": 443246,
-      "edges": 4256687
+      "edges": 4256687,
+      "original_sha256": "efc1d03d80f47aef0c77b0b78e68c76a4e82d77175802c5883f4e47ef7c7ace3",
+      "sha256": "e480dd91a4e0534957dfa0587851b8257d831ddfbdbfe84c7865eaa3db4674dc"
     },
     {
       "id": "corpus_completion_20261121_v41",
       "family": "corpus",
       "label": "corpus completion 20261121 v41",
       "bytes": 4794572800,
-      "sha256": "a3b9baba5314b3e18268da522c1a4da449915c7d1359772aa71f9b78f89d39dc",
       "pages": 1170550,
       "tables": [
         "additional_task_events",
@@ -2384,14 +2409,15 @@
         "workspace_record_sections"
       ],
       "nodes": 440463,
-      "edges": 4244817
+      "edges": 4244817,
+      "original_sha256": "a3b9baba5314b3e18268da522c1a4da449915c7d1359772aa71f9b78f89d39dc",
+      "sha256": "25dff4148b58c3022eb28327376b84872cdb9e6533533fe77e73036efda7fb58"
     },
     {
       "id": "corpus_completion_20261121_v40",
       "family": "corpus",
       "label": "corpus completion 20261121 v40",
       "bytes": 4747165696,
-      "sha256": "c26198535d73ea6d7c5543a408c1252cc985cb14d7fef694012cfa7c39a84e8c",
       "pages": 1158976,
       "tables": [
         "additional_task_events",
@@ -2458,14 +2484,15 @@
         "workspace_record_sections"
       ],
       "nodes": 437782,
-      "edges": 4232203
+      "edges": 4232203,
+      "original_sha256": "c26198535d73ea6d7c5543a408c1252cc985cb14d7fef694012cfa7c39a84e8c",
+      "sha256": "e3eddd8869373253071c3808fdee771f183eed2bea618123c7f2990fb6e01355"
     },
     {
       "id": "corpus_completion_20261121_v39",
       "family": "corpus",
       "label": "corpus completion 20261121 v39",
       "bytes": 4700483584,
-      "sha256": "64bd651dde2916b75d1b3b3b6dc69810663c8afe38aafd8e134913de985bc53a",
       "pages": 1147579,
       "tables": [
         "additional_task_events",
@@ -2530,14 +2557,15 @@
         "workspace_record_sections"
       ],
       "nodes": 435011,
-      "edges": 4219815
+      "edges": 4219815,
+      "original_sha256": "64bd651dde2916b75d1b3b3b6dc69810663c8afe38aafd8e134913de985bc53a",
+      "sha256": "4fe5a4f95d994d92cada681267b1035964d8ae058fa73c9687025783039c3d40"
     },
     {
       "id": "corpus_completion_20261121_v38",
       "family": "corpus",
       "label": "corpus completion 20261121 v38",
       "bytes": 4655235072,
-      "sha256": "a84cd421c940b9b26fb0183437443d159e4d6fbaea247c026735d7b1eccdc412",
       "pages": 1136532,
       "tables": [
         "additional_task_events",
@@ -2600,14 +2628,15 @@
         "workspace_record_sections"
       ],
       "nodes": 432797,
-      "edges": 4208405
+      "edges": 4208405,
+      "original_sha256": "a84cd421c940b9b26fb0183437443d159e4d6fbaea247c026735d7b1eccdc412",
+      "sha256": "e4d835b76cb1cf51cb124cce2c1207248baab300e41895dada39d47234de80b9"
     },
     {
       "id": "corpus_completion_20261121_v37",
       "family": "corpus",
       "label": "corpus completion 20261121 v37",
       "bytes": 4610936832,
-      "sha256": "928aa643c873d8a7229345600bcb114ed43bdf351ed4f9f2826a3e9dc152a486",
       "pages": 1125717,
       "tables": [
         "additional_task_events",
@@ -2668,14 +2697,15 @@
         "workspace_record_sections"
       ],
       "nodes": 430747,
-      "edges": 4198056
+      "edges": 4198056,
+      "original_sha256": "928aa643c873d8a7229345600bcb114ed43bdf351ed4f9f2826a3e9dc152a486",
+      "sha256": "df7afb9dec754643a3684f032a1709169b810aa62af57fcdba8edc716b031227"
     },
     {
       "id": "corpus_completion_20261121_v36",
       "family": "corpus",
       "label": "corpus completion 20261121 v36",
       "bytes": 4566482944,
-      "sha256": "fbcc4d58ab1461bd9a1dc0d7e15f07c2045cc82e6cb7cf45f9f5a9ade1f6a8ae",
       "pages": 1114864,
       "tables": [
         "additional_task_events",
@@ -2734,14 +2764,15 @@
         "workspace_record_sections"
       ],
       "nodes": 428134,
-      "edges": 4185834
+      "edges": 4185834,
+      "original_sha256": "fbcc4d58ab1461bd9a1dc0d7e15f07c2045cc82e6cb7cf45f9f5a9ade1f6a8ae",
+      "sha256": "fe05fe49cba92ab49f4b80f9adc9c5015ac821187295c2fd490ec330501712c9"
     },
     {
       "id": "corpus_completion_20261121_v35",
       "family": "corpus",
       "label": "corpus completion 20261121 v35",
       "bytes": 4524158976,
-      "sha256": "2e280de2acd74db9182e9eaba4d1451c5e028a8bb3934bfaf4421af4918f0b6e",
       "pages": 1104531,
       "tables": [
         "additional_task_events",
@@ -2798,14 +2829,15 @@
         "workspace_record_sections"
       ],
       "nodes": 426676,
-      "edges": 4175098
+      "edges": 4175098,
+      "original_sha256": "2e280de2acd74db9182e9eaba4d1451c5e028a8bb3934bfaf4421af4918f0b6e",
+      "sha256": "e0c2fcaa5439db53cd80f52b2ff66cd82d979b9206fcc2b35c462706bdfedd74"
     },
     {
       "id": "corpus_completion_20261121_v34",
       "family": "corpus",
       "label": "corpus completion 20261121 v34",
       "bytes": 3844464640,
-      "sha256": "6a9df143d3679d87578d8f2c9d786bdd72e9e471975e5e041ffb911d3640c779",
       "pages": 938590,
       "tables": [
         "additional_task_events",
@@ -2850,14 +2882,15 @@
         "workspace_record_sections"
       ],
       "nodes": 262214,
-      "edges": 3585011
+      "edges": 3585011,
+      "original_sha256": "6a9df143d3679d87578d8f2c9d786bdd72e9e471975e5e041ffb911d3640c779",
+      "sha256": "a2da8532ece6ca807a12b06283943315dcd78234122230b88d6f272db6a4c884"
     },
     {
       "id": "corpus_completion_20261121_v33",
       "family": "corpus",
       "label": "corpus completion 20261121 v33",
       "bytes": 3593383936,
-      "sha256": "69cccf02a46aacddd393e5fd4e51df0fb2f6534ebf3992aa7378bf1fd590473a",
       "pages": 877291,
       "tables": [
         "additional_task_events",
@@ -2902,14 +2935,15 @@
         "workspace_record_sections"
       ],
       "nodes": 252642,
-      "edges": 3350782
+      "edges": 3350782,
+      "original_sha256": "69cccf02a46aacddd393e5fd4e51df0fb2f6534ebf3992aa7378bf1fd590473a",
+      "sha256": "502803da50eb35669854e0aa3bd07a06e7d4fa07fe4144c00960480ff367ade9"
     },
     {
       "id": "corpus_completion_20261121_v32",
       "family": "corpus",
       "label": "corpus completion 20261121 v32",
       "bytes": 3351113728,
-      "sha256": "9e3f080d535f32e95a63de76c45d1ce033339e0cab1a44f95f0688d6e5b58b82",
       "pages": 818143,
       "tables": [
         "additional_task_events",
@@ -2954,14 +2988,15 @@
         "workspace_record_sections"
       ],
       "nodes": 243486,
-      "edges": 3123581
+      "edges": 3123581,
+      "original_sha256": "9e3f080d535f32e95a63de76c45d1ce033339e0cab1a44f95f0688d6e5b58b82",
+      "sha256": "abca9a404f401a3dbbb3a5f76a202465e907e6d8d4fd2c77c7af98eced8bb224"
     },
     {
       "id": "corpus_completion_20261121_v31",
       "family": "corpus",
       "label": "corpus completion 20261121 v31",
       "bytes": 3114999808,
-      "sha256": "09df18c8233785d2147571f49f7883f65ca58c235bee0e7787563572c02b2878",
       "pages": 760498,
       "tables": [
         "additional_task_events",
@@ -3006,14 +3041,15 @@
         "workspace_record_sections"
       ],
       "nodes": 234493,
-      "edges": 2902223
+      "edges": 2902223,
+      "original_sha256": "09df18c8233785d2147571f49f7883f65ca58c235bee0e7787563572c02b2878",
+      "sha256": "cccc73ecdf6aa5bce688bd8cbc896d5c5769a807adad85eb2212f7897e3cc41e"
     },
     {
       "id": "corpus_completion_20261121_v30",
       "family": "corpus",
       "label": "corpus completion 20261121 v30",
       "bytes": 2886664192,
-      "sha256": "bf57bc8b684b92792973cbfc3066bc37a861d5bd733d0ba8642ad5cb976c07d2",
       "pages": 704752,
       "tables": [
         "additional_task_events",
@@ -3058,14 +3094,15 @@
         "workspace_record_sections"
       ],
       "nodes": 225594,
-      "edges": 2686416
+      "edges": 2686416,
+      "original_sha256": "bf57bc8b684b92792973cbfc3066bc37a861d5bd733d0ba8642ad5cb976c07d2",
+      "sha256": "ab338c517459415b1edbcbfc5503b7f2a73db038728cc06054ca27bffde8d675"
     },
     {
       "id": "corpus_completion_20261121_v29",
       "family": "corpus",
       "label": "corpus completion 20261121 v29",
       "bytes": 2666418176,
-      "sha256": "d902d8731bd912758a82a921f2a33bf5096d0b1df7cae27f0c350b5f3fd7706b",
       "pages": 650981,
       "tables": [
         "additional_task_events",
@@ -3110,14 +3147,15 @@
         "workspace_record_sections"
       ],
       "nodes": 216909,
-      "edges": 2477470
+      "edges": 2477470,
+      "original_sha256": "d902d8731bd912758a82a921f2a33bf5096d0b1df7cae27f0c350b5f3fd7706b",
+      "sha256": "9b6411da389fc31f5a7920f7f3a15325af12a3d2a0d5d196e39c16e7b1db85c3"
     },
     {
       "id": "corpus_completion_20261121_v28",
       "family": "corpus",
       "label": "corpus completion 20261121 v28",
       "bytes": 2442895360,
-      "sha256": "af25736bbe25bd589a252be67ad45adea07dbe33bbd3c52a114f8e91e4372180",
       "pages": 596410,
       "tables": [
         "additional_task_events",
@@ -3162,14 +3200,15 @@
         "workspace_record_sections"
       ],
       "nodes": 206781,
-      "edges": 2267924
+      "edges": 2267924,
+      "original_sha256": "af25736bbe25bd589a252be67ad45adea07dbe33bbd3c52a114f8e91e4372180",
+      "sha256": "37628af5ce5ca0dc9e4ad071b7ef3dd1b65036aaba58c457881d2a0a99f9df39"
     },
     {
       "id": "corpus_completion_20261121_v27",
       "family": "corpus",
       "label": "corpus completion 20261121 v27",
       "bytes": 2241953792,
-      "sha256": "19c654d74456e7a74c4df5805f346c613f226810943ff91ce1919ac536f4aeae",
       "pages": 547352,
       "tables": [
         "additional_task_events",
@@ -3214,14 +3253,15 @@
         "workspace_record_sections"
       ],
       "nodes": 198871,
-      "edges": 2075183
+      "edges": 2075183,
+      "original_sha256": "19c654d74456e7a74c4df5805f346c613f226810943ff91ce1919ac536f4aeae",
+      "sha256": "623c2b685a0e57bb81285c69b524fb2da59c7f5cb33bb13a0766e7120c7cf94c"
     },
     {
       "id": "corpus_completion_20261121_v26",
       "family": "corpus",
       "label": "corpus completion 20261121 v26",
       "bytes": 2045775872,
-      "sha256": "067b9f28f9c471bc1e7b219e457b9fe10d05fc32e28dbcbd108ae5d9b6e2f365",
       "pages": 499457,
       "tables": [
         "additional_task_events",
@@ -3266,14 +3306,15 @@
         "workspace_record_sections"
       ],
       "nodes": 190979,
-      "edges": 1886604
+      "edges": 1886604,
+      "original_sha256": "067b9f28f9c471bc1e7b219e457b9fe10d05fc32e28dbcbd108ae5d9b6e2f365",
+      "sha256": "ed43c554cd547fe131e0d8aeebae59a010ef55fc665948a0534d70b00c6a1076"
     },
     {
       "id": "corpus_completion_20261121_v25",
       "family": "corpus",
       "label": "corpus completion 20261121 v25",
       "bytes": 1854676992,
-      "sha256": "31277dd2504352bb2ed7c88bc30a7aa51453ec655859b25e1668580619d361d3",
       "pages": 452802,
       "tables": [
         "additional_task_events",
@@ -3318,14 +3359,15 @@
         "workspace_record_sections"
       ],
       "nodes": 182981,
-      "edges": 1702803
+      "edges": 1702803,
+      "original_sha256": "31277dd2504352bb2ed7c88bc30a7aa51453ec655859b25e1668580619d361d3",
+      "sha256": "2427777ced8ae8e2c5fabdb2d4598657b2eab4fd9b97435a449242ee14d13503"
     },
     {
       "id": "corpus_completion_20261121_v24",
       "family": "corpus",
       "label": "corpus completion 20261121 v24",
       "bytes": 1667620864,
-      "sha256": "955f25ec551f25d06ca8aef23e3d2bd01e66c9330197efca7534a7a5cf2a3f38",
       "pages": 407134,
       "tables": [
         "additional_task_events",
@@ -3370,14 +3412,15 @@
         "workspace_record_sections"
       ],
       "nodes": 174956,
-      "edges": 1523929
+      "edges": 1523929,
+      "original_sha256": "955f25ec551f25d06ca8aef23e3d2bd01e66c9330197efca7534a7a5cf2a3f38",
+      "sha256": "54670bd0f25abe6662bcaaabd854cd3c0fb264202e39c180e6e91347b187d5af"
     },
     {
       "id": "corpus_completion_20261121_v23",
       "family": "corpus",
       "label": "corpus completion 20261121 v23",
       "bytes": 1490165760,
-      "sha256": "89e339d37e85b39bdcf7e1d5c3027fe922482bb768a5856f7da2971f934f9d02",
       "pages": 363810,
       "tables": [
         "additional_task_events",
@@ -3422,14 +3465,15 @@
         "workspace_record_sections"
       ],
       "nodes": 167250,
-      "edges": 1353795
+      "edges": 1353795,
+      "original_sha256": "89e339d37e85b39bdcf7e1d5c3027fe922482bb768a5856f7da2971f934f9d02",
+      "sha256": "ee4b11d42162520329b9f5fb7c98db24fcb9ddd219c52a9941ded1b7be9875f3"
     },
     {
       "id": "corpus_completion_20261121_v22",
       "family": "corpus",
       "label": "corpus completion 20261121 v22",
       "bytes": 1223712768,
-      "sha256": "5ad1c27fe6bcfd9c00bf446530853a6acf827cfef2af06d683441c73469edd97",
       "pages": 298758,
       "tables": [
         "additional_task_events",
@@ -3474,14 +3518,15 @@
         "workspace_record_sections"
       ],
       "nodes": 159914,
-      "edges": 1087070
+      "edges": 1087070,
+      "original_sha256": "5ad1c27fe6bcfd9c00bf446530853a6acf827cfef2af06d683441c73469edd97",
+      "sha256": "1b13b054a7f508a8e70eb7a39ce746f72d1d216e53ae4eed0c5f8f44026675a6"
     },
     {
       "id": "corpus_completion_20261121_v21",
       "family": "corpus",
       "label": "corpus completion 20261121 v21",
       "bytes": 1111658496,
-      "sha256": "d61932e3bfa36e780033ca45062f31c527942ac04f425c72dd6ad5cea849bcf7",
       "pages": 271401,
       "tables": [
         "additional_task_events",
@@ -3526,14 +3571,15 @@
         "workspace_record_sections"
       ],
       "nodes": 152727,
-      "edges": 982495
+      "edges": 982495,
+      "original_sha256": "d61932e3bfa36e780033ca45062f31c527942ac04f425c72dd6ad5cea849bcf7",
+      "sha256": "04505d9e08394af4e1271a2420d4e0f59e0db431632c924d03866891e7ad3bff"
     },
     {
       "id": "corpus_completion_20261121_v20",
       "family": "corpus",
       "label": "corpus completion 20261121 v20",
       "bytes": 1003933696,
-      "sha256": "5ebeada12a913e84282d6857277d3a5e5ce3972ae2db44dfd8f71897fce9aa88",
       "pages": 245101,
       "tables": [
         "additional_task_events",
@@ -3578,14 +3624,15 @@
         "workspace_record_sections"
       ],
       "nodes": 145894,
-      "edges": 880242
+      "edges": 880242,
+      "original_sha256": "5ebeada12a913e84282d6857277d3a5e5ce3972ae2db44dfd8f71897fce9aa88",
+      "sha256": "ca08fad5fcff4be8e8a99f9380e649712bc8c542cb4c7ed26b9d65610c443a5f"
     },
     {
       "id": "corpus_completion_20261121_v19",
       "family": "corpus",
       "label": "corpus completion 20261121 v19",
       "bytes": 899432448,
-      "sha256": "3ebae3f9403692f1afc35ea45ebb7aab3f87f51a8fdea7bd64f044702c004f90",
       "pages": 219588,
       "tables": [
         "additional_task_events",
@@ -3630,14 +3677,15 @@
         "workspace_record_sections"
       ],
       "nodes": 139352,
-      "edges": 780431
+      "edges": 780431,
+      "original_sha256": "3ebae3f9403692f1afc35ea45ebb7aab3f87f51a8fdea7bd64f044702c004f90",
+      "sha256": "55591eb29c8c08e147b662054e02c3cfc60c70c75440683515f9d8169210aa20"
     },
     {
       "id": "corpus_completion_20261121_v18",
       "family": "corpus",
       "label": "corpus completion 20261121 v18",
       "bytes": 796491776,
-      "sha256": "df037088299a5aa864d327aef359927b1b51f48ac7f20a296682e59889aa3550",
       "pages": 194456,
       "tables": [
         "additional_task_events",
@@ -3682,14 +3730,15 @@
         "workspace_record_sections"
       ],
       "nodes": 132942,
-      "edges": 681548
+      "edges": 681548,
+      "original_sha256": "df037088299a5aa864d327aef359927b1b51f48ac7f20a296682e59889aa3550",
+      "sha256": "cffd6c38b1afaff5b872c752c05a2850c72d4821a9108b23dfc4447d98554c58"
     },
     {
       "id": "corpus_completion_20261121_v17",
       "family": "corpus",
       "label": "corpus completion 20261121 v17",
       "bytes": 694444032,
-      "sha256": "3cc59b95a175781176dd7c4c2b0493006ce88664e8dd1f374633d32346c89cef",
       "pages": 169542,
       "tables": [
         "additional_task_events",
@@ -3734,14 +3783,15 @@
         "workspace_record_sections"
       ],
       "nodes": 126357,
-      "edges": 583505
+      "edges": 583505,
+      "original_sha256": "3cc59b95a175781176dd7c4c2b0493006ce88664e8dd1f374633d32346c89cef",
+      "sha256": "42142afdca18b25b169194e39f234e3caab6b0236035345e8c42918537b1bd79"
     },
     {
       "id": "corpus_completion_20261121_v16",
       "family": "corpus",
       "label": "corpus completion 20261121 v16",
       "bytes": 580935680,
-      "sha256": "47e47d1b370deeaaa30da04756dc5f1fcd40bd7af08fc8ebe7f74cd1134dc7ef",
       "pages": 141830,
       "tables": [
         "additional_task_events",
@@ -3786,14 +3836,15 @@
         "workspace_record_sections"
       ],
       "nodes": 116738,
-      "edges": 475985
+      "edges": 475985,
+      "original_sha256": "47e47d1b370deeaaa30da04756dc5f1fcd40bd7af08fc8ebe7f74cd1134dc7ef",
+      "sha256": "213062e0bcd7cf9a5094d2b79f8b19a8decbd0624c4f46995f357f3188e9fa2e"
     },
     {
       "id": "corpus_completion_20261121_v15",
       "family": "corpus",
       "label": "corpus completion 20261121 v15",
       "bytes": 468201472,
-      "sha256": "8a3cd19ad0e7bdb557b67c67b992afd766c5b24c13d9936ee3e7e0a9b8e2cb94",
       "pages": 114307,
       "tables": [
         "additional_task_events",
@@ -3838,14 +3889,15 @@
         "workspace_record_sections"
       ],
       "nodes": 107649,
-      "edges": 370227
+      "edges": 370227,
+      "original_sha256": "8a3cd19ad0e7bdb557b67c67b992afd766c5b24c13d9936ee3e7e0a9b8e2cb94",
+      "sha256": "aa321b00b766925aa848afd8d732936c1a64cd00bdf4ae4d481dc3942455fe85"
     },
     {
       "id": "corpus_completion_20261121_v14",
       "family": "corpus",
       "label": "corpus completion 20261121 v14",
       "bytes": 305627136,
-      "sha256": "09b918e6c0e2749be219390d1220447335eb6a99018d1a87af9943dbc4ed2647",
       "pages": 74616,
       "tables": [
         "additional_task_events",
@@ -3890,14 +3942,15 @@
         "workspace_record_sections"
       ],
       "nodes": 87462,
-      "edges": 207742
+      "edges": 207742,
+      "original_sha256": "09b918e6c0e2749be219390d1220447335eb6a99018d1a87af9943dbc4ed2647",
+      "sha256": "ea700b7bb94c77c9fc4d9161ff277bd2898a44db74c88e0c4048f92391431d75"
     },
     {
       "id": "corpus_completion_20261121_v13",
       "family": "corpus",
       "label": "corpus completion 20261121 v13",
       "bytes": 193163264,
-      "sha256": "d7789eb445ec7972e2675c1690241826a89865a8b880ce0e254212a675c49a20",
       "pages": 47159,
       "tables": [
         "additional_task_events",
@@ -3940,14 +3993,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 65574,
-      "edges": 132002
+      "edges": 132002,
+      "original_sha256": "d7789eb445ec7972e2675c1690241826a89865a8b880ce0e254212a675c49a20",
+      "sha256": "a4c53b3c1905167354f3440fb525923c77ec9a1e12d9c320402e770bdf56cc89"
     },
     {
       "id": "corpus_completion_20261121_v12",
       "family": "corpus",
       "label": "corpus completion 20261121 v12",
       "bytes": 183263232,
-      "sha256": "06c40921ba3e30b5c2cc26511aa6a0d2acc69507af949030fe6f236109036654",
       "pages": 44742,
       "tables": [
         "additional_task_events",
@@ -3990,14 +4044,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 64013,
-      "edges": 127116
+      "edges": 127116,
+      "original_sha256": "06c40921ba3e30b5c2cc26511aa6a0d2acc69507af949030fe6f236109036654",
+      "sha256": "b7d19433458ce309fd8064aaeb1aebe73a42d0c17e03c930acc8a1f672d79759"
     },
     {
       "id": "corpus_completion_20261121_v11",
       "family": "corpus",
       "label": "corpus completion 20261121 v11",
       "bytes": 170098688,
-      "sha256": "3493f5f328566c1c987a3aec67cec3be7808175a1db2fdbc0bf7d3a5260f23bb",
       "pages": 41528,
       "tables": [
         "additional_task_events",
@@ -4038,14 +4093,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 58446,
-      "edges": 118465
+      "edges": 118465,
+      "original_sha256": "3493f5f328566c1c987a3aec67cec3be7808175a1db2fdbc0bf7d3a5260f23bb",
+      "sha256": "ca27e1a6a589a68f2d3437b17e9d34d782ab15e9ca0ea070dcc9b113a3412a08"
     },
     {
       "id": "corpus_completion_20261121_v10",
       "family": "corpus",
       "label": "corpus completion 20261121 v10",
       "bytes": 170041344,
-      "sha256": "3ecbc636fa12256a0ff911045c4bf1a64b96dbbe9eaa09a0cf2aa0425a14353b",
       "pages": 41514,
       "tables": [
         "additional_task_events",
@@ -4086,14 +4142,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 58294,
-      "edges": 118020
+      "edges": 118020,
+      "original_sha256": "3ecbc636fa12256a0ff911045c4bf1a64b96dbbe9eaa09a0cf2aa0425a14353b",
+      "sha256": "bd5d2ebe92433cd45314921f9b6fb752f00d7634ff7598c79cdcfca82bb0634d"
     },
     {
       "id": "corpus_completion_20261121_v9",
       "family": "corpus",
       "label": "corpus completion 20261121 v9",
       "bytes": 168079360,
-      "sha256": "c4e143cc57f40996cb23d8fb6062658e10a5314849f7aa1b6beb089d502eba39",
       "pages": 41035,
       "tables": [
         "additional_task_events",
@@ -4134,14 +4191,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 58077,
-      "edges": 117433
+      "edges": 117433,
+      "original_sha256": "c4e143cc57f40996cb23d8fb6062658e10a5314849f7aa1b6beb089d502eba39",
+      "sha256": "5a67e67cde6a79c87ba724ea751b53d30ef673c17b26ce7cb465548b5db78a5f"
     },
     {
       "id": "corpus_completion_20261121_v6",
       "family": "corpus",
       "label": "corpus completion 20261121 v6",
       "bytes": 162062336,
-      "sha256": "24c5d6e9cf7f6f64ce8350c4b94ee82a9d1d011b5d9273770620068b09cfde1b",
       "pages": 39566,
       "tables": [
         "additional_task_events",
@@ -4182,14 +4240,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 56962,
-      "edges": 114360
+      "edges": 114360,
+      "original_sha256": "24c5d6e9cf7f6f64ce8350c4b94ee82a9d1d011b5d9273770620068b09cfde1b",
+      "sha256": "041e6d8276f4ccad38e5c3d71cd9b3eac07e4235b5d3581aeaa2785297a0d805"
     },
     {
       "id": "corpus_completion_20261121_v5",
       "family": "corpus",
       "label": "corpus completion 20261121 v5",
       "bytes": 158044160,
-      "sha256": "714aafcb80602f9390cf760172cd4cf281742f9d84b62bfed977e96e4573e0e5",
       "pages": 38585,
       "tables": [
         "additional_task_events",
@@ -4230,14 +4289,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 56433,
-      "edges": 112889
+      "edges": 112889,
+      "original_sha256": "714aafcb80602f9390cf760172cd4cf281742f9d84b62bfed977e96e4573e0e5",
+      "sha256": "ec80b06716a8546f51295ad96078fe7469e9d10cf34a851e1df8cfa6197d4aa0"
     },
     {
       "id": "corpus_integration_20261119_v1",
       "family": "corpus",
       "label": "corpus integration 20261119 v1",
       "bytes": 93229056,
-      "sha256": "72e9a36483cc2ecc482f80e0a469e7d59518564cf018d2662819bab410d6b9cb",
       "pages": 22761,
       "tables": [
         "additional_task_events",
@@ -4275,14 +4335,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 44990,
-      "edges": 87597
+      "edges": 87597,
+      "original_sha256": "72e9a36483cc2ecc482f80e0a469e7d59518564cf018d2662819bab410d6b9cb",
+      "sha256": "94c7921e6f990d7f3b9c30a684490f3ecb4d9f40e526bb51ab9c98ee8bad723d"
     },
     {
       "id": "pilot_20261119_v10",
       "family": "pilot",
       "label": "pilot 20261119 v10",
       "bytes": 8044544,
-      "sha256": "de89036077ec0bcf6610a458feb26cdb363deb462e94542d355868002a4d50a6",
       "pages": 1964,
       "tables": [
         "edges",
@@ -4296,14 +4357,15 @@
         "vectors"
       ],
       "nodes": 1396,
-      "edges": 1809
+      "edges": 1809,
+      "original_sha256": "de89036077ec0bcf6610a458feb26cdb363deb462e94542d355868002a4d50a6",
+      "sha256": "3c84cee91f3e28777b1e752615f7092dc3e9890a1b7bd4a73083dc0284814340"
     },
     {
       "id": "pilot_20261119_v9",
       "family": "pilot",
       "label": "pilot 20261119 v9",
       "bytes": 7352320,
-      "sha256": "d81aa6e308405ea34af9eedc03f056e14fafaf8f45490297ddbf28d68fce15dd",
       "pages": 1795,
       "tables": [
         "edges",
@@ -4317,14 +4379,15 @@
         "vectors"
       ],
       "nodes": 1156,
-      "edges": 1439
+      "edges": 1439,
+      "original_sha256": "d81aa6e308405ea34af9eedc03f056e14fafaf8f45490297ddbf28d68fce15dd",
+      "sha256": "4e7fbf612270c14e9176a73900e3c436eccd8b06c8455f19bc2c20ff12c37044"
     },
     {
       "id": "corpus_completion_20261121_v8",
       "family": "snapshot",
       "label": "corpus completion 20261121 v8",
       "bytes": 165142528,
-      "sha256": "5ff2a74de4e2fbdd0dc7847eeda971f1d19d4ad709d34370d28df14ed2ae341b",
       "pages": 40318,
       "tables": [
         "additional_task_events",
@@ -4365,14 +4428,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 57613,
-      "edges": 116164
+      "edges": 116164,
+      "original_sha256": "5ff2a74de4e2fbdd0dc7847eeda971f1d19d4ad709d34370d28df14ed2ae341b",
+      "sha256": "d787e80c93f98abbb9dd4a14d227a496b6b3a3fa25b6e614a48abc44e21d439c"
     },
     {
       "id": "pilot_20261119_v8",
       "family": "pilot",
       "label": "pilot 20261119 v8",
       "bytes": 7200768,
-      "sha256": "a3961a0fca4f7b996b24c3298de4d6c7adfbdf9ab96c4243bb8bb8586a2a829b",
       "pages": 1758,
       "tables": [
         "edges",
@@ -4386,14 +4450,15 @@
         "vectors"
       ],
       "nodes": 1109,
-      "edges": 1363
+      "edges": 1363,
+      "original_sha256": "a3961a0fca4f7b996b24c3298de4d6c7adfbdf9ab96c4243bb8bb8586a2a829b",
+      "sha256": "0de7fb2ca0aeeafd60c02caa439a570913c25f92b85e71976a1805b84757225c"
     },
     {
       "id": "corpus_completion_20261121_v7",
       "family": "snapshot",
       "label": "corpus completion 20261121 v7",
       "bytes": 162062336,
-      "sha256": "107cef79b0184bb7c3c07ef71b882c2b832e9c3d8f673bdd435e82c05dbdbecf",
       "pages": 39566,
       "tables": [
         "additional_task_events",
@@ -4434,14 +4499,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 56962,
-      "edges": 114360
+      "edges": 114360,
+      "original_sha256": "107cef79b0184bb7c3c07ef71b882c2b832e9c3d8f673bdd435e82c05dbdbecf",
+      "sha256": "21ad35b9b8fee34a083398408ba2a756be0ed4128cf3e3cfed8556c86221715d"
     },
     {
       "id": "pilot_20261119_v7",
       "family": "pilot",
       "label": "pilot 20261119 v7",
       "bytes": 6877184,
-      "sha256": "764bb80fb4165f0ac324872b0f91b05cce9a6845146b6c23bb5eba2f6be6c414",
       "pages": 1679,
       "tables": [
         "edges",
@@ -4455,14 +4521,15 @@
         "vectors"
       ],
       "nodes": 984,
-      "edges": 1171
+      "edges": 1171,
+      "original_sha256": "764bb80fb4165f0ac324872b0f91b05cce9a6845146b6c23bb5eba2f6be6c414",
+      "sha256": "661e4b08475f424e080c4bc80e3a1816a054d18f3ab157a2991c195669ea1ebd"
     },
     {
       "id": "pilot_20261119_v6",
       "family": "pilot",
       "label": "pilot 20261119 v6",
       "bytes": 6582272,
-      "sha256": "1c26139e46ee01da26a0958af3353eb7bd140067f857d4eac29492917d82f236",
       "pages": 1607,
       "tables": [
         "edges",
@@ -4476,14 +4543,15 @@
         "vectors"
       ],
       "nodes": 866,
-      "edges": 995
+      "edges": 995,
+      "original_sha256": "1c26139e46ee01da26a0958af3353eb7bd140067f857d4eac29492917d82f236",
+      "sha256": "ddf62d56580674bffd8212266c9bf92bc12381ecc3e6ae7236da314398a66f09"
     },
     {
       "id": "pilot_20261119_v5",
       "family": "pilot",
       "label": "pilot 20261119 v5",
       "bytes": 6582272,
-      "sha256": "18cdf0cb0541adca4e1e22eb5966ccf5f7786e5e4855420797821141a1cb9d6f",
       "pages": 1607,
       "tables": [
         "edges",
@@ -4497,14 +4565,15 @@
         "vectors"
       ],
       "nodes": 866,
-      "edges": 995
+      "edges": 995,
+      "original_sha256": "18cdf0cb0541adca4e1e22eb5966ccf5f7786e5e4855420797821141a1cb9d6f",
+      "sha256": "77b517ed98bf0ed569b27e179d682ca76457ea74f251e116a18bf96450adfed5"
     },
     {
       "id": "corpus_completion_20261121_v4",
       "family": "snapshot",
       "label": "corpus completion 20261121 v4",
       "bytes": 93253632,
-      "sha256": "295328b34c68a335abc50d1283ccf2e98fe98536ab8dc9d6c76663625585d290",
       "pages": 22767,
       "tables": [
         "additional_task_events",
@@ -4545,14 +4614,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 44990,
-      "edges": 87597
+      "edges": 87597,
+      "original_sha256": "295328b34c68a335abc50d1283ccf2e98fe98536ab8dc9d6c76663625585d290",
+      "sha256": "39e275faf986601a606b043dd44a982ecb93fee31ad3b4db540a298a821f2468"
     },
     {
       "id": "pilot_20261119_v4",
       "family": "pilot",
       "label": "pilot 20261119 v4",
       "bytes": 6582272,
-      "sha256": "fec04fc7b025ca5143c5f5198af932d6eb77daddd3b5f4be8a41728a269535ad",
       "pages": 1607,
       "tables": [
         "edges",
@@ -4566,14 +4636,15 @@
         "vectors"
       ],
       "nodes": 866,
-      "edges": 995
+      "edges": 995,
+      "original_sha256": "fec04fc7b025ca5143c5f5198af932d6eb77daddd3b5f4be8a41728a269535ad",
+      "sha256": "edf83fb8e971fbfb6a3922038c379ce1955dabaddaa2b66576828726bd6ddbc2"
     },
     {
       "id": "corpus_completion_20261121_v3",
       "family": "snapshot",
       "label": "corpus completion 20261121 v3",
       "bytes": 96600064,
-      "sha256": "8aa911fe56d0e5b211f408b82c9ec5c2ec9ffed71b1478c10c96c3cc8382a5f1",
       "pages": 23584,
       "tables": [
         "additional_task_events",
@@ -4614,14 +4685,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 45519,
-      "edges": 89071
+      "edges": 89071,
+      "original_sha256": "8aa911fe56d0e5b211f408b82c9ec5c2ec9ffed71b1478c10c96c3cc8382a5f1",
+      "sha256": "bf980f4e8ed99ed18ab955438f0d211360092995d0f037566df9685e05524369"
     },
     {
       "id": "pilot_20261119_v3",
       "family": "pilot",
       "label": "pilot 20261119 v3",
       "bytes": 6524928,
-      "sha256": "db9cf6759b98a00de9fa0aab0bd775d530dbb1e62d89857323f24e9fe71b68aa",
       "pages": 1593,
       "tables": [
         "edges",
@@ -4635,14 +4707,15 @@
         "vectors"
       ],
       "nodes": 844,
-      "edges": 964
+      "edges": 964,
+      "original_sha256": "db9cf6759b98a00de9fa0aab0bd775d530dbb1e62d89857323f24e9fe71b68aa",
+      "sha256": "4e8375a26817b117353ea1ddc501c25893dbf10a45faaee37072a737c80d032d"
     },
     {
       "id": "corpus_completion_20261121_v2",
       "family": "snapshot",
       "label": "corpus completion 20261121 v2",
       "bytes": 95571968,
-      "sha256": "ea698ad2fd3625b8a98ffafee2e2dc7d82b8bab3cf48bf489cdf3d0b276da5dd",
       "pages": 23333,
       "tables": [
         "additional_task_events",
@@ -4683,14 +4756,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 45341,
-      "edges": 88588
+      "edges": 88588,
+      "original_sha256": "ea698ad2fd3625b8a98ffafee2e2dc7d82b8bab3cf48bf489cdf3d0b276da5dd",
+      "sha256": "c5bedb2f6945939c0208488e7f1438dbe9f52b255bc112d4a21bfd2f5192ea2f"
     },
     {
       "id": "pilot_20261119_v2",
       "family": "pilot",
       "label": "pilot 20261119 v2",
       "bytes": 6348800,
-      "sha256": "61bd5fa6604d61a177555dff97221dcc7398ffebeb6ff17de6419f404bad78fd",
       "pages": 1550,
       "tables": [
         "edges",
@@ -4704,14 +4778,15 @@
         "vectors"
       ],
       "nodes": 781,
-      "edges": 855
+      "edges": 855,
+      "original_sha256": "61bd5fa6604d61a177555dff97221dcc7398ffebeb6ff17de6419f404bad78fd",
+      "sha256": "4a4b101b35adf04d35009b51235f56b2557750c4397a3779ae50d84b7decb223"
     },
     {
       "id": "corpus_completion_20261121_v1",
       "family": "snapshot",
       "label": "corpus completion 20261121 v1",
       "bytes": 94478336,
-      "sha256": "b850632e8c4c370b1a6603a3f615ae8e6f15e3dd825432871e8597d30f24fd4b",
       "pages": 23066,
       "tables": [
         "additional_task_events",
@@ -4752,14 +4827,15 @@
         "west_bibliographic_lineages"
       ],
       "nodes": 45170,
-      "edges": 88091
+      "edges": 88091,
+      "original_sha256": "b850632e8c4c370b1a6603a3f615ae8e6f15e3dd825432871e8597d30f24fd4b",
+      "sha256": "6a126efe533032f768cad64f83afd42a9187e2dec01e3da748e39f43c525b45f"
     },
     {
       "id": "editorial-evidence-network",
       "family": "layer",
       "label": "Editorial evidence graph",
       "bytes": 1138688,
-      "sha256": "7274ccc980e28d900f588a798f8d3ca3c152a15073ab1e0d08fbb194efe4099a",
       "pages": 278,
       "tables": [
         "claim_original_routes",
@@ -4767,9 +4843,22 @@
         "nodes"
       ],
       "nodes": 1223,
-      "edges": 1434
+      "edges": 1434,
+      "original_sha256": "7274ccc980e28d900f588a798f8d3ca3c152a15073ab1e0d08fbb194efe4099a",
+      "sha256": "75867d2eca40f5368f4191b088f973d92b1054d077bc4531735b9b7f78014992"
     }
   ],
-  "frame_count": 29525,
-  "restorable_bytes": 215519416320
+  "frame_count": 29530,
+  "restorable_bytes": 215519416320,
+  "redaction": {
+    "database_frames_changed": 19610,
+    "evidence_objects_changed": 2889,
+    "references_masked": {
+      "document filename": 11271895,
+      "local document locator": 52955
+    },
+    "changed_pages_reviewed": 519537,
+    "pages_constrained_to_records": 155,
+    "unique_index_pages_rebuilt": 1137
+  }
 }

@@ -11,7 +11,7 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data"
 FORMAT = "1.0"
-TAG = "v0.3.0"
+TAG = "v0.3.1"
 ID = re.compile(r"^[a-z][a-z0-9_-]*:[a-zA-Z0-9_.-]+$")
 NODE_TYPES = {"atlas", "release", "case", "claim", "decision", "evidence", "source", "dataset"}
 RELATIONS = {
@@ -32,7 +32,7 @@ RELATIONS = {
     "documented_by": ("decision", "evidence", "provenance"),
 }
 SOURCE_FILES = set("""
-    .github/workflows/validate.yml .gitignore README.md CONTRIBUTING.md CITATION.cff DATA_LICENSE.md
+    .github/workflows/validate.yml .gitignore .zenodo.json README.md CONTRIBUTING.md CITATION.cff DATA_LICENSE.md
     DESCRIPTION.md RELEASE_NOTES.md
     THIRD_PARTY_NOTICES.md CHANGELOG.md atlas.py templates/index.html
     docs/.nojekyll docs/assets/atlas.css docs/assets/atlas.js docs/methods.md docs/data-dictionary.md docs/full-graph.md
@@ -153,12 +153,13 @@ def validate_graph(atlas):
     verification = read_json("history-verification.json")
     replays = index(verification.get("restored_and_queried", []), "historical restore receipt")
     require(verification.get("status") == "passed" and verification.get("manifest_sha256") == file_sha(DATA / "history.json")
-            and verification.get("restored_and_queried_count") == verification.get("original_checksum_matches") == len(snapshots)
+            and verification.get("restored_and_queried_count") == verification.get("public_snapshot_checksum_matches") == len(snapshots)
             and verification.get("restored_database_bytes") == history["restorable_bytes"]
             and replays.keys() == snapshots.keys(), "Historical restore coverage differs from the uploaded manifest")
     for key, row in replays.items():
         snapshot = snapshots[key]
-        require(row["sha256"] == row["restored_file_sha256"] == row["original_sha256"] == snapshot["sha256"]
+        require(row["sha256"] == row["restored_file_sha256"] == snapshot["sha256"]
+                and row["original_sha256"] == snapshot["original_sha256"]
                 and row["query_status"] == "passed"
                 and all(row[field] == snapshot[field] for field in ("bytes", "nodes", "edges")),
                 f"Historical restore receipt differs for {key}")

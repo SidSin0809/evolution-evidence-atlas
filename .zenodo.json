@@ -1,0 +1,12 @@
+{
+  "title": "Evolution Evidence Atlas",
+  "description": "A versioned knowledge graph for evolution and development with typed evidence relationships, source locators, a browser explorer, and reproducible verification tools.",
+  "creators": [
+    {
+      "name": "Singh, Siddharth"
+    }
+  ],
+  "upload_type": "software",
+  "license": "mit",
+  "keywords": ["evolution", "development", "knowledge graph", "scientific evidence", "SQLite"]
+}

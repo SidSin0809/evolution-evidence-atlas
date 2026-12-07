@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3.1
+
+Added redacted distribution copies of all 78 SQLite snapshots, updated verification, and added software and data licenses.
+
 ## v0.3.0
 
 Added downloadable, byte-exact historical SQLite snapshots, their registered evidence payloads, a shared page store, and commands to verify, restore, and query each snapshot.

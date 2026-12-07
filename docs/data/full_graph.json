@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "tag": "v0.3.0",
+  "tag": "v0.3.1",
   "checkpoint": "corpus_completion_20261128_v67",
   "checkpoint_sha256": "593b5e6e71c55683602cc0bd739abd269fac8d48c52a75b9be5dbe598c7c204b",
   "counts": {

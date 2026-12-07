@@ -1,7 +1,10 @@
 cff-version: "1.2.0"
-message: "Cite the atlas version and the original sources for individual claims."
+message: "Please cite Siddharth Singh and the version of the Evolution Evidence Atlas you used."
 title: "Evolution Evidence Atlas"
-type: dataset
-version: "0.3.0"
+type: software
+version: "0.3.1"
+repository-code: "https://github.com/SidSin0809/evolution-evidence-atlas"
+license: MIT
 authors:
-  - name: "Evolution Evidence Atlas contributors"
+  - family-names: Singh
+    given-names: Siddharth

@@ -1,6 +1,6 @@
 # Full graph downloads
 
-The v0.3.0 release includes the current v67 graph, structured links and evidence, and the provenance graph. The [historical archive](history.md) contains complete original SQLite snapshots and separately registered evidence files.
+The v0.3.1 release includes the current v67 graph, structured links and evidence, and the provenance graph. The [historical archive](history.md) contains 78 SQLite distribution snapshots and their evidence registers.
 
 | Release asset | Content |
 | --- | --- |
@@ -8,7 +8,7 @@ The v0.3.0 release includes the current v67 graph, structured links and evidence
 | **atlas-full-evidence.zip** | One SQLite database with evidence references, continuation links, assertion routes, reading and review registers, public citation pointers, and the version-and-artifact graph. |
 | **atlas-full-manifest.json** | Byte sizes, SHA-256 checksums for each ZIP and its database, table row counts, and the upstream checkpoint ID. |
 
-Download the three files from the v0.3.0 release into the same folder. From the repository root, run the following with Python 3.11 or later.
+Download the three files from the v0.3.1 release into the same folder. From the repository root, run the following with Python 3.11 or later.
 
     python full_graph.py verify downloads
     python full_graph.py unpack downloads graph
@@ -30,6 +30,6 @@ Use the ID returned by lookup in place of NODE_ID. The trace shows incoming and 
 - Join continuation_links.link_id to nodes.id and its source and target source IDs to sources.id. Baseline evidence links additionally connect explicit edges and evidence nodes.
 - Join node_witnesses.node_id to nodes.id for available coordinates, opaque artifact IDs and public citation URLs. Join atlas_release_edges endpoints to atlas_release_nodes.id. Use atlas_release_nodes.release_id with the browser release catalog where that ID is present.
 
-Public IDs derive from the original stable keys. Numeric node and edge numbers are snapshot-local join keys. The evidence export retains one row for each referenced ledger record. It carries typed relations, available structured coordinates, counts, statuses and bibliographic identifiers. The local research atlas carries the underlying passages, media, paths and detailed notes. A graph edge records its stated relation and scope. Documentary, historical, scientific and comparison relations have distinct meanings.
+Public IDs derive from stable keys. Numeric node and edge numbers are snapshot-local join keys. The evidence export retains one row for each referenced ledger record and includes typed relations, structured coordinates, counts, statuses, and bibliographic identifiers. Read each edge according to its relation type and recorded scope.
 
 See the [data dictionary](data-dictionary.md) and the [asset manifest](data/full_graph.json).

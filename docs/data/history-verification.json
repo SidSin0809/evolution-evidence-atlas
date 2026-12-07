@@ -1,887 +1,1331 @@
 {
-  "assets_verified": 7,
-  "snapshot_maps_verified": 78,
-  "archive_bytes": 6199337769,
   "status": "passed",
-  "manifest_sha256": "abff2f99e714af3a913b12f8de51d3a96dd8897dbc62b358745409673de5dd7e",
+  "checksum_scope": "redacted distribution copies",
+  "verification_method": "SHA-256 over reconstructed SQLite byte streams and SQLite queries through a read-only archive filesystem.",
+  "manifest_sha256": "b0e096ad4f2f6a8299467d09255ec625e72814451109ff029477780f307380a7",
   "snapshot_families": {
     "corpus": 62,
     "pilot": 9,
     "snapshot": 6,
     "layer": 1
   },
-  "source_archive_digest_matches": 62,
-  "original_checksum_matches": 78,
-  "original_checksum_sources": {
-    "original release manifest": 62,
-    "original SQLite file": 16
-  },
   "restored_and_queried_count": 78,
+  "public_snapshot_checksum_matches": 78,
+  "original_archival_checksum_matches": 78,
   "restored_database_bytes": 215519416320,
-  "registered_evidence_payloads": 382,
   "evidence_paths_verified": 6096,
   "unique_evidence_objects_verified": 5783,
-  "snapshot_nodes_with_version_multiplicity": 19414462,
-  "snapshot_edges_with_version_multiplicity": 184044380,
   "restored_and_queried": [
     {
       "id": "corpus_completion_20261128_v67",
       "bytes": 6281400320,
-      "sha256": "7da01cc7e705b5b350e260474c43c13a45302f054732ebf45a0f5cac53d2ae30",
-      "original_sha256": "7da01cc7e705b5b350e260474c43c13a45302f054732ebf45a0f5cac53d2ae30",
-      "original_checksum_basis": "original release manifest",
       "nodes": 473790,
       "edges": 4987249,
-      "restored_file_sha256": "7da01cc7e705b5b350e260474c43c13a45302f054732ebf45a0f5cac53d2ae30",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "7da01cc7e705b5b350e260474c43c13a45302f054732ebf45a0f5cac53d2ae30",
+      "sha256": "ad9f7d79f31b1989f4f8a94524745f221ad439864446a0cd2a81233268266330",
+      "restored_file_sha256": "ad9f7d79f31b1989f4f8a94524745f221ad439864446a0cd2a81233268266330",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261128_v66",
       "bytes": 6219874304,
-      "sha256": "6a6bf3557c370765fcbb96852b88d7772ec0004d7e3b450df86398905c0b85b9",
-      "current_case_join": "evidence:cropley-pedigree",
-      "original_sha256": "6a6bf3557c370765fcbb96852b88d7772ec0004d7e3b450df86398905c0b85b9",
-      "original_checksum_basis": "original release manifest",
       "nodes": 472568,
       "edges": 4955914,
-      "restored_file_sha256": "6a6bf3557c370765fcbb96852b88d7772ec0004d7e3b450df86398905c0b85b9",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "6a6bf3557c370765fcbb96852b88d7772ec0004d7e3b450df86398905c0b85b9",
+      "sha256": "2b4abf0ac3e1a06c7976358cd3ffddf4c908bfb9f2b499ba6c3ffd82384c0334",
+      "restored_file_sha256": "2b4abf0ac3e1a06c7976358cd3ffddf4c908bfb9f2b499ba6c3ffd82384c0334",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261128_v65",
       "bytes": 6157926400,
-      "sha256": "730741060d1aa58e339e7b4a63b403176f641c9086bba4de09945e66c5b70074",
-      "original_sha256": "730741060d1aa58e339e7b4a63b403176f641c9086bba4de09945e66c5b70074",
-      "original_checksum_basis": "original release manifest",
       "nodes": 471265,
       "edges": 4924494,
-      "restored_file_sha256": "730741060d1aa58e339e7b4a63b403176f641c9086bba4de09945e66c5b70074",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "730741060d1aa58e339e7b4a63b403176f641c9086bba4de09945e66c5b70074",
+      "sha256": "fcbee28ed08eec9b476d3cefe766279ef80b48e313c40e7a1fc30bade4768572",
+      "restored_file_sha256": "fcbee28ed08eec9b476d3cefe766279ef80b48e313c40e7a1fc30bade4768572",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261128_v64",
       "bytes": 6097129472,
-      "sha256": "cbdf93f4e4b20aa79f6d5110ed0b6c85269f6814fea9d3c2970e662c5d47c19a",
-      "original_sha256": "cbdf93f4e4b20aa79f6d5110ed0b6c85269f6814fea9d3c2970e662c5d47c19a",
-      "original_checksum_basis": "original release manifest",
       "nodes": 470047,
       "edges": 4893486,
-      "restored_file_sha256": "cbdf93f4e4b20aa79f6d5110ed0b6c85269f6814fea9d3c2970e662c5d47c19a",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "cbdf93f4e4b20aa79f6d5110ed0b6c85269f6814fea9d3c2970e662c5d47c19a",
+      "sha256": "2f136d75f1f70fe97077b38a917abb031648f8c44bfd3f2b28c2920805c49036",
+      "restored_file_sha256": "2f136d75f1f70fe97077b38a917abb031648f8c44bfd3f2b28c2920805c49036",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261123_v63",
       "bytes": 6034325504,
-      "sha256": "9062b1a7994447e0d62e084ef541dbc32f06f6af3cafe6e8a16cbd4dfc530b8e",
-      "original_sha256": "9062b1a7994447e0d62e084ef541dbc32f06f6af3cafe6e8a16cbd4dfc530b8e",
-      "original_checksum_basis": "original release manifest",
       "nodes": 468529,
       "edges": 4861212,
-      "restored_file_sha256": "9062b1a7994447e0d62e084ef541dbc32f06f6af3cafe6e8a16cbd4dfc530b8e",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "9062b1a7994447e0d62e084ef541dbc32f06f6af3cafe6e8a16cbd4dfc530b8e",
+      "sha256": "bd17b83a3c0ea9963fc0fd7cd806a77ea4e737cb5f9ae0a2fc34a583f2b0988b",
+      "restored_file_sha256": "bd17b83a3c0ea9963fc0fd7cd806a77ea4e737cb5f9ae0a2fc34a583f2b0988b",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261123_v62",
       "bytes": 5926993920,
-      "sha256": "617e387d9b4bb91be70280d7d7c4218ab60f7bd525157698342dffbd8b6cfa9a",
-      "original_sha256": "617e387d9b4bb91be70280d7d7c4218ab60f7bd525157698342dffbd8b6cfa9a",
-      "original_checksum_basis": "original release manifest",
       "nodes": 461768,
       "edges": 4787707,
-      "restored_file_sha256": "617e387d9b4bb91be70280d7d7c4218ab60f7bd525157698342dffbd8b6cfa9a",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "617e387d9b4bb91be70280d7d7c4218ab60f7bd525157698342dffbd8b6cfa9a",
+      "sha256": "bd2b961849e63b882a37fd60e034ec90a3445cbbbefda9426694da8c4e266dab",
+      "restored_file_sha256": "bd2b961849e63b882a37fd60e034ec90a3445cbbbefda9426694da8c4e266dab",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v61",
       "bytes": 5849325568,
-      "sha256": "1264cc10a0b8c1d353d091845cb742096b04e351d70eb43883b35afa4fe0e1b9",
-      "original_sha256": "1264cc10a0b8c1d353d091845cb742096b04e351d70eb43883b35afa4fe0e1b9",
-      "original_checksum_basis": "original release manifest",
       "nodes": 460707,
       "edges": 4731068,
-      "restored_file_sha256": "1264cc10a0b8c1d353d091845cb742096b04e351d70eb43883b35afa4fe0e1b9",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "1264cc10a0b8c1d353d091845cb742096b04e351d70eb43883b35afa4fe0e1b9",
+      "sha256": "1c2b397cd25b0abcf70e64ad92935e60eae0c1483ee7065d297c2c1107598e93",
+      "restored_file_sha256": "1c2b397cd25b0abcf70e64ad92935e60eae0c1483ee7065d297c2c1107598e93",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v60",
       "bytes": 5786365952,
-      "sha256": "c9c2610398691473055d0aa5053990aa66f6dac157e59490815fb798fc924285",
-      "original_sha256": "c9c2610398691473055d0aa5053990aa66f6dac157e59490815fb798fc924285",
-      "original_checksum_basis": "original release manifest",
       "nodes": 460165,
       "edges": 4691792,
-      "restored_file_sha256": "c9c2610398691473055d0aa5053990aa66f6dac157e59490815fb798fc924285",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "c9c2610398691473055d0aa5053990aa66f6dac157e59490815fb798fc924285",
+      "sha256": "a391277b42e8650492a4a395cd41d140f58042efaf8025b40ffc63189940a976",
+      "restored_file_sha256": "a391277b42e8650492a4a395cd41d140f58042efaf8025b40ffc63189940a976",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v59",
       "bytes": 5723856896,
-      "sha256": "8f8c49b072ea24e3e613896dc3c1e707e48f88852c83e453479cab9f70443b0f",
-      "original_sha256": "8f8c49b072ea24e3e613896dc3c1e707e48f88852c83e453479cab9f70443b0f",
-      "original_checksum_basis": "original release manifest",
       "nodes": 459593,
       "edges": 4652504,
-      "restored_file_sha256": "8f8c49b072ea24e3e613896dc3c1e707e48f88852c83e453479cab9f70443b0f",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "8f8c49b072ea24e3e613896dc3c1e707e48f88852c83e453479cab9f70443b0f",
+      "sha256": "f793fc3b0064ae33ab9c0e3c9866795b2c77b57e04bc45f7245bd7d950b95592",
+      "restored_file_sha256": "f793fc3b0064ae33ab9c0e3c9866795b2c77b57e04bc45f7245bd7d950b95592",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v58",
       "bytes": 5678837760,
-      "sha256": "f3b0f6cd669bf2a6bde03057da54ac4ab6d7aef5398bb30281d9e68d33fc0f0e",
-      "original_sha256": "f3b0f6cd669bf2a6bde03057da54ac4ab6d7aef5398bb30281d9e68d33fc0f0e",
-      "original_checksum_basis": "original release manifest",
       "nodes": 459051,
       "edges": 4634237,
-      "restored_file_sha256": "f3b0f6cd669bf2a6bde03057da54ac4ab6d7aef5398bb30281d9e68d33fc0f0e",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "f3b0f6cd669bf2a6bde03057da54ac4ab6d7aef5398bb30281d9e68d33fc0f0e",
+      "sha256": "60d5905b035f41a0a7fad615d52ddd931425d892de5eb68f84564391cfbff648",
+      "restored_file_sha256": "60d5905b035f41a0a7fad615d52ddd931425d892de5eb68f84564391cfbff648",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v57",
       "bytes": 5515960320,
-      "sha256": "90f8d5112712e79b7330c262bf6a2f5ff913556b6bf367e771f67e71d57c782a",
-      "original_sha256": "90f8d5112712e79b7330c262bf6a2f5ff913556b6bf367e771f67e71d57c782a",
-      "original_checksum_basis": "original release manifest",
       "nodes": 458399,
       "edges": 4506208,
-      "restored_file_sha256": "90f8d5112712e79b7330c262bf6a2f5ff913556b6bf367e771f67e71d57c782a",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "90f8d5112712e79b7330c262bf6a2f5ff913556b6bf367e771f67e71d57c782a",
+      "sha256": "dddeea6842feac6bcc9de0d3df1b6a00bea0daa92e417473a204473a81819e1f",
+      "restored_file_sha256": "dddeea6842feac6bcc9de0d3df1b6a00bea0daa92e417473a204473a81819e1f",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v56",
       "bytes": 5471096832,
-      "sha256": "a64c819fac71a5f3bbb8fd649500bed2be11f68714ad522d7f0cb14e3b62bb5f",
-      "original_sha256": "a64c819fac71a5f3bbb8fd649500bed2be11f68714ad522d7f0cb14e3b62bb5f",
-      "original_checksum_basis": "original release manifest",
       "nodes": 457869,
       "edges": 4488482,
-      "restored_file_sha256": "a64c819fac71a5f3bbb8fd649500bed2be11f68714ad522d7f0cb14e3b62bb5f",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "a64c819fac71a5f3bbb8fd649500bed2be11f68714ad522d7f0cb14e3b62bb5f",
+      "sha256": "bc331fc5742bfeb5cb6fc25eb14f9878925da32a24e16a672a2d380619df2bb5",
+      "restored_file_sha256": "bc331fc5742bfeb5cb6fc25eb14f9878925da32a24e16a672a2d380619df2bb5",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v55",
       "bytes": 5426089984,
-      "sha256": "d17e01da78818fe5e8ebdef573b73e2e3d2349057882d805a2c19b08007bc7fa",
-      "original_sha256": "d17e01da78818fe5e8ebdef573b73e2e3d2349057882d805a2c19b08007bc7fa",
-      "original_checksum_basis": "original release manifest",
       "nodes": 457387,
       "edges": 4470397,
-      "restored_file_sha256": "d17e01da78818fe5e8ebdef573b73e2e3d2349057882d805a2c19b08007bc7fa",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "d17e01da78818fe5e8ebdef573b73e2e3d2349057882d805a2c19b08007bc7fa",
+      "sha256": "307fe9da4705a3514b53edb297a726ff2e0e61f11fb215b8cad5ef41e23b3c80",
+      "restored_file_sha256": "307fe9da4705a3514b53edb297a726ff2e0e61f11fb215b8cad5ef41e23b3c80",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v54",
       "bytes": 5381545984,
-      "sha256": "225acfb15b3daf9fe4c11574221b3d584552b8fa7d12b0d738c339097f4c219f",
-      "original_sha256": "225acfb15b3daf9fe4c11574221b3d584552b8fa7d12b0d738c339097f4c219f",
-      "original_checksum_basis": "original release manifest",
       "nodes": 456822,
       "edges": 4452720,
-      "restored_file_sha256": "225acfb15b3daf9fe4c11574221b3d584552b8fa7d12b0d738c339097f4c219f",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "225acfb15b3daf9fe4c11574221b3d584552b8fa7d12b0d738c339097f4c219f",
+      "sha256": "3326fc42c7d7312deeb5afba96e06f2a9859c86c2d4f1b9f6ac0e4bab6ed4c62",
+      "restored_file_sha256": "3326fc42c7d7312deeb5afba96e06f2a9859c86c2d4f1b9f6ac0e4bab6ed4c62",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v53",
       "bytes": 5336637440,
-      "sha256": "f4613ab59a0478dbc1b6beda24042ccaf2be0d03a39808a0598648f6d9f9b943",
-      "original_sha256": "f4613ab59a0478dbc1b6beda24042ccaf2be0d03a39808a0598648f6d9f9b943",
-      "original_checksum_basis": "original release manifest",
       "nodes": 456202,
       "edges": 4434979,
-      "restored_file_sha256": "f4613ab59a0478dbc1b6beda24042ccaf2be0d03a39808a0598648f6d9f9b943",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "f4613ab59a0478dbc1b6beda24042ccaf2be0d03a39808a0598648f6d9f9b943",
+      "sha256": "3169fc4c6d0a96ca9e736299cf608e9f5b6ecc9a5d6dc94b22138bee86386146",
+      "restored_file_sha256": "3169fc4c6d0a96ca9e736299cf608e9f5b6ecc9a5d6dc94b22138bee86386146",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v52",
       "bytes": 5291544576,
-      "sha256": "6fcb869c7892968156f9b8327f2fdba27c740792b4071391c3333a531e8bf702",
-      "original_sha256": "6fcb869c7892968156f9b8327f2fdba27c740792b4071391c3333a531e8bf702",
-      "original_checksum_basis": "original release manifest",
       "nodes": 455549,
       "edges": 4417235,
-      "restored_file_sha256": "6fcb869c7892968156f9b8327f2fdba27c740792b4071391c3333a531e8bf702",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "6fcb869c7892968156f9b8327f2fdba27c740792b4071391c3333a531e8bf702",
+      "sha256": "0866a726cf2ee49af03cddbc26494d0fe81f16f971bfd199522e3e74efddcfc1",
+      "restored_file_sha256": "0866a726cf2ee49af03cddbc26494d0fe81f16f971bfd199522e3e74efddcfc1",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v51",
       "bytes": 5245538304,
-      "sha256": "2cd65591478a0cbd5d2e91894da4f76e5a14768d0418d435fd38db9bb324ecbf",
-      "original_sha256": "2cd65591478a0cbd5d2e91894da4f76e5a14768d0418d435fd38db9bb324ecbf",
-      "original_checksum_basis": "original release manifest",
       "nodes": 454407,
       "edges": 4398458,
-      "restored_file_sha256": "2cd65591478a0cbd5d2e91894da4f76e5a14768d0418d435fd38db9bb324ecbf",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "2cd65591478a0cbd5d2e91894da4f76e5a14768d0418d435fd38db9bb324ecbf",
+      "sha256": "7519d112eb4fd168fdab52274f4b4aaa267e8694de05964272145eadb42a2900",
+      "restored_file_sha256": "7519d112eb4fd168fdab52274f4b4aaa267e8694de05964272145eadb42a2900",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v50",
       "bytes": 5197828096,
-      "sha256": "512cf5e83b4050da4c5c61f18be9285ba6147b67115e5c821aecbcf6a93eae61",
-      "original_sha256": "512cf5e83b4050da4c5c61f18be9285ba6147b67115e5c821aecbcf6a93eae61",
-      "original_checksum_basis": "original release manifest",
       "nodes": 452863,
       "edges": 4378919,
-      "restored_file_sha256": "512cf5e83b4050da4c5c61f18be9285ba6147b67115e5c821aecbcf6a93eae61",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "512cf5e83b4050da4c5c61f18be9285ba6147b67115e5c821aecbcf6a93eae61",
+      "sha256": "0a915d185e63cf2d8501a604b0616d9dd27c6a4dfbb57d0734cdb3e3cd839eac",
+      "restored_file_sha256": "0a915d185e63cf2d8501a604b0616d9dd27c6a4dfbb57d0734cdb3e3cd839eac",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v49",
       "bytes": 5152301056,
-      "sha256": "366c7ad2477d2f80eaced9a2fdbc7f58451affc6f78bdef4add5c6fe89698b47",
-      "original_sha256": "366c7ad2477d2f80eaced9a2fdbc7f58451affc6f78bdef4add5c6fe89698b47",
-      "original_checksum_basis": "original release manifest",
       "nodes": 451838,
       "edges": 4360521,
-      "restored_file_sha256": "366c7ad2477d2f80eaced9a2fdbc7f58451affc6f78bdef4add5c6fe89698b47",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "366c7ad2477d2f80eaced9a2fdbc7f58451affc6f78bdef4add5c6fe89698b47",
+      "sha256": "699d21509bc7aea4c33f7fbe23649454d1c5fce86bd7966581e30ec5329fbd34",
+      "restored_file_sha256": "699d21509bc7aea4c33f7fbe23649454d1c5fce86bd7966581e30ec5329fbd34",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v48",
       "bytes": 5107232768,
-      "sha256": "8de6d89502af56e24a7c94e193c0b7508091bd68dd6647f6bbc1b56a6cfb6f64",
-      "original_sha256": "8de6d89502af56e24a7c94e193c0b7508091bd68dd6647f6bbc1b56a6cfb6f64",
-      "original_checksum_basis": "original release manifest",
       "nodes": 450865,
       "edges": 4342264,
-      "restored_file_sha256": "8de6d89502af56e24a7c94e193c0b7508091bd68dd6647f6bbc1b56a6cfb6f64",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "8de6d89502af56e24a7c94e193c0b7508091bd68dd6647f6bbc1b56a6cfb6f64",
+      "sha256": "ce40111ff535af57324d6f4e2e9a8e2773ff67473cc03124221e386af0806b8f",
+      "restored_file_sha256": "ce40111ff535af57324d6f4e2e9a8e2773ff67473cc03124221e386af0806b8f",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v47",
       "bytes": 5062242304,
-      "sha256": "a0e212cff227af7b614a083162c3dda0ce2d1699f9cc34cc86cd831aa4d783b6",
-      "original_sha256": "a0e212cff227af7b614a083162c3dda0ce2d1699f9cc34cc86cd831aa4d783b6",
-      "original_checksum_basis": "original release manifest",
       "nodes": 449981,
       "edges": 4324220,
-      "restored_file_sha256": "a0e212cff227af7b614a083162c3dda0ce2d1699f9cc34cc86cd831aa4d783b6",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "a0e212cff227af7b614a083162c3dda0ce2d1699f9cc34cc86cd831aa4d783b6",
+      "sha256": "5090889ba6cb241425b5642f6b09ba828a1dab4ae92addfb17e852e4986629ad",
+      "restored_file_sha256": "5090889ba6cb241425b5642f6b09ba828a1dab4ae92addfb17e852e4986629ad",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v46",
       "bytes": 5012156416,
-      "sha256": "91eb4e437a9c759050942e46ac1a4531f7d1321bf39e0d514f96a7c8cafe071c",
-      "original_sha256": "91eb4e437a9c759050942e46ac1a4531f7d1321bf39e0d514f96a7c8cafe071c",
-      "original_checksum_basis": "original release manifest",
       "nodes": 448388,
       "edges": 4302329,
-      "restored_file_sha256": "91eb4e437a9c759050942e46ac1a4531f7d1321bf39e0d514f96a7c8cafe071c",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "91eb4e437a9c759050942e46ac1a4531f7d1321bf39e0d514f96a7c8cafe071c",
+      "sha256": "9f27bbacb42a748b9832b6eed8e7d7f1c09f850c4d196f473fc5013c93f4b25b",
+      "restored_file_sha256": "9f27bbacb42a748b9832b6eed8e7d7f1c09f850c4d196f473fc5013c93f4b25b",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v45",
       "bytes": 4962717696,
-      "sha256": "db607b7e52601e738c5aed7abe236b1d057832d64d45524500b9e9030e161861",
-      "original_sha256": "db607b7e52601e738c5aed7abe236b1d057832d64d45524500b9e9030e161861",
-      "original_checksum_basis": "original release manifest",
       "nodes": 446794,
       "edges": 4280641,
-      "restored_file_sha256": "db607b7e52601e738c5aed7abe236b1d057832d64d45524500b9e9030e161861",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "db607b7e52601e738c5aed7abe236b1d057832d64d45524500b9e9030e161861",
+      "sha256": "901f318f5a87e1ce8515234ec988c1286efbb179ff8f4a72abfea5412980c4d6",
+      "restored_file_sha256": "901f318f5a87e1ce8515234ec988c1286efbb179ff8f4a72abfea5412980c4d6",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v44",
       "bytes": 4924649472,
-      "sha256": "ac4c321d66dbcbf0c5e271077a857126891e68f8e288d3210e7691ff8af07c63",
-      "original_sha256": "ac4c321d66dbcbf0c5e271077a857126891e68f8e288d3210e7691ff8af07c63",
-      "original_checksum_basis": "original release manifest",
       "nodes": 445892,
       "edges": 4273596,
-      "restored_file_sha256": "ac4c321d66dbcbf0c5e271077a857126891e68f8e288d3210e7691ff8af07c63",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "ac4c321d66dbcbf0c5e271077a857126891e68f8e288d3210e7691ff8af07c63",
+      "sha256": "3390903779bdd447f76f5a1344ea83958d6dc1ab709618721fc4890b66ba15f1",
+      "restored_file_sha256": "3390903779bdd447f76f5a1344ea83958d6dc1ab709618721fc4890b66ba15f1",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261122_v43",
       "bytes": 4881629184,
-      "sha256": "f0dfc30496388a026e2065116933c66c2f822b10eb56888ef2b6d5814327cacb",
-      "original_sha256": "f0dfc30496388a026e2065116933c66c2f822b10eb56888ef2b6d5814327cacb",
-      "original_checksum_basis": "original release manifest",
       "nodes": 444201,
       "edges": 4264094,
-      "restored_file_sha256": "f0dfc30496388a026e2065116933c66c2f822b10eb56888ef2b6d5814327cacb",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "f0dfc30496388a026e2065116933c66c2f822b10eb56888ef2b6d5814327cacb",
+      "sha256": "144179fde4456c83c3ff450b26d543202eee67c58eb574c90ee5cfca8e2fd37e",
+      "restored_file_sha256": "144179fde4456c83c3ff450b26d543202eee67c58eb574c90ee5cfca8e2fd37e",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v42",
       "bytes": 4842278912,
-      "sha256": "efc1d03d80f47aef0c77b0b78e68c76a4e82d77175802c5883f4e47ef7c7ace3",
-      "original_sha256": "efc1d03d80f47aef0c77b0b78e68c76a4e82d77175802c5883f4e47ef7c7ace3",
-      "original_checksum_basis": "original release manifest",
       "nodes": 443246,
       "edges": 4256687,
-      "restored_file_sha256": "efc1d03d80f47aef0c77b0b78e68c76a4e82d77175802c5883f4e47ef7c7ace3",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "efc1d03d80f47aef0c77b0b78e68c76a4e82d77175802c5883f4e47ef7c7ace3",
+      "sha256": "e480dd91a4e0534957dfa0587851b8257d831ddfbdbfe84c7865eaa3db4674dc",
+      "restored_file_sha256": "e480dd91a4e0534957dfa0587851b8257d831ddfbdbfe84c7865eaa3db4674dc",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v41",
       "bytes": 4794572800,
-      "sha256": "a3b9baba5314b3e18268da522c1a4da449915c7d1359772aa71f9b78f89d39dc",
-      "original_sha256": "a3b9baba5314b3e18268da522c1a4da449915c7d1359772aa71f9b78f89d39dc",
-      "original_checksum_basis": "original release manifest",
       "nodes": 440463,
       "edges": 4244817,
-      "restored_file_sha256": "a3b9baba5314b3e18268da522c1a4da449915c7d1359772aa71f9b78f89d39dc",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "a3b9baba5314b3e18268da522c1a4da449915c7d1359772aa71f9b78f89d39dc",
+      "sha256": "25dff4148b58c3022eb28327376b84872cdb9e6533533fe77e73036efda7fb58",
+      "restored_file_sha256": "25dff4148b58c3022eb28327376b84872cdb9e6533533fe77e73036efda7fb58",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v40",
       "bytes": 4747165696,
-      "sha256": "c26198535d73ea6d7c5543a408c1252cc985cb14d7fef694012cfa7c39a84e8c",
-      "original_sha256": "c26198535d73ea6d7c5543a408c1252cc985cb14d7fef694012cfa7c39a84e8c",
-      "original_checksum_basis": "original release manifest",
       "nodes": 437782,
       "edges": 4232203,
-      "restored_file_sha256": "c26198535d73ea6d7c5543a408c1252cc985cb14d7fef694012cfa7c39a84e8c",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "c26198535d73ea6d7c5543a408c1252cc985cb14d7fef694012cfa7c39a84e8c",
+      "sha256": "e3eddd8869373253071c3808fdee771f183eed2bea618123c7f2990fb6e01355",
+      "restored_file_sha256": "e3eddd8869373253071c3808fdee771f183eed2bea618123c7f2990fb6e01355",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v39",
       "bytes": 4700483584,
-      "sha256": "64bd651dde2916b75d1b3b3b6dc69810663c8afe38aafd8e134913de985bc53a",
-      "original_sha256": "64bd651dde2916b75d1b3b3b6dc69810663c8afe38aafd8e134913de985bc53a",
-      "original_checksum_basis": "original release manifest",
       "nodes": 435011,
       "edges": 4219815,
-      "restored_file_sha256": "64bd651dde2916b75d1b3b3b6dc69810663c8afe38aafd8e134913de985bc53a",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "64bd651dde2916b75d1b3b3b6dc69810663c8afe38aafd8e134913de985bc53a",
+      "sha256": "4fe5a4f95d994d92cada681267b1035964d8ae058fa73c9687025783039c3d40",
+      "restored_file_sha256": "4fe5a4f95d994d92cada681267b1035964d8ae058fa73c9687025783039c3d40",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v38",
       "bytes": 4655235072,
-      "sha256": "a84cd421c940b9b26fb0183437443d159e4d6fbaea247c026735d7b1eccdc412",
-      "original_sha256": "a84cd421c940b9b26fb0183437443d159e4d6fbaea247c026735d7b1eccdc412",
-      "original_checksum_basis": "original release manifest",
       "nodes": 432797,
       "edges": 4208405,
-      "restored_file_sha256": "a84cd421c940b9b26fb0183437443d159e4d6fbaea247c026735d7b1eccdc412",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "a84cd421c940b9b26fb0183437443d159e4d6fbaea247c026735d7b1eccdc412",
+      "sha256": "e4d835b76cb1cf51cb124cce2c1207248baab300e41895dada39d47234de80b9",
+      "restored_file_sha256": "e4d835b76cb1cf51cb124cce2c1207248baab300e41895dada39d47234de80b9",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v37",
       "bytes": 4610936832,
-      "sha256": "928aa643c873d8a7229345600bcb114ed43bdf351ed4f9f2826a3e9dc152a486",
-      "original_sha256": "928aa643c873d8a7229345600bcb114ed43bdf351ed4f9f2826a3e9dc152a486",
-      "original_checksum_basis": "original release manifest",
       "nodes": 430747,
       "edges": 4198056,
-      "restored_file_sha256": "928aa643c873d8a7229345600bcb114ed43bdf351ed4f9f2826a3e9dc152a486",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "928aa643c873d8a7229345600bcb114ed43bdf351ed4f9f2826a3e9dc152a486",
+      "sha256": "df7afb9dec754643a3684f032a1709169b810aa62af57fcdba8edc716b031227",
+      "restored_file_sha256": "df7afb9dec754643a3684f032a1709169b810aa62af57fcdba8edc716b031227",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v36",
       "bytes": 4566482944,
-      "sha256": "fbcc4d58ab1461bd9a1dc0d7e15f07c2045cc82e6cb7cf45f9f5a9ade1f6a8ae",
-      "original_sha256": "fbcc4d58ab1461bd9a1dc0d7e15f07c2045cc82e6cb7cf45f9f5a9ade1f6a8ae",
-      "original_checksum_basis": "original release manifest",
       "nodes": 428134,
       "edges": 4185834,
-      "restored_file_sha256": "fbcc4d58ab1461bd9a1dc0d7e15f07c2045cc82e6cb7cf45f9f5a9ade1f6a8ae",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "fbcc4d58ab1461bd9a1dc0d7e15f07c2045cc82e6cb7cf45f9f5a9ade1f6a8ae",
+      "sha256": "fe05fe49cba92ab49f4b80f9adc9c5015ac821187295c2fd490ec330501712c9",
+      "restored_file_sha256": "fe05fe49cba92ab49f4b80f9adc9c5015ac821187295c2fd490ec330501712c9",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v35",
       "bytes": 4524158976,
-      "sha256": "2e280de2acd74db9182e9eaba4d1451c5e028a8bb3934bfaf4421af4918f0b6e",
-      "original_sha256": "2e280de2acd74db9182e9eaba4d1451c5e028a8bb3934bfaf4421af4918f0b6e",
-      "original_checksum_basis": "original release manifest",
       "nodes": 426676,
       "edges": 4175098,
-      "restored_file_sha256": "2e280de2acd74db9182e9eaba4d1451c5e028a8bb3934bfaf4421af4918f0b6e",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence",
+        "v35_archive_inventory"
+      ],
+      "original_sha256": "2e280de2acd74db9182e9eaba4d1451c5e028a8bb3934bfaf4421af4918f0b6e",
+      "sha256": "e0c2fcaa5439db53cd80f52b2ff66cd82d979b9206fcc2b35c462706bdfedd74",
+      "restored_file_sha256": "e0c2fcaa5439db53cd80f52b2ff66cd82d979b9206fcc2b35c462706bdfedd74",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v34",
       "bytes": 3844464640,
-      "sha256": "6a9df143d3679d87578d8f2c9d786bdd72e9e471975e5e041ffb911d3640c779",
-      "original_sha256": "6a9df143d3679d87578d8f2c9d786bdd72e9e471975e5e041ffb911d3640c779",
-      "original_checksum_basis": "original release manifest",
       "nodes": 262214,
       "edges": 3585011,
-      "restored_file_sha256": "6a9df143d3679d87578d8f2c9d786bdd72e9e471975e5e041ffb911d3640c779",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "6a9df143d3679d87578d8f2c9d786bdd72e9e471975e5e041ffb911d3640c779",
+      "sha256": "a2da8532ece6ca807a12b06283943315dcd78234122230b88d6f272db6a4c884",
+      "restored_file_sha256": "a2da8532ece6ca807a12b06283943315dcd78234122230b88d6f272db6a4c884",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v33",
       "bytes": 3593383936,
-      "sha256": "69cccf02a46aacddd393e5fd4e51df0fb2f6534ebf3992aa7378bf1fd590473a",
-      "original_sha256": "69cccf02a46aacddd393e5fd4e51df0fb2f6534ebf3992aa7378bf1fd590473a",
-      "original_checksum_basis": "original release manifest",
       "nodes": 252642,
       "edges": 3350782,
-      "restored_file_sha256": "69cccf02a46aacddd393e5fd4e51df0fb2f6534ebf3992aa7378bf1fd590473a",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "69cccf02a46aacddd393e5fd4e51df0fb2f6534ebf3992aa7378bf1fd590473a",
+      "sha256": "502803da50eb35669854e0aa3bd07a06e7d4fa07fe4144c00960480ff367ade9",
+      "restored_file_sha256": "502803da50eb35669854e0aa3bd07a06e7d4fa07fe4144c00960480ff367ade9",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v32",
       "bytes": 3351113728,
-      "sha256": "9e3f080d535f32e95a63de76c45d1ce033339e0cab1a44f95f0688d6e5b58b82",
-      "original_sha256": "9e3f080d535f32e95a63de76c45d1ce033339e0cab1a44f95f0688d6e5b58b82",
-      "original_checksum_basis": "original release manifest",
       "nodes": 243486,
       "edges": 3123581,
-      "restored_file_sha256": "9e3f080d535f32e95a63de76c45d1ce033339e0cab1a44f95f0688d6e5b58b82",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "9e3f080d535f32e95a63de76c45d1ce033339e0cab1a44f95f0688d6e5b58b82",
+      "sha256": "abca9a404f401a3dbbb3a5f76a202465e907e6d8d4fd2c77c7af98eced8bb224",
+      "restored_file_sha256": "abca9a404f401a3dbbb3a5f76a202465e907e6d8d4fd2c77c7af98eced8bb224",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v31",
       "bytes": 3114999808,
-      "sha256": "09df18c8233785d2147571f49f7883f65ca58c235bee0e7787563572c02b2878",
-      "original_sha256": "09df18c8233785d2147571f49f7883f65ca58c235bee0e7787563572c02b2878",
-      "original_checksum_basis": "original release manifest",
       "nodes": 234493,
       "edges": 2902223,
-      "restored_file_sha256": "09df18c8233785d2147571f49f7883f65ca58c235bee0e7787563572c02b2878",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "09df18c8233785d2147571f49f7883f65ca58c235bee0e7787563572c02b2878",
+      "sha256": "cccc73ecdf6aa5bce688bd8cbc896d5c5769a807adad85eb2212f7897e3cc41e",
+      "restored_file_sha256": "cccc73ecdf6aa5bce688bd8cbc896d5c5769a807adad85eb2212f7897e3cc41e",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v30",
       "bytes": 2886664192,
-      "sha256": "bf57bc8b684b92792973cbfc3066bc37a861d5bd733d0ba8642ad5cb976c07d2",
-      "original_sha256": "bf57bc8b684b92792973cbfc3066bc37a861d5bd733d0ba8642ad5cb976c07d2",
-      "original_checksum_basis": "original release manifest",
       "nodes": 225594,
       "edges": 2686416,
-      "restored_file_sha256": "bf57bc8b684b92792973cbfc3066bc37a861d5bd733d0ba8642ad5cb976c07d2",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "bf57bc8b684b92792973cbfc3066bc37a861d5bd733d0ba8642ad5cb976c07d2",
+      "sha256": "ab338c517459415b1edbcbfc5503b7f2a73db038728cc06054ca27bffde8d675",
+      "restored_file_sha256": "ab338c517459415b1edbcbfc5503b7f2a73db038728cc06054ca27bffde8d675",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v29",
       "bytes": 2666418176,
-      "sha256": "d902d8731bd912758a82a921f2a33bf5096d0b1df7cae27f0c350b5f3fd7706b",
-      "original_sha256": "d902d8731bd912758a82a921f2a33bf5096d0b1df7cae27f0c350b5f3fd7706b",
-      "original_checksum_basis": "original release manifest",
       "nodes": 216909,
       "edges": 2477470,
-      "restored_file_sha256": "d902d8731bd912758a82a921f2a33bf5096d0b1df7cae27f0c350b5f3fd7706b",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "d902d8731bd912758a82a921f2a33bf5096d0b1df7cae27f0c350b5f3fd7706b",
+      "sha256": "9b6411da389fc31f5a7920f7f3a15325af12a3d2a0d5d196e39c16e7b1db85c3",
+      "restored_file_sha256": "9b6411da389fc31f5a7920f7f3a15325af12a3d2a0d5d196e39c16e7b1db85c3",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v28",
       "bytes": 2442895360,
-      "sha256": "af25736bbe25bd589a252be67ad45adea07dbe33bbd3c52a114f8e91e4372180",
-      "original_sha256": "af25736bbe25bd589a252be67ad45adea07dbe33bbd3c52a114f8e91e4372180",
-      "original_checksum_basis": "original release manifest",
       "nodes": 206781,
       "edges": 2267924,
-      "restored_file_sha256": "af25736bbe25bd589a252be67ad45adea07dbe33bbd3c52a114f8e91e4372180",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "af25736bbe25bd589a252be67ad45adea07dbe33bbd3c52a114f8e91e4372180",
+      "sha256": "37628af5ce5ca0dc9e4ad071b7ef3dd1b65036aaba58c457881d2a0a99f9df39",
+      "restored_file_sha256": "37628af5ce5ca0dc9e4ad071b7ef3dd1b65036aaba58c457881d2a0a99f9df39",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v27",
       "bytes": 2241953792,
-      "sha256": "19c654d74456e7a74c4df5805f346c613f226810943ff91ce1919ac536f4aeae",
-      "original_sha256": "19c654d74456e7a74c4df5805f346c613f226810943ff91ce1919ac536f4aeae",
-      "original_checksum_basis": "original release manifest",
       "nodes": 198871,
       "edges": 2075183,
-      "restored_file_sha256": "19c654d74456e7a74c4df5805f346c613f226810943ff91ce1919ac536f4aeae",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "19c654d74456e7a74c4df5805f346c613f226810943ff91ce1919ac536f4aeae",
+      "sha256": "623c2b685a0e57bb81285c69b524fb2da59c7f5cb33bb13a0766e7120c7cf94c",
+      "restored_file_sha256": "623c2b685a0e57bb81285c69b524fb2da59c7f5cb33bb13a0766e7120c7cf94c",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v26",
       "bytes": 2045775872,
-      "sha256": "067b9f28f9c471bc1e7b219e457b9fe10d05fc32e28dbcbd108ae5d9b6e2f365",
-      "original_sha256": "067b9f28f9c471bc1e7b219e457b9fe10d05fc32e28dbcbd108ae5d9b6e2f365",
-      "original_checksum_basis": "original release manifest",
       "nodes": 190979,
       "edges": 1886604,
-      "restored_file_sha256": "067b9f28f9c471bc1e7b219e457b9fe10d05fc32e28dbcbd108ae5d9b6e2f365",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "067b9f28f9c471bc1e7b219e457b9fe10d05fc32e28dbcbd108ae5d9b6e2f365",
+      "sha256": "ed43c554cd547fe131e0d8aeebae59a010ef55fc665948a0534d70b00c6a1076",
+      "restored_file_sha256": "ed43c554cd547fe131e0d8aeebae59a010ef55fc665948a0534d70b00c6a1076",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v25",
       "bytes": 1854676992,
-      "sha256": "31277dd2504352bb2ed7c88bc30a7aa51453ec655859b25e1668580619d361d3",
-      "original_sha256": "31277dd2504352bb2ed7c88bc30a7aa51453ec655859b25e1668580619d361d3",
-      "original_checksum_basis": "original release manifest",
       "nodes": 182981,
       "edges": 1702803,
-      "restored_file_sha256": "31277dd2504352bb2ed7c88bc30a7aa51453ec655859b25e1668580619d361d3",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "31277dd2504352bb2ed7c88bc30a7aa51453ec655859b25e1668580619d361d3",
+      "sha256": "2427777ced8ae8e2c5fabdb2d4598657b2eab4fd9b97435a449242ee14d13503",
+      "restored_file_sha256": "2427777ced8ae8e2c5fabdb2d4598657b2eab4fd9b97435a449242ee14d13503",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v24",
       "bytes": 1667620864,
-      "sha256": "955f25ec551f25d06ca8aef23e3d2bd01e66c9330197efca7534a7a5cf2a3f38",
-      "original_sha256": "955f25ec551f25d06ca8aef23e3d2bd01e66c9330197efca7534a7a5cf2a3f38",
-      "original_checksum_basis": "original release manifest",
       "nodes": 174956,
       "edges": 1523929,
-      "restored_file_sha256": "955f25ec551f25d06ca8aef23e3d2bd01e66c9330197efca7534a7a5cf2a3f38",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "955f25ec551f25d06ca8aef23e3d2bd01e66c9330197efca7534a7a5cf2a3f38",
+      "sha256": "54670bd0f25abe6662bcaaabd854cd3c0fb264202e39c180e6e91347b187d5af",
+      "restored_file_sha256": "54670bd0f25abe6662bcaaabd854cd3c0fb264202e39c180e6e91347b187d5af",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v23",
       "bytes": 1490165760,
-      "sha256": "89e339d37e85b39bdcf7e1d5c3027fe922482bb768a5856f7da2971f934f9d02",
-      "original_sha256": "89e339d37e85b39bdcf7e1d5c3027fe922482bb768a5856f7da2971f934f9d02",
-      "original_checksum_basis": "original release manifest",
       "nodes": 167250,
       "edges": 1353795,
-      "restored_file_sha256": "89e339d37e85b39bdcf7e1d5c3027fe922482bb768a5856f7da2971f934f9d02",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "89e339d37e85b39bdcf7e1d5c3027fe922482bb768a5856f7da2971f934f9d02",
+      "sha256": "ee4b11d42162520329b9f5fb7c98db24fcb9ddd219c52a9941ded1b7be9875f3",
+      "restored_file_sha256": "ee4b11d42162520329b9f5fb7c98db24fcb9ddd219c52a9941ded1b7be9875f3",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v22",
       "bytes": 1223712768,
-      "sha256": "5ad1c27fe6bcfd9c00bf446530853a6acf827cfef2af06d683441c73469edd97",
-      "original_sha256": "5ad1c27fe6bcfd9c00bf446530853a6acf827cfef2af06d683441c73469edd97",
-      "original_checksum_basis": "original release manifest",
       "nodes": 159914,
       "edges": 1087070,
-      "restored_file_sha256": "5ad1c27fe6bcfd9c00bf446530853a6acf827cfef2af06d683441c73469edd97",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "5ad1c27fe6bcfd9c00bf446530853a6acf827cfef2af06d683441c73469edd97",
+      "sha256": "1b13b054a7f508a8e70eb7a39ce746f72d1d216e53ae4eed0c5f8f44026675a6",
+      "restored_file_sha256": "1b13b054a7f508a8e70eb7a39ce746f72d1d216e53ae4eed0c5f8f44026675a6",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v21",
       "bytes": 1111658496,
-      "sha256": "d61932e3bfa36e780033ca45062f31c527942ac04f425c72dd6ad5cea849bcf7",
-      "original_sha256": "d61932e3bfa36e780033ca45062f31c527942ac04f425c72dd6ad5cea849bcf7",
-      "original_checksum_basis": "original release manifest",
       "nodes": 152727,
       "edges": 982495,
-      "restored_file_sha256": "d61932e3bfa36e780033ca45062f31c527942ac04f425c72dd6ad5cea849bcf7",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "d61932e3bfa36e780033ca45062f31c527942ac04f425c72dd6ad5cea849bcf7",
+      "sha256": "04505d9e08394af4e1271a2420d4e0f59e0db431632c924d03866891e7ad3bff",
+      "restored_file_sha256": "04505d9e08394af4e1271a2420d4e0f59e0db431632c924d03866891e7ad3bff",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v20",
       "bytes": 1003933696,
-      "sha256": "5ebeada12a913e84282d6857277d3a5e5ce3972ae2db44dfd8f71897fce9aa88",
-      "original_sha256": "5ebeada12a913e84282d6857277d3a5e5ce3972ae2db44dfd8f71897fce9aa88",
-      "original_checksum_basis": "original release manifest",
       "nodes": 145894,
       "edges": 880242,
-      "restored_file_sha256": "5ebeada12a913e84282d6857277d3a5e5ce3972ae2db44dfd8f71897fce9aa88",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "5ebeada12a913e84282d6857277d3a5e5ce3972ae2db44dfd8f71897fce9aa88",
+      "sha256": "ca08fad5fcff4be8e8a99f9380e649712bc8c542cb4c7ed26b9d65610c443a5f",
+      "restored_file_sha256": "ca08fad5fcff4be8e8a99f9380e649712bc8c542cb4c7ed26b9d65610c443a5f",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v19",
       "bytes": 899432448,
-      "sha256": "3ebae3f9403692f1afc35ea45ebb7aab3f87f51a8fdea7bd64f044702c004f90",
-      "original_sha256": "3ebae3f9403692f1afc35ea45ebb7aab3f87f51a8fdea7bd64f044702c004f90",
-      "original_checksum_basis": "original release manifest",
       "nodes": 139352,
       "edges": 780431,
-      "restored_file_sha256": "3ebae3f9403692f1afc35ea45ebb7aab3f87f51a8fdea7bd64f044702c004f90",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "3ebae3f9403692f1afc35ea45ebb7aab3f87f51a8fdea7bd64f044702c004f90",
+      "sha256": "55591eb29c8c08e147b662054e02c3cfc60c70c75440683515f9d8169210aa20",
+      "restored_file_sha256": "55591eb29c8c08e147b662054e02c3cfc60c70c75440683515f9d8169210aa20",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v18",
       "bytes": 796491776,
-      "sha256": "df037088299a5aa864d327aef359927b1b51f48ac7f20a296682e59889aa3550",
-      "original_sha256": "df037088299a5aa864d327aef359927b1b51f48ac7f20a296682e59889aa3550",
-      "original_checksum_basis": "original release manifest",
       "nodes": 132942,
       "edges": 681548,
-      "restored_file_sha256": "df037088299a5aa864d327aef359927b1b51f48ac7f20a296682e59889aa3550",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "df037088299a5aa864d327aef359927b1b51f48ac7f20a296682e59889aa3550",
+      "sha256": "cffd6c38b1afaff5b872c752c05a2850c72d4821a9108b23dfc4447d98554c58",
+      "restored_file_sha256": "cffd6c38b1afaff5b872c752c05a2850c72d4821a9108b23dfc4447d98554c58",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v17",
       "bytes": 694444032,
-      "sha256": "3cc59b95a175781176dd7c4c2b0493006ce88664e8dd1f374633d32346c89cef",
-      "original_sha256": "3cc59b95a175781176dd7c4c2b0493006ce88664e8dd1f374633d32346c89cef",
-      "original_checksum_basis": "original release manifest",
       "nodes": 126357,
       "edges": 583505,
-      "restored_file_sha256": "3cc59b95a175781176dd7c4c2b0493006ce88664e8dd1f374633d32346c89cef",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "3cc59b95a175781176dd7c4c2b0493006ce88664e8dd1f374633d32346c89cef",
+      "sha256": "42142afdca18b25b169194e39f234e3caab6b0236035345e8c42918537b1bd79",
+      "restored_file_sha256": "42142afdca18b25b169194e39f234e3caab6b0236035345e8c42918537b1bd79",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v16",
       "bytes": 580935680,
-      "sha256": "47e47d1b370deeaaa30da04756dc5f1fcd40bd7af08fc8ebe7f74cd1134dc7ef",
-      "original_sha256": "47e47d1b370deeaaa30da04756dc5f1fcd40bd7af08fc8ebe7f74cd1134dc7ef",
-      "original_checksum_basis": "original release manifest",
       "nodes": 116738,
       "edges": 475985,
-      "restored_file_sha256": "47e47d1b370deeaaa30da04756dc5f1fcd40bd7af08fc8ebe7f74cd1134dc7ef",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "47e47d1b370deeaaa30da04756dc5f1fcd40bd7af08fc8ebe7f74cd1134dc7ef",
+      "sha256": "213062e0bcd7cf9a5094d2b79f8b19a8decbd0624c4f46995f357f3188e9fa2e",
+      "restored_file_sha256": "213062e0bcd7cf9a5094d2b79f8b19a8decbd0624c4f46995f357f3188e9fa2e",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v15",
       "bytes": 468201472,
-      "sha256": "8a3cd19ad0e7bdb557b67c67b992afd766c5b24c13d9936ee3e7e0a9b8e2cb94",
-      "original_sha256": "8a3cd19ad0e7bdb557b67c67b992afd766c5b24c13d9936ee3e7e0a9b8e2cb94",
-      "original_checksum_basis": "original release manifest",
       "nodes": 107649,
       "edges": 370227,
-      "restored_file_sha256": "8a3cd19ad0e7bdb557b67c67b992afd766c5b24c13d9936ee3e7e0a9b8e2cb94",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "8a3cd19ad0e7bdb557b67c67b992afd766c5b24c13d9936ee3e7e0a9b8e2cb94",
+      "sha256": "aa321b00b766925aa848afd8d732936c1a64cd00bdf4ae4d481dc3942455fe85",
+      "restored_file_sha256": "aa321b00b766925aa848afd8d732936c1a64cd00bdf4ae4d481dc3942455fe85",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v14",
       "bytes": 305627136,
-      "sha256": "09b918e6c0e2749be219390d1220447335eb6a99018d1a87af9943dbc4ed2647",
-      "original_sha256": "09b918e6c0e2749be219390d1220447335eb6a99018d1a87af9943dbc4ed2647",
-      "original_checksum_basis": "original release manifest",
       "nodes": 87462,
       "edges": 207742,
-      "restored_file_sha256": "09b918e6c0e2749be219390d1220447335eb6a99018d1a87af9943dbc4ed2647",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "09b918e6c0e2749be219390d1220447335eb6a99018d1a87af9943dbc4ed2647",
+      "sha256": "ea700b7bb94c77c9fc4d9161ff277bd2898a44db74c88e0c4048f92391431d75",
+      "restored_file_sha256": "ea700b7bb94c77c9fc4d9161ff277bd2898a44db74c88e0c4048f92391431d75",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v13",
       "bytes": 193163264,
-      "sha256": "d7789eb445ec7972e2675c1690241826a89865a8b880ce0e254212a675c49a20",
-      "original_sha256": "d7789eb445ec7972e2675c1690241826a89865a8b880ce0e254212a675c49a20",
-      "original_checksum_basis": "original release manifest",
       "nodes": 65574,
       "edges": 132002,
-      "restored_file_sha256": "d7789eb445ec7972e2675c1690241826a89865a8b880ce0e254212a675c49a20",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "d7789eb445ec7972e2675c1690241826a89865a8b880ce0e254212a675c49a20",
+      "sha256": "a4c53b3c1905167354f3440fb525923c77ec9a1e12d9c320402e770bdf56cc89",
+      "restored_file_sha256": "a4c53b3c1905167354f3440fb525923c77ec9a1e12d9c320402e770bdf56cc89",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v12",
       "bytes": 183263232,
-      "sha256": "06c40921ba3e30b5c2cc26511aa6a0d2acc69507af949030fe6f236109036654",
-      "original_sha256": "06c40921ba3e30b5c2cc26511aa6a0d2acc69507af949030fe6f236109036654",
-      "original_checksum_basis": "original release manifest",
       "nodes": 64013,
       "edges": 127116,
-      "restored_file_sha256": "06c40921ba3e30b5c2cc26511aa6a0d2acc69507af949030fe6f236109036654",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "06c40921ba3e30b5c2cc26511aa6a0d2acc69507af949030fe6f236109036654",
+      "sha256": "b7d19433458ce309fd8064aaeb1aebe73a42d0c17e03c930acc8a1f672d79759",
+      "restored_file_sha256": "b7d19433458ce309fd8064aaeb1aebe73a42d0c17e03c930acc8a1f672d79759",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v11",
       "bytes": 170098688,
-      "sha256": "3493f5f328566c1c987a3aec67cec3be7808175a1db2fdbc0bf7d3a5260f23bb",
-      "original_sha256": "3493f5f328566c1c987a3aec67cec3be7808175a1db2fdbc0bf7d3a5260f23bb",
-      "original_checksum_basis": "original release manifest",
       "nodes": 58446,
       "edges": 118465,
-      "restored_file_sha256": "3493f5f328566c1c987a3aec67cec3be7808175a1db2fdbc0bf7d3a5260f23bb",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "3493f5f328566c1c987a3aec67cec3be7808175a1db2fdbc0bf7d3a5260f23bb",
+      "sha256": "ca27e1a6a589a68f2d3437b17e9d34d782ab15e9ca0ea070dcc9b113a3412a08",
+      "restored_file_sha256": "ca27e1a6a589a68f2d3437b17e9d34d782ab15e9ca0ea070dcc9b113a3412a08",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v10",
       "bytes": 170041344,
-      "sha256": "3ecbc636fa12256a0ff911045c4bf1a64b96dbbe9eaa09a0cf2aa0425a14353b",
-      "original_sha256": "3ecbc636fa12256a0ff911045c4bf1a64b96dbbe9eaa09a0cf2aa0425a14353b",
-      "original_checksum_basis": "original release manifest",
       "nodes": 58294,
       "edges": 118020,
-      "restored_file_sha256": "3ecbc636fa12256a0ff911045c4bf1a64b96dbbe9eaa09a0cf2aa0425a14353b",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "3ecbc636fa12256a0ff911045c4bf1a64b96dbbe9eaa09a0cf2aa0425a14353b",
+      "sha256": "bd5d2ebe92433cd45314921f9b6fb752f00d7634ff7598c79cdcfca82bb0634d",
+      "restored_file_sha256": "bd5d2ebe92433cd45314921f9b6fb752f00d7634ff7598c79cdcfca82bb0634d",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v9",
       "bytes": 168079360,
-      "sha256": "c4e143cc57f40996cb23d8fb6062658e10a5314849f7aa1b6beb089d502eba39",
-      "original_sha256": "c4e143cc57f40996cb23d8fb6062658e10a5314849f7aa1b6beb089d502eba39",
-      "original_checksum_basis": "original release manifest",
       "nodes": 58077,
       "edges": 117433,
-      "restored_file_sha256": "c4e143cc57f40996cb23d8fb6062658e10a5314849f7aa1b6beb089d502eba39",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "c4e143cc57f40996cb23d8fb6062658e10a5314849f7aa1b6beb089d502eba39",
+      "sha256": "5a67e67cde6a79c87ba724ea751b53d30ef673c17b26ce7cb465548b5db78a5f",
+      "restored_file_sha256": "5a67e67cde6a79c87ba724ea751b53d30ef673c17b26ce7cb465548b5db78a5f",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v6",
       "bytes": 162062336,
-      "sha256": "24c5d6e9cf7f6f64ce8350c4b94ee82a9d1d011b5d9273770620068b09cfde1b",
-      "original_sha256": "24c5d6e9cf7f6f64ce8350c4b94ee82a9d1d011b5d9273770620068b09cfde1b",
-      "original_checksum_basis": "original release manifest",
       "nodes": 56962,
       "edges": 114360,
-      "restored_file_sha256": "24c5d6e9cf7f6f64ce8350c4b94ee82a9d1d011b5d9273770620068b09cfde1b",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "24c5d6e9cf7f6f64ce8350c4b94ee82a9d1d011b5d9273770620068b09cfde1b",
+      "sha256": "041e6d8276f4ccad38e5c3d71cd9b3eac07e4235b5d3581aeaa2785297a0d805",
+      "restored_file_sha256": "041e6d8276f4ccad38e5c3d71cd9b3eac07e4235b5d3581aeaa2785297a0d805",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v5",
       "bytes": 158044160,
-      "sha256": "714aafcb80602f9390cf760172cd4cf281742f9d84b62bfed977e96e4573e0e5",
-      "original_sha256": "714aafcb80602f9390cf760172cd4cf281742f9d84b62bfed977e96e4573e0e5",
-      "original_checksum_basis": "original release manifest",
       "nodes": 56433,
       "edges": 112889,
-      "restored_file_sha256": "714aafcb80602f9390cf760172cd4cf281742f9d84b62bfed977e96e4573e0e5",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "714aafcb80602f9390cf760172cd4cf281742f9d84b62bfed977e96e4573e0e5",
+      "sha256": "ec80b06716a8546f51295ad96078fe7469e9d10cf34a851e1df8cfa6197d4aa0",
+      "restored_file_sha256": "ec80b06716a8546f51295ad96078fe7469e9d10cf34a851e1df8cfa6197d4aa0",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_integration_20261119_v1",
       "bytes": 93229056,
-      "sha256": "72e9a36483cc2ecc482f80e0a469e7d59518564cf018d2662819bab410d6b9cb",
-      "original_sha256": "72e9a36483cc2ecc482f80e0a469e7d59518564cf018d2662819bab410d6b9cb",
-      "original_checksum_basis": "original release manifest",
       "nodes": 44990,
       "edges": 87597,
-      "restored_file_sha256": "72e9a36483cc2ecc482f80e0a469e7d59518564cf018d2662819bab410d6b9cb",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "72e9a36483cc2ecc482f80e0a469e7d59518564cf018d2662819bab410d6b9cb",
+      "sha256": "94c7921e6f990d7f3b9c30a684490f3ecb4d9f40e526bb51ab9c98ee8bad723d",
+      "restored_file_sha256": "94c7921e6f990d7f3b9c30a684490f3ecb4d9f40e526bb51ab9c98ee8bad723d",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v10",
       "bytes": 8044544,
-      "sha256": "de89036077ec0bcf6610a458feb26cdb363deb462e94542d355868002a4d50a6",
-      "original_sha256": "de89036077ec0bcf6610a458feb26cdb363deb462e94542d355868002a4d50a6",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 1396,
       "edges": 1809,
-      "restored_file_sha256": "de89036077ec0bcf6610a458feb26cdb363deb462e94542d355868002a4d50a6",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "de89036077ec0bcf6610a458feb26cdb363deb462e94542d355868002a4d50a6",
+      "sha256": "3c84cee91f3e28777b1e752615f7092dc3e9890a1b7bd4a73083dc0284814340",
+      "restored_file_sha256": "3c84cee91f3e28777b1e752615f7092dc3e9890a1b7bd4a73083dc0284814340",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v9",
       "bytes": 7352320,
-      "sha256": "d81aa6e308405ea34af9eedc03f056e14fafaf8f45490297ddbf28d68fce15dd",
-      "original_sha256": "d81aa6e308405ea34af9eedc03f056e14fafaf8f45490297ddbf28d68fce15dd",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 1156,
       "edges": 1439,
-      "restored_file_sha256": "d81aa6e308405ea34af9eedc03f056e14fafaf8f45490297ddbf28d68fce15dd",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "d81aa6e308405ea34af9eedc03f056e14fafaf8f45490297ddbf28d68fce15dd",
+      "sha256": "4e7fbf612270c14e9176a73900e3c436eccd8b06c8455f19bc2c20ff12c37044",
+      "restored_file_sha256": "4e7fbf612270c14e9176a73900e3c436eccd8b06c8455f19bc2c20ff12c37044",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v8",
       "bytes": 165142528,
-      "sha256": "5ff2a74de4e2fbdd0dc7847eeda971f1d19d4ad709d34370d28df14ed2ae341b",
-      "original_sha256": "5ff2a74de4e2fbdd0dc7847eeda971f1d19d4ad709d34370d28df14ed2ae341b",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 57613,
       "edges": 116164,
-      "restored_file_sha256": "5ff2a74de4e2fbdd0dc7847eeda971f1d19d4ad709d34370d28df14ed2ae341b",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "5ff2a74de4e2fbdd0dc7847eeda971f1d19d4ad709d34370d28df14ed2ae341b",
+      "sha256": "d787e80c93f98abbb9dd4a14d227a496b6b3a3fa25b6e614a48abc44e21d439c",
+      "restored_file_sha256": "d787e80c93f98abbb9dd4a14d227a496b6b3a3fa25b6e614a48abc44e21d439c",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v8",
       "bytes": 7200768,
-      "sha256": "a3961a0fca4f7b996b24c3298de4d6c7adfbdf9ab96c4243bb8bb8586a2a829b",
-      "original_sha256": "a3961a0fca4f7b996b24c3298de4d6c7adfbdf9ab96c4243bb8bb8586a2a829b",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 1109,
       "edges": 1363,
-      "restored_file_sha256": "a3961a0fca4f7b996b24c3298de4d6c7adfbdf9ab96c4243bb8bb8586a2a829b",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "a3961a0fca4f7b996b24c3298de4d6c7adfbdf9ab96c4243bb8bb8586a2a829b",
+      "sha256": "0de7fb2ca0aeeafd60c02caa439a570913c25f92b85e71976a1805b84757225c",
+      "restored_file_sha256": "0de7fb2ca0aeeafd60c02caa439a570913c25f92b85e71976a1805b84757225c",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v7",
       "bytes": 162062336,
-      "sha256": "107cef79b0184bb7c3c07ef71b882c2b832e9c3d8f673bdd435e82c05dbdbecf",
-      "original_sha256": "107cef79b0184bb7c3c07ef71b882c2b832e9c3d8f673bdd435e82c05dbdbecf",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 56962,
       "edges": 114360,
-      "restored_file_sha256": "107cef79b0184bb7c3c07ef71b882c2b832e9c3d8f673bdd435e82c05dbdbecf",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "107cef79b0184bb7c3c07ef71b882c2b832e9c3d8f673bdd435e82c05dbdbecf",
+      "sha256": "21ad35b9b8fee34a083398408ba2a756be0ed4128cf3e3cfed8556c86221715d",
+      "restored_file_sha256": "21ad35b9b8fee34a083398408ba2a756be0ed4128cf3e3cfed8556c86221715d",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v7",
       "bytes": 6877184,
-      "sha256": "764bb80fb4165f0ac324872b0f91b05cce9a6845146b6c23bb5eba2f6be6c414",
-      "original_sha256": "764bb80fb4165f0ac324872b0f91b05cce9a6845146b6c23bb5eba2f6be6c414",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 984,
       "edges": 1171,
-      "restored_file_sha256": "764bb80fb4165f0ac324872b0f91b05cce9a6845146b6c23bb5eba2f6be6c414",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "764bb80fb4165f0ac324872b0f91b05cce9a6845146b6c23bb5eba2f6be6c414",
+      "sha256": "661e4b08475f424e080c4bc80e3a1816a054d18f3ab157a2991c195669ea1ebd",
+      "restored_file_sha256": "661e4b08475f424e080c4bc80e3a1816a054d18f3ab157a2991c195669ea1ebd",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v6",
       "bytes": 6582272,
-      "sha256": "1c26139e46ee01da26a0958af3353eb7bd140067f857d4eac29492917d82f236",
-      "original_sha256": "1c26139e46ee01da26a0958af3353eb7bd140067f857d4eac29492917d82f236",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 866,
       "edges": 995,
-      "restored_file_sha256": "1c26139e46ee01da26a0958af3353eb7bd140067f857d4eac29492917d82f236",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "1c26139e46ee01da26a0958af3353eb7bd140067f857d4eac29492917d82f236",
+      "sha256": "ddf62d56580674bffd8212266c9bf92bc12381ecc3e6ae7236da314398a66f09",
+      "restored_file_sha256": "ddf62d56580674bffd8212266c9bf92bc12381ecc3e6ae7236da314398a66f09",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v5",
       "bytes": 6582272,
-      "sha256": "18cdf0cb0541adca4e1e22eb5966ccf5f7786e5e4855420797821141a1cb9d6f",
-      "original_sha256": "18cdf0cb0541adca4e1e22eb5966ccf5f7786e5e4855420797821141a1cb9d6f",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 866,
       "edges": 995,
-      "restored_file_sha256": "18cdf0cb0541adca4e1e22eb5966ccf5f7786e5e4855420797821141a1cb9d6f",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "18cdf0cb0541adca4e1e22eb5966ccf5f7786e5e4855420797821141a1cb9d6f",
+      "sha256": "77b517ed98bf0ed569b27e179d682ca76457ea74f251e116a18bf96450adfed5",
+      "restored_file_sha256": "77b517ed98bf0ed569b27e179d682ca76457ea74f251e116a18bf96450adfed5",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v4",
       "bytes": 93253632,
-      "sha256": "295328b34c68a335abc50d1283ccf2e98fe98536ab8dc9d6c76663625585d290",
-      "original_sha256": "295328b34c68a335abc50d1283ccf2e98fe98536ab8dc9d6c76663625585d290",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 44990,
       "edges": 87597,
-      "restored_file_sha256": "295328b34c68a335abc50d1283ccf2e98fe98536ab8dc9d6c76663625585d290",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "295328b34c68a335abc50d1283ccf2e98fe98536ab8dc9d6c76663625585d290",
+      "sha256": "39e275faf986601a606b043dd44a982ecb93fee31ad3b4db540a298a821f2468",
+      "restored_file_sha256": "39e275faf986601a606b043dd44a982ecb93fee31ad3b4db540a298a821f2468",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v4",
       "bytes": 6582272,
-      "sha256": "fec04fc7b025ca5143c5f5198af932d6eb77daddd3b5f4be8a41728a269535ad",
-      "original_sha256": "fec04fc7b025ca5143c5f5198af932d6eb77daddd3b5f4be8a41728a269535ad",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 866,
       "edges": 995,
-      "restored_file_sha256": "fec04fc7b025ca5143c5f5198af932d6eb77daddd3b5f4be8a41728a269535ad",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "fec04fc7b025ca5143c5f5198af932d6eb77daddd3b5f4be8a41728a269535ad",
+      "sha256": "edf83fb8e971fbfb6a3922038c379ce1955dabaddaa2b66576828726bd6ddbc2",
+      "restored_file_sha256": "edf83fb8e971fbfb6a3922038c379ce1955dabaddaa2b66576828726bd6ddbc2",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v3",
       "bytes": 96600064,
-      "sha256": "8aa911fe56d0e5b211f408b82c9ec5c2ec9ffed71b1478c10c96c3cc8382a5f1",
-      "original_sha256": "8aa911fe56d0e5b211f408b82c9ec5c2ec9ffed71b1478c10c96c3cc8382a5f1",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 45519,
       "edges": 89071,
-      "restored_file_sha256": "8aa911fe56d0e5b211f408b82c9ec5c2ec9ffed71b1478c10c96c3cc8382a5f1",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "8aa911fe56d0e5b211f408b82c9ec5c2ec9ffed71b1478c10c96c3cc8382a5f1",
+      "sha256": "bf980f4e8ed99ed18ab955438f0d211360092995d0f037566df9685e05524369",
+      "restored_file_sha256": "bf980f4e8ed99ed18ab955438f0d211360092995d0f037566df9685e05524369",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v3",
       "bytes": 6524928,
-      "sha256": "db9cf6759b98a00de9fa0aab0bd775d530dbb1e62d89857323f24e9fe71b68aa",
-      "original_sha256": "db9cf6759b98a00de9fa0aab0bd775d530dbb1e62d89857323f24e9fe71b68aa",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 844,
       "edges": 964,
-      "restored_file_sha256": "db9cf6759b98a00de9fa0aab0bd775d530dbb1e62d89857323f24e9fe71b68aa",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "db9cf6759b98a00de9fa0aab0bd775d530dbb1e62d89857323f24e9fe71b68aa",
+      "sha256": "4e8375a26817b117353ea1ddc501c25893dbf10a45faaee37072a737c80d032d",
+      "restored_file_sha256": "4e8375a26817b117353ea1ddc501c25893dbf10a45faaee37072a737c80d032d",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v2",
       "bytes": 95571968,
-      "sha256": "ea698ad2fd3625b8a98ffafee2e2dc7d82b8bab3cf48bf489cdf3d0b276da5dd",
-      "original_sha256": "ea698ad2fd3625b8a98ffafee2e2dc7d82b8bab3cf48bf489cdf3d0b276da5dd",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 45341,
       "edges": 88588,
-      "restored_file_sha256": "ea698ad2fd3625b8a98ffafee2e2dc7d82b8bab3cf48bf489cdf3d0b276da5dd",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "ea698ad2fd3625b8a98ffafee2e2dc7d82b8bab3cf48bf489cdf3d0b276da5dd",
+      "sha256": "c5bedb2f6945939c0208488e7f1438dbe9f52b255bc112d4a21bfd2f5192ea2f",
+      "restored_file_sha256": "c5bedb2f6945939c0208488e7f1438dbe9f52b255bc112d4a21bfd2f5192ea2f",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "pilot_20261119_v2",
       "bytes": 6348800,
-      "sha256": "61bd5fa6604d61a177555dff97221dcc7398ffebeb6ff17de6419f404bad78fd",
-      "original_sha256": "61bd5fa6604d61a177555dff97221dcc7398ffebeb6ff17de6419f404bad78fd",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 781,
       "edges": 855,
-      "restored_file_sha256": "61bd5fa6604d61a177555dff97221dcc7398ffebeb6ff17de6419f404bad78fd",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "61bd5fa6604d61a177555dff97221dcc7398ffebeb6ff17de6419f404bad78fd",
+      "sha256": "4a4b101b35adf04d35009b51235f56b2557750c4397a3779ae50d84b7decb223",
+      "restored_file_sha256": "4a4b101b35adf04d35009b51235f56b2557750c4397a3779ae50d84b7decb223",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "corpus_completion_20261121_v1",
       "bytes": 94478336,
-      "sha256": "b850632e8c4c370b1a6603a3f615ae8e6f15e3dd825432871e8597d30f24fd4b",
-      "original_sha256": "b850632e8c4c370b1a6603a3f615ae8e6f15e3dd825432871e8597d30f24fd4b",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 45170,
       "edges": 88091,
-      "restored_file_sha256": "b850632e8c4c370b1a6603a3f615ae8e6f15e3dd825432871e8597d30f24fd4b",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [
+        "sources",
+        "baseline_evidence_links",
+        "evidence_files",
+        "unit_evidence"
+      ],
+      "original_sha256": "b850632e8c4c370b1a6603a3f615ae8e6f15e3dd825432871e8597d30f24fd4b",
+      "sha256": "6a126efe533032f768cad64f83afd42a9187e2dec01e3da748e39f43c525b45f",
+      "restored_file_sha256": "6a126efe533032f768cad64f83afd42a9187e2dec01e3da748e39f43c525b45f",
+      "checksum_scope": "redacted distribution copy"
     },
     {
       "id": "editorial-evidence-network",
       "bytes": 1138688,
-      "sha256": "7274ccc980e28d900f588a798f8d3ca3c152a15073ab1e0d08fbb194efe4099a",
-      "original_sha256": "7274ccc980e28d900f588a798f8d3ca3c152a15073ab1e0d08fbb194efe4099a",
-      "original_checksum_basis": "original SQLite file",
       "nodes": 1223,
       "edges": 1434,
-      "restored_file_sha256": "7274ccc980e28d900f588a798f8d3ca3c152a15073ab1e0d08fbb194efe4099a",
-      "query_status": "passed"
+      "query_status": "passed",
+      "integrity_checked_tables": [],
+      "original_sha256": "7274ccc980e28d900f588a798f8d3ca3c152a15073ab1e0d08fbb194efe4099a",
+      "sha256": "75867d2eca40f5368f4191b088f973d92b1054d077bc4531735b9b7f78014992",
+      "restored_file_sha256": "75867d2eca40f5368f4191b088f973d92b1054d077bc4531735b9b7f78014992",
+      "checksum_scope": "redacted distribution copy"
     }
-  ]
+  ],
+  "graph_evidence_bindings_verified": 25976,
+  "snapshots_with_evidence_registry": 68
 }
